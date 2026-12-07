@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.ringspeaker",
+  "inputHash": "20dcc53e3a362ce568bb32b279c0ff778033d09244d0746a82f0c1008e182803",
+  "specificationHash": "5f38613981ce835135a62eb52b8b77ef4ef6090c91af1e099dbd7b8734012116",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.ringspeaker/idle/se/0",
+      "hash": "cc914b8a345c74340b75d55568b7d82d4dbb7bf8b98abe69642230b0255e1309",
+      "colors": 32,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5413,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 9,
+        "w": 54,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.ringspeaker/idle/se/1",
+      "hash": "4983fd57c9304a22c5a2a1ac9d0347becbfe1952e254a7f7a73305215ef8ce5c",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5175,
+      "padding": 8,
+      "bounds": {
+        "x": 38,
+        "y": 8,
+        "w": 51,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.ringspeaker/walk/se/0",
+      "hash": "bede49ff28343ed71fbcaeb368a0fc39220afe12e98585e92ff963c2a3a774e1",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4932,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 13,
+        "w": 64,
+        "h": 139
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.ringspeaker/walk/se/1",
+      "hash": "cf876e4101d7fb552a79519a029db1230f55bfc3f50f09e8106c998f2be0a684",
+      "colors": 32,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4253,
+      "padding": 8,
+      "bounds": {
+        "x": 39,
+        "y": 13,
+        "w": 50,
+        "h": 139
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.ringspeaker/walk/se/2",
+      "hash": "fff9412b1a7ebd5716aa6ff6d7dc173414658ee669afd39d49073b358fc172d6",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4601,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 14,
+        "w": 69,
+        "h": 138
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.ringspeaker/walk/se/3",
+      "hash": "fd2c31060b821c68714c770ebffe7a75e7e42fb45bf77e6e9acc8a46f0187dc3",
+      "colors": 33,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4066,
+      "padding": 8,
+      "bounds": {
+        "x": 38,
+        "y": 13,
+        "w": 51,
+        "h": 139
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

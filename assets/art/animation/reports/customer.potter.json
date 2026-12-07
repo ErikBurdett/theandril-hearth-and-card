@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.potter",
+  "inputHash": "6c90311c8f482dc6c7895d8a4ce13ecf59c3ffc763024977bbf6359d305585a8",
+  "specificationHash": "42cae5750fa09cae5465c04fac589e772204d7e04fa70f2453ea24bb07d1eee4",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.potter/idle/se/0",
+      "hash": "f9b43705501a23c2fc4ce6b67984a034eda12d34ab71ed0dae88ee828fb40fa8",
+      "colors": 25,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6342,
+      "padding": 8,
+      "bounds": {
+        "x": 30,
+        "y": 8,
+        "w": 68,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.potter/idle/se/1",
+      "hash": "b284c6ab32201c4535650e465e38aaf5555513c5c0b363d4b191392751b76960",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6076,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 10,
+        "w": 65,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.potter/walk/se/0",
+      "hash": "c341b47386fd303aa99fe5f6f75cdacaa827c24189a2c10315f5cd5509748c54",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5892,
+      "padding": 8,
+      "bounds": {
+        "x": 24,
+        "y": 10,
+        "w": 80,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.potter/walk/se/1",
+      "hash": "19985a9909305306cf60c2451d1a3784b08327bf6c06beb2a0f34715e57ee870",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5302,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 11,
+        "w": 65,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.potter/walk/se/2",
+      "hash": "abbea378f17d7a457dfb5bfeddc3c8dd68c1835e11e6b985280f49aa00be2ce2",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5329,
+      "padding": 8,
+      "bounds": {
+        "x": 25,
+        "y": 12,
+        "w": 77,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.potter/walk/se/3",
+      "hash": "d1048fc269b4b261b09e0281b84592de8bd635dcef4edd59b7f062f56fe16991",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4995,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 12,
+        "w": 63,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

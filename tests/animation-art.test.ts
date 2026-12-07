@@ -9,7 +9,7 @@ import {
   decodePng,
   sha256,
 } from "../packages/art-pipeline/src/index";
-it("all fifteen actors and eight props have reviewed moving frames, exact sources and a matching runtime atlas", async () => {
+it("all thirty-one actors and eight props have reviewed moving frames, exact sources and matching runtime atlas pages", async () => {
   const catalog = runtimeCatalogSchema.parse(
       JSON.parse(await readFile("public/art/animation/catalog.json", "utf8")),
     ),
@@ -18,11 +18,16 @@ it("all fifteen actors and eight props have reviewed moving frames, exact source
         await readFile("assets/palettes/theandril-master.json", "utf8"),
       ),
     );
-  expect(catalog.assets).toHaveLength(23);
-  expect(catalog.assets.reduce((n, a) => n + a.frames.length, 0)).toBe(122);
-  expect(sha256(await readFile("public/art/animation/sprites.png"))).toBe(
-    catalog.atlases[0].sha256,
-  );
+  expect(catalog.assets).toHaveLength(39);
+  expect(catalog.assets.reduce((n, a) => n + a.frames.length, 0)).toBe(218);
+  expect(catalog.atlases.map((a) => a.imageUrl)).toEqual([
+    "/art/animation/sprites.png",
+    "/art/animation/guests.png",
+  ]);
+  for (const atlas of catalog.atlases)
+    expect(sha256(await readFile(`public${atlas.imageUrl}`))).toBe(
+      atlas.sha256,
+    );
   for (const id of ["player.erilian", ...customerTypes.map((c) => c.art)]) {
     const a = catalog.assets.find((a) => a.id === id)!;
     expect(a.clips.find((c) => c.state === "idle")!.frames).toHaveLength(2);

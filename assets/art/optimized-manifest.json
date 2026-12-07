@@ -110,6 +110,24 @@
       "bytes": 16222
     },
     {
+      "source": "public/art/animation/customer.attendant-idle.png",
+      "output": "public/art/optimized/animation/customer.attendant-idle.webp",
+      "sourceHash": "68736749b181cad5dcbb583e41c7ed1e39eb79182b217b9ab4b696d68169e17b",
+      "outputHash": "f347f5623bf10585511ccbc5830873609a99c4ecb9637525abb12a3f6ee34627",
+      "visiblePixelsHash": "746de0f49fd0e2b056de82032e93fb3d6d443102574c2c95a22da371903c8c56",
+      "sourceBytes": 16616,
+      "bytes": 3602
+    },
+    {
+      "source": "public/art/animation/customer.attendant.png",
+      "output": "public/art/optimized/animation/customer.attendant.webp",
+      "sourceHash": "51e7457bb42a14486425ab14d318c82141a18c9d15ee92e0074eec3f7e67aa4c",
+      "outputHash": "b74b90253c710fa1337feddca0e7318ed96faec791e02b8dc4f36db97f971b2e",
+      "visiblePixelsHash": "0a85c8c4605f8b623abcf300d6d2379ac89b9d8dc006754dbcb7f59b17bdd683",
+      "sourceBytes": 88030,
+      "bytes": 18746
+    },
+    {
       "source": "public/art/animation/customer.bard-idle.png",
       "output": "public/art/optimized/animation/customer.bard-idle.webp",
       "sourceHash": "ae00d390a7f3ff6d928184699a67aee10f069e215eb431376378abd76de976bc",
@@ -182,6 +200,60 @@
       "bytes": 21820
     },
     {
+      "source": "public/art/animation/customer.glasswright-idle.png",
+      "output": "public/art/optimized/animation/customer.glasswright-idle.webp",
+      "sourceHash": "762edfdee996ff5a592437c203110e30617647cf9c2802305df9fd482e291ab5",
+      "outputHash": "40e8329d8cd2aa4380bfb038f44737300f72e4a3d82eb11190c48c009460acf3",
+      "visiblePixelsHash": "5fef1d9d1bca34f5c6540dcbd0e519560e5bf39e491d52e342635d3ec5d8a338",
+      "sourceBytes": 11423,
+      "bytes": 2660
+    },
+    {
+      "source": "public/art/animation/customer.glasswright.png",
+      "output": "public/art/optimized/animation/customer.glasswright.webp",
+      "sourceHash": "c5e6a22c4439cc91e7d59da707ed53f8ba59c9529ecfb61cccdbccf05f62f190",
+      "outputHash": "c533d422adf230a91fad47697ba5389ad31b6c07c67031e76d8f5b91862daa6d",
+      "visiblePixelsHash": "acdf21d6526d7d2f12d371bada204deeeb25a282b5e4c7e6e1e8049c6667cd38",
+      "sourceBytes": 65537,
+      "bytes": 14476
+    },
+    {
+      "source": "public/art/animation/customer.granary-idle.png",
+      "output": "public/art/optimized/animation/customer.granary-idle.webp",
+      "sourceHash": "4a3091a85138bc139825301e13889b77329e0d140b9e32493dbca75a6cbe1772",
+      "outputHash": "06c8f6caae472996022bee494c1aaef20068216620c731426fb5079b5a6d3c2a",
+      "visiblePixelsHash": "03409cd8eeaa7c3af02797dee08fff8ff759e23bc8a8ddb30d3e978398e73568",
+      "sourceBytes": 16582,
+      "bytes": 3454
+    },
+    {
+      "source": "public/art/animation/customer.granary.png",
+      "output": "public/art/optimized/animation/customer.granary.webp",
+      "sourceHash": "f5ede814520a9b84c5f20161912d43411a24ceab93211a47d4bb2ba9beede176",
+      "outputHash": "cecdfc6c8bec60fc3570a5978cdfcba38339f6a347273e3a34efe46d582886dc",
+      "visiblePixelsHash": "5a6839aca200e77929b4ecd4a0f154414293c612d90a3e9459f37c916e79e0e4",
+      "sourceBytes": 90642,
+      "bytes": 18386
+    },
+    {
+      "source": "public/art/animation/customer.hedger-idle.png",
+      "output": "public/art/optimized/animation/customer.hedger-idle.webp",
+      "sourceHash": "3a301ac1d20fa3821bbe30d024c61542a06cd1d1fcf6e139b69b64975220c534",
+      "outputHash": "e0eac72497ac5280d4c62eb051b755ddaee2c71b181e22968d053e57c91431ca",
+      "visiblePixelsHash": "8c05a202bcc0ffbd6df7e790bffab6bf6f6c4a891f145f0613e5badae27cac88",
+      "sourceBytes": 12510,
+      "bytes": 2892
+    },
+    {
+      "source": "public/art/animation/customer.hedger.png",
+      "output": "public/art/optimized/animation/customer.hedger.webp",
+      "sourceHash": "1ca8e6ee773153e0ed8d94d6c9fb160a22f86de4d7b7d92b3d7d882ee5d247c4",
+      "outputHash": "1a485842fe4743183aa5091f1e24b51296854317fb554bc40a262f8a76b5a3b2",
+      "visiblePixelsHash": "8d79b2590b888a687893146ed80e017a946c70554d695efb4fecead9a9f9ebfe",
+      "sourceBytes": 68699,
+      "bytes": 15132
+    },
+    {
       "source": "public/art/animation/customer.herbalist-idle.png",
       "output": "public/art/optimized/animation/customer.herbalist-idle.webp",
       "sourceHash": "b6c4c777fc6bbaa6968a11755d22fc7837e2646f5de12d3691d1f406d324d7e9",
@@ -218,6 +290,24 @@
       "bytes": 20432
     },
     {
+      "source": "public/art/animation/customer.lamplighter-idle.png",
+      "output": "public/art/optimized/animation/customer.lamplighter-idle.webp",
+      "sourceHash": "b76236956771339c52adf7eecb7a0e412e3e0400effd67e8d434f44b8b7b257b",
+      "outputHash": "2b4f8ee433428f2df55e784815d5567865680b10c2778a5fe3f135818b0528ad",
+      "visiblePixelsHash": "226d8fea77dc11f7bc6e71f4ac08921193c5bdda898e6e08b9a463da23beb51e",
+      "sourceBytes": 12788,
+      "bytes": 2622
+    },
+    {
+      "source": "public/art/animation/customer.lamplighter.png",
+      "output": "public/art/optimized/animation/customer.lamplighter.webp",
+      "sourceHash": "e4e3d5692fde8647fa40a0f2e6bc9d084b2e0c8ffbbc4d0883967978d409c1d1",
+      "outputHash": "7bacb776cf2088fdad64781355f1d439aced73f6d05392919872eb3ceb3d5caf",
+      "visiblePixelsHash": "b8f85c82699941d268e911280e3321f3434f5daaebd077be6fdcaa98f40144c6",
+      "sourceBytes": 68829,
+      "bytes": 14086
+    },
+    {
       "source": "public/art/animation/customer.mason-idle.png",
       "output": "public/art/optimized/animation/customer.mason-idle.webp",
       "sourceHash": "7fefc66c5af92bb16e80818969f7a1b183dbc1d430b195ef2f776eff68cbeada",
@@ -236,6 +326,24 @@
       "bytes": 19182
     },
     {
+      "source": "public/art/animation/customer.measurer-idle.png",
+      "output": "public/art/optimized/animation/customer.measurer-idle.webp",
+      "sourceHash": "bd29bbd33e6fef7ab9b424189ec2e193d0ad8298d2cf48d45e82ef2b2f095afe",
+      "outputHash": "88a634fe03baf58d80df146aa7e3b8c09f6d6da3e4726d9b8755b41a9d9920a6",
+      "visiblePixelsHash": "c3fdabd439b243fecabd257cd9c2b30bd3ab14a39611ba50e6243833761b527a",
+      "sourceBytes": 15246,
+      "bytes": 3446
+    },
+    {
+      "source": "public/art/animation/customer.measurer.png",
+      "output": "public/art/optimized/animation/customer.measurer.webp",
+      "sourceHash": "475ade0c41b42d1503d25be08fae4e9b056d6fc4a4e74bf82591af0899fdec8d",
+      "outputHash": "07900cddd83d73a4ecf1266d183892ad3ca5e33423026f5d9343b324d034f643",
+      "visiblePixelsHash": "64546b87dd909f89314039821cc80688d777fa6743fbcfa303917af4126d4046",
+      "sourceBytes": 81479,
+      "bytes": 17890
+    },
+    {
       "source": "public/art/animation/customer.merchant-idle.png",
       "output": "public/art/optimized/animation/customer.merchant-idle.webp",
       "sourceHash": "351a3f9e0d0422b6d9058aa8355d391841874ad7a793e8cd9853da0dede8f572",
@@ -252,6 +360,96 @@
       "visiblePixelsHash": "cf47c4ce59f904cff803a28722be8b6f12ef4e07d7490f019d7bdba7da839724",
       "sourceBytes": 110496,
       "bytes": 20918
+    },
+    {
+      "source": "public/art/animation/customer.mourner-idle.png",
+      "output": "public/art/optimized/animation/customer.mourner-idle.webp",
+      "sourceHash": "9ee75f8af4b17aac46408c64668f88a1e3e3a820a4f5af78cf844f266167c914",
+      "outputHash": "49d7b64897f3693e2a865c987dc13e463b8a7aa9e51fd188938cfc4dce81b40c",
+      "visiblePixelsHash": "d48f1cb4e036eab3bdda0ab5c76e9525562d411d6e686c1feb3c7564e19d2262",
+      "sourceBytes": 14519,
+      "bytes": 3232
+    },
+    {
+      "source": "public/art/animation/customer.mourner.png",
+      "output": "public/art/optimized/animation/customer.mourner.webp",
+      "sourceHash": "dabc332b7431630b927f66054a62b93951cb72d9112ad4ddf62151abcd06cc7d",
+      "outputHash": "b0dec3a038764f5c8f653b6c6d7fc23cba0c2174e8fe20f93cf5ef14b07d80d3",
+      "visiblePixelsHash": "3e518788ce8c24e5e27d4ba2f3f58ca7f009ad4178cb138dcb1bb88dcc0d2bf8",
+      "sourceBytes": 81516,
+      "bytes": 17968
+    },
+    {
+      "source": "public/art/animation/customer.observer-idle.png",
+      "output": "public/art/optimized/animation/customer.observer-idle.webp",
+      "sourceHash": "b6884648260dcc868831aa42782c555e303be482c7860f3ddaaf114ad66b54cf",
+      "outputHash": "36b6b809e251c8cdb3ace7f3cf76bc7f14fe4ddded8d6d89ae5d704b84dacc20",
+      "visiblePixelsHash": "5975a3d7380676e8deab518e6d7b402e4f4b18691d6eccfb7adbf276b4a482cd",
+      "sourceBytes": 13031,
+      "bytes": 3032
+    },
+    {
+      "source": "public/art/animation/customer.observer.png",
+      "output": "public/art/optimized/animation/customer.observer.webp",
+      "sourceHash": "25a03c4b72ffdbb3aaef3d7f61239de4d3284db7a2145038af286be775cd57f5",
+      "outputHash": "b7dfaf74ae8669112438f496cc37075ee6aec6d2f42fa39b29f2dc2596745832",
+      "visiblePixelsHash": "dc35099c92ad0202a1dd7a30bf1439a33f13765536ba4457b84b846b4615d62e",
+      "sourceBytes": 70532,
+      "bytes": 15970
+    },
+    {
+      "source": "public/art/animation/customer.potter-idle.png",
+      "output": "public/art/optimized/animation/customer.potter-idle.webp",
+      "sourceHash": "f29977c560000178a91036847ece4be5ffa14f5fabba46140873f265b4144809",
+      "outputHash": "f8a7f4d276ce9f2bf124b8d261ee334cf6550bd0d75209c1902de576b4b0d703",
+      "visiblePixelsHash": "f9b43705501a23c2fc4ce6b67984a034eda12d34ab71ed0dae88ee828fb40fa8",
+      "sourceBytes": 15319,
+      "bytes": 2974
+    },
+    {
+      "source": "public/art/animation/customer.potter.png",
+      "output": "public/art/optimized/animation/customer.potter.webp",
+      "sourceHash": "bc0ec496b81a799a0cd0e7fdba609fbd71d0546e3604199bcf6e35f4dadff239",
+      "outputHash": "804fdad785698a7c06dc72bfbca46684ea92002d32cc501fb22d88e982dc4b0b",
+      "visiblePixelsHash": "52a609af0289e7e860a5fec853a2c02352569d6049af49504eaad9a608cc230e",
+      "sourceBytes": 79498,
+      "bytes": 15484
+    },
+    {
+      "source": "public/art/animation/customer.quartermaster-idle.png",
+      "output": "public/art/optimized/animation/customer.quartermaster-idle.webp",
+      "sourceHash": "b639d46f744b59adc006d1dcfc133685bfe98eeeaadaa593043453f855957972",
+      "outputHash": "56d6ed50d87b8b2e29e4c442c6c05c9d277ea1d23716f58a682afbc673e8401f",
+      "visiblePixelsHash": "0013d027d4d8539166c5773c88ac91f8b9ff8188cec2d3f83765136b0bc4c564",
+      "sourceBytes": 15662,
+      "bytes": 3224
+    },
+    {
+      "source": "public/art/animation/customer.quartermaster.png",
+      "output": "public/art/optimized/animation/customer.quartermaster.webp",
+      "sourceHash": "ef43d4dbc1c4ae87a2b63b512d85e43e5c63d1c6fe5ef033dfadb29fb6147b8c",
+      "outputHash": "f7da443c3928721035edac690f2eafd84e922753439ec11fe1d157ff65b445ae",
+      "visiblePixelsHash": "3489febc3dffe113f161806e10f6d1acff356d8fff18de8d0f51f46f140b91ab",
+      "sourceBytes": 86949,
+      "bytes": 17400
+    },
+    {
+      "source": "public/art/animation/customer.ringspeaker-idle.png",
+      "output": "public/art/optimized/animation/customer.ringspeaker-idle.webp",
+      "sourceHash": "2e60ca67bd44f39d9f11c7d60488ac5e2f6abbcf7576b6407ae2d407eaaf0c2f",
+      "outputHash": "b875a18f4c9f7b425aa3b5d86269049856f63fa1cb4fd1269003de366f92ac2d",
+      "visiblePixelsHash": "cc914b8a345c74340b75d55568b7d82d4dbb7bf8b98abe69642230b0255e1309",
+      "sourceBytes": 13507,
+      "bytes": 2952
+    },
+    {
+      "source": "public/art/animation/customer.ringspeaker.png",
+      "output": "public/art/optimized/animation/customer.ringspeaker.webp",
+      "sourceHash": "054e9e29ed6543461348ac298a0af11fea6cb621ad426a37573b3ceec8340619",
+      "outputHash": "d50f39c4903ac687fff4d4c90df3214d971fe8b44763240fb7263e0318355845",
+      "visiblePixelsHash": "647b447c912213e1010b1e90cffedc2b5cba6c90778d5a5346009927827d07bb",
+      "sourceBytes": 69531,
+      "bytes": 15300
     },
     {
       "source": "public/art/animation/customer.sailor-idle.png",
@@ -290,6 +488,60 @@
       "bytes": 20460
     },
     {
+      "source": "public/art/animation/customer.seedkeeper-idle.png",
+      "output": "public/art/optimized/animation/customer.seedkeeper-idle.webp",
+      "sourceHash": "41dfe18e5dbcf83c88d34efd4858119945743649f35edd513389a63207c7df04",
+      "outputHash": "e1aa8674e1ee51ee800434664e28d38b889771b766e47f15fda3ff56ba5a5a90",
+      "visiblePixelsHash": "8469a260745221cbf4921ede3a29205a759dff4070366b380d16babc1ca7a424",
+      "sourceBytes": 13307,
+      "bytes": 2844
+    },
+    {
+      "source": "public/art/animation/customer.seedkeeper.png",
+      "output": "public/art/optimized/animation/customer.seedkeeper.webp",
+      "sourceHash": "5fd1d9338b1aa5424dd04fd14b295f6c3114440e2f15752d93260cf933a69497",
+      "outputHash": "b76a4c427cad8c4b7e381c1d89d402e1190c49601e99a687e9bd83db7a3d6028",
+      "visiblePixelsHash": "6202150e9175b4d31e0c1735f46326ed6b9df56b328f1ccaec62ce21bc713608",
+      "sourceBytes": 75615,
+      "bytes": 15858
+    },
+    {
+      "source": "public/art/animation/customer.shorevoice-idle.png",
+      "output": "public/art/optimized/animation/customer.shorevoice-idle.webp",
+      "sourceHash": "3c5df494d77e911db9c8d81baed6a2ed47e6262a14ce377829ace27eb1277b9f",
+      "outputHash": "17c932dc31a624553bce8c48d1c02e943f89ef8284ad21b66f7418a969f3bf8b",
+      "visiblePixelsHash": "b128d88e4aec57800c26f44d96d0387964a9472002530de8d9b4c746bad46c7c",
+      "sourceBytes": 16614,
+      "bytes": 3812
+    },
+    {
+      "source": "public/art/animation/customer.shorevoice.png",
+      "output": "public/art/optimized/animation/customer.shorevoice.webp",
+      "sourceHash": "2589318af3eced43e62e0a7b2c359fe3d37c3ceefa0239fa5a2197d0952550cd",
+      "outputHash": "beb3d7185c40af97b60cfed5083743a313ed9b6f1b9e931d7ac556d4a0420fe4",
+      "visiblePixelsHash": "60a565cc6822c1cf983740a4f1e0892ec8c9cdc008b4bdf514bb293cd62cce68",
+      "sourceBytes": 87504,
+      "bytes": 19754
+    },
+    {
+      "source": "public/art/animation/customer.signalrider-idle.png",
+      "output": "public/art/optimized/animation/customer.signalrider-idle.webp",
+      "sourceHash": "86fd3e05816f3b4ea1b8e1ad27d5927f8e68fb9fa455c82365b07491f092e58c",
+      "outputHash": "cc20327959728e90b32d198fd7e0b20cb5a8e3e050f0cc3d9d3ea2517cb45d7f",
+      "visiblePixelsHash": "f0cc79343f24bd76992acd40a754ce3c2689c7ff72733dfd3464b523a84e58fa",
+      "sourceBytes": 11270,
+      "bytes": 2318
+    },
+    {
+      "source": "public/art/animation/customer.signalrider.png",
+      "output": "public/art/optimized/animation/customer.signalrider.webp",
+      "sourceHash": "ce0985c37fdd58f8c6a886afae2ad3d8c4a708262c66bd44b42b7f6d55ad5820",
+      "outputHash": "d18c1470e1dd77c6d199ceb8967dd69b30166277adcf4f6c69c84efaf425e51b",
+      "visiblePixelsHash": "258970fb8f9f76be36acb2afc521c1b439e9821af23c7eb2f3350b52bacc3918",
+      "sourceBytes": 63013,
+      "bytes": 12554
+    },
+    {
       "source": "public/art/animation/customer.smith-idle.png",
       "output": "public/art/optimized/animation/customer.smith-idle.webp",
       "sourceHash": "12b72b4a54d9e7d852afccf4a36c699af06fd953511a5bf10579d67ad10de2cc",
@@ -308,6 +560,24 @@
       "bytes": 18432
     },
     {
+      "source": "public/art/animation/customer.tallykeeper-idle.png",
+      "output": "public/art/optimized/animation/customer.tallykeeper-idle.webp",
+      "sourceHash": "c82e85d7d62a3f28439e2a16bc843a6b4afc1a922c5e06c9e6b1066c99bf7c6f",
+      "outputHash": "a4276897783abd6adb6ff8bc4f0da3e582be8d450e32f5e8e4c25772ff67a485",
+      "visiblePixelsHash": "d38838fc68af76c873514a9f6960382da80d047a909a7f882194e3de99260993",
+      "sourceBytes": 13001,
+      "bytes": 2748
+    },
+    {
+      "source": "public/art/animation/customer.tallykeeper.png",
+      "output": "public/art/optimized/animation/customer.tallykeeper.webp",
+      "sourceHash": "94dd8e494d8c5efb7eb2c9c814213b4a9e1f79a33fa36612466df78a7286bbcb",
+      "outputHash": "bf1521691149455557fd554e33bf63adb7a4129c2c048578d674d0cd67f0ebaf",
+      "visiblePixelsHash": "145e9bc9d03a84f67d918e9340ccef63350806a3de2e138b29746b558a13ba88",
+      "sourceBytes": 69842,
+      "bytes": 14256
+    },
+    {
       "source": "public/art/animation/customer.warden-idle.png",
       "output": "public/art/optimized/animation/customer.warden-idle.webp",
       "sourceHash": "d6281af4ec1a9d24abee21a3276e5c5e4f96a62045cca9dac6681140ebdb494c",
@@ -324,6 +594,33 @@
       "visiblePixelsHash": "3f7200f21e03144b3ecbbb518c5b38eb4b87f1c42c7c5e8b2ffd684bc2d0ae2d",
       "sourceBytes": 104529,
       "bytes": 21100
+    },
+    {
+      "source": "public/art/animation/customer.winterguest-idle.png",
+      "output": "public/art/optimized/animation/customer.winterguest-idle.webp",
+      "sourceHash": "6370f6209c71276f3eee4cdd9ba7f01749be79035e2769964ea5b25735aade5d",
+      "outputHash": "036953c9efc8c938c91945b076f5c1dea1e75b82669b3b1f15b50a7fb7e3f17b",
+      "visiblePixelsHash": "71212cc9e5329f406a0bc15ab16a42efc09501aaaf4d3983bbee1790229586dc",
+      "sourceBytes": 11956,
+      "bytes": 2852
+    },
+    {
+      "source": "public/art/animation/customer.winterguest.png",
+      "output": "public/art/optimized/animation/customer.winterguest.webp",
+      "sourceHash": "b76b6d2f73a099723059bce99baed112d36886f7249aa3d46d2a768c264c3d72",
+      "outputHash": "c4ade96e9b1adb4d785a0f2cba7ca9399c47890829ec64213dbc55fcb9e9c0d9",
+      "visiblePixelsHash": "39873dabde6818d14991d63c121cabc3bac7d9b6f3d33a166d4b0b1673b8630f",
+      "sourceBytes": 64432,
+      "bytes": 14644
+    },
+    {
+      "source": "public/art/animation/guests.png",
+      "output": "public/art/optimized/animation/guests.webp",
+      "sourceHash": "bc9f1e419d68459d4d3532b5fdc0161235d9160ad57610cc63a63f5ebcd63840",
+      "outputHash": "b21a9c2fecde2400c19b65f164bda079eb83db6fe3a8d59dd0e15fed5d9d6070",
+      "visiblePixelsHash": "4ea86b3db75b9f3f63f4c93ac1cd54cf1015d7265f95df502cd4a3fde83d0b87",
+      "sourceBytes": 1251317,
+      "bytes": 260698
     },
     {
       "source": "public/art/animation/ornament.book-idle.png",
@@ -10118,6 +10415,6 @@
       "bytes": 600
     }
   ],
-  "sourceBytes": 232128445,
-  "webpBytes": 41150780
+  "sourceBytes": 234814761,
+  "webpBytes": 41718046
 }

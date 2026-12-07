@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.lamplighter",
+  "inputHash": "a2f2d3a743e40a822fb668e233391ff78f69879996886b0190ec570286f59d95",
+  "specificationHash": "22848c7c43f51e79f2668729e7619f2a881aa6045ed7ecb0b910a0fc19891670",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.lamplighter/idle/se/0",
+      "hash": "226d8fea77dc11f7bc6e71f4ac08921193c5bdda898e6e08b9a463da23beb51e",
+      "colors": 27,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5158,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 8,
+        "w": 65,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.lamplighter/idle/se/1",
+      "hash": "d0f3763437329778afb1080122da990a4b104d6fdf431c52b8ad1377a48bdaf5",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5052,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 8,
+        "w": 64,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.lamplighter/walk/se/0",
+      "hash": "fd162e0eb2128e01abcf1bda08aff1b1a016c8d47bb8bf0e7d9203a3a2014b09",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4968,
+      "padding": 8,
+      "bounds": {
+        "x": 27,
+        "y": 10,
+        "w": 74,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.lamplighter/walk/se/1",
+      "hash": "6e816650d79e920201f49d61df1f02344a3aaad34bf7c6be9b5f4f15ebb85c59",
+      "colors": 27,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4473,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 11,
+        "w": 70,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.lamplighter/walk/se/2",
+      "hash": "295af36a44e35dd006706ad10d216fedb5c44cabf220d6142099f27f440d0a49",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4621,
+      "padding": 8,
+      "bounds": {
+        "x": 26,
+        "y": 12,
+        "w": 76,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.lamplighter/walk/se/3",
+      "hash": "dd071bf7b50908dc9dc2618d7f273b25f7a2dcee645a0c2fd74455cea3319feb",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4090,
+      "padding": 8,
+      "bounds": {
+        "x": 33,
+        "y": 13,
+        "w": 61,
+        "h": 139
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

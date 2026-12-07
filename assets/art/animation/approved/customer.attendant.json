@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "customer.attendant",
+  "type": "unit",
+  "status": "APPROVED",
+  "version": 1,
+  "nativeResolution": {
+    "width": 128,
+    "height": 160
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "customer.attendant"
+  ],
+  "prompt": "Use case: stylized-concept. Production pixel-art animation sprite sheet for Theandril: Hearth & Card, a cozy dark medieval card tavern. Rich hand-placed pixel clusters, detailed cloth folds, warm amber rim light, deep umber and desaturated moss palette, realistic adult proportions, isometric three-quarter facing southeast. EXACT grid 6 columns x 3 rows. Landscape 1536x1024. The background everywhere outside the figures is one perfectly flat solid chroma-key magenta RGB(255,0,255), including every gap between arms, legs and props; no checkerboard, gradient, floor, cast shadow, text or grid lines. No magenta, pink or violet anywhere on the characters. Each row is ONE consistent character in SIX evenly spaced full-body poses, same scale and costume, feet aligned along the row baseline. Generous empty margin between cells; all heads, horns, hats, props, hands and feet fully inside each cell. Columns 1 and 2: two subtle idle breathing poses; columns 3,4,5,6: four distinct sequential walk-cycle poses (left step, passing, right step, passing), articulate legs and arms, no sliding whole image. Keep head size, face, props and light consistent across poses. No scenery or effects outside silhouettes. No weapons drawn, no crowns, no magic effects. The three rows from top to bottom depict: Row 1: Corra: a sturdy human woman quartermaster in a faded vermilion and undyed canvas coat with patched repair panels, one dull pewter shoulder plate, a broad leather document roll case slung across her back and a ledger in her hand. Row 2: Tessaly: a human hospice attendant in a washed-blue hooded service coat over plain linen with beeswax-yellow trim, carrying a soot-black caged lantern with two small shutters and a folded clean cloth over one arm. Row 3: Wessa: a human seed keeper in ash-white and smoked-orange layered work clothes with a muted sulfur-green scarf, a pale ceramic face screen pushed up on top of her head and two small clay seed jars on a shoulder strap.\n",
+  "frames": [
+    {
+      "id": "customer.attendant/idle/se/0",
+      "direction": "se",
+      "state": "idle",
+      "index": 0,
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.attendant-0.png"
+    },
+    {
+      "id": "customer.attendant/idle/se/1",
+      "direction": "se",
+      "state": "idle",
+      "index": 1,
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.attendant-1.png"
+    },
+    {
+      "id": "customer.attendant/walk/se/0",
+      "direction": "se",
+      "state": "walk",
+      "index": 0,
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.attendant-2.png"
+    },
+    {
+      "id": "customer.attendant/walk/se/1",
+      "direction": "se",
+      "state": "walk",
+      "index": 1,
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.attendant-3.png"
+    },
+    {
+      "id": "customer.attendant/walk/se/2",
+      "direction": "se",
+      "state": "walk",
+      "index": 2,
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.attendant-4.png"
+    },
+    {
+      "id": "customer.attendant/walk/se/3",
+      "direction": "se",
+      "state": "walk",
+      "index": 3,
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.attendant-5.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 2,
+        "fps": 1.5384615384615385,
+        "loop": true
+      },
+      "walk": {
+        "frames": 4,
+        "fps": 7.142857142857143,
+        "loop": true
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "d53737eeaf64c3100c1c30c3723e5b33b76daecd7112ae063a27ac4098e73eae",
+    "sourceRefs": [
+      "assets/art/source/animation/shelters-original.png",
+      "assets/art/source/animation/shelters-prompt.txt",
+      "assets/art/source/animation/shelters.generation.json"
+    ],
+    "licenseNotes": [
+      "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+    ]
+  },
+  "createdAt": "2026-12-07T04:00:37.085Z",
+  "referenceHashes": [
+    "890c6712d320af9cf43e8d0fc537322f14c9d1f463863194f036e26ed3c40126"
+  ],
+  "processing": [
+    {
+      "tool": "hearth-animation-extraction",
+      "version": "1",
+      "profile": "shared-scale-foot-registration-alpha220-nearest",
+      "settingsHash": "47b62bcf02fc159a086087dbd02a6800f9bb4979aff6ef571ba95fe999fdaf2d",
+      "inputHash": "890c6712d320af9cf43e8d0fc537322f14c9d1f463863194f036e26ed3c40126",
+      "outputHash": "43ef6978eea49d9b3af25ea6e94c11d5f0feaa28b62bce8a68ad003865826d77"
+    }
+  ],
+  "validation": {
+    "score": 100,
+    "passed": true,
+    "reportPath": "assets/art/animation/reports/customer.attendant.json"
+  },
+  "review": {
+    "reviewer": "Claude visual review (Hearth & Card session)",
+    "reviewedAt": "2026-12-07T04:01:01.369Z",
+    "notes": "Washed-blue hooded service coat with beeswax trim, shuttered caged lantern and folded cloth consistent; lantern glow stays inside the cage; walk reads clearly.",
+    "evidencePaths": [
+      "assets/art/animation/reviews/customer.attendant.png"
+    ],
+    "inputHash": "35702bdd8db66286c3a4e0c1ecc7fd04aa5e42a2529c9ee263b97cff0503b0ca"
+  },
+  "constraints": {
+    "transparentPadding": 4,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 48,
+    "requireMotion": true,
+    "terrain": "none"
+  }
+}

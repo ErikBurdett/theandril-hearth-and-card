@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.glasswright",
+  "inputHash": "8ad254213e1c0af2e7d1d096e03a1dfa6fb2d28825ee1c6869dc38feb962b438",
+  "specificationHash": "6f51185abf4a7bbac598500a220c30e2e5d44959886580a851df2c69aa509a54",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.glasswright/idle/se/0",
+      "hash": "5fef1d9d1bca34f5c6540dcbd0e519560e5bf39e491d52e342635d3ec5d8a338",
+      "colors": 47,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4460,
+      "padding": 8,
+      "bounds": {
+        "x": 38,
+        "y": 8,
+        "w": 53,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.glasswright/idle/se/1",
+      "hash": "7795be81c8f4fa84b6bb295eb794547368356fbc74985655acac1f0aa29589da",
+      "colors": 48,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4453,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 8,
+        "w": 54,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.glasswright/walk/se/0",
+      "hash": "ce20312dd4d14a0b22abc3b0b2f26933cc41ee9103021962360ee404cd63f6d1",
+      "colors": 50,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4613,
+      "padding": 8,
+      "bounds": {
+        "x": 33,
+        "y": 10,
+        "w": 61,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.glasswright/walk/se/1",
+      "hash": "9c078821147ecc61d62dc3d27f73bf0fd4e330bf7ad66d1b6b65cce7fb19c6b6",
+      "colors": 45,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4085,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 9,
+        "w": 53,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.glasswright/walk/se/2",
+      "hash": "b35efef5dfc7eff5ec8cf2a2261bed0f0c9f84ffecf1c46b61e59292f0eedf2b",
+      "colors": 47,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4528,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 10,
+        "w": 69,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.glasswright/walk/se/3",
+      "hash": "7107b0538251767736c1df2a6ae86d149624e98257b27f805b2998a87fc0412f",
+      "colors": 51,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 3956,
+      "padding": 8,
+      "bounds": {
+        "x": 38,
+        "y": 10,
+        "w": 52,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

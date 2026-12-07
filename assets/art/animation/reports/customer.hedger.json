@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.hedger",
+  "inputHash": "902bf088406a061a380d551d12864c8c05b03bab88afd22d4aa61f68b0e55ee3",
+  "specificationHash": "ce0606109242538fb701a3de1e9c476b6d583bae99db5c00afecb3a7027e7b3d",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.hedger/idle/se/0",
+      "hash": "8c05a202bcc0ffbd6df7e790bffab6bf6f6c4a891f145f0613e5badae27cac88",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5184,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 11,
+        "w": 65,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.hedger/idle/se/1",
+      "hash": "9c99b65eeaee5ce3959fbf598cba214902f918707893a0c1f0e84226d8c75e18",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5100,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 8,
+        "w": 64,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.hedger/walk/se/0",
+      "hash": "f9d32ce20c242da93d073951765c439d58092b839b5f6bc7a521b4676ee6c6cd",
+      "colors": 33,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5029,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 11,
+        "w": 69,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.hedger/walk/se/1",
+      "hash": "89f0bc11f805d96c61bce33f93b2d1c8237fd04d4e4b45212bcd08af73aa63dc",
+      "colors": 31,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4356,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 11,
+        "w": 63,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.hedger/walk/se/2",
+      "hash": "8015269bd34c8a1013965ea92e02e29a04ba9f8763db0fbad572b97b5b72bafd",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4989,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 10,
+        "w": 64,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.hedger/walk/se/3",
+      "hash": "99dd5bd981f2309c881f5b7df5212f528c455399ac904fb16187c982003032fd",
+      "colors": 31,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4368,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 10,
+        "w": 64,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

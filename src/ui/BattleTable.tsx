@@ -39,6 +39,8 @@ import {
   heroes,
   resources,
   presets,
+  rivalProfileNames,
+  rivalProfiles,
   stats,
   type Owner,
   type Target,
@@ -276,11 +278,19 @@ export function BattleTable({
             value={opponent}
             onChange={(e) => setOpponent(e.target.value)}
           >
-            {duelists.map((p) => (
-              <option key={p.id} value={p.id}>
-                {p.name} · {presets.find((d) => d.id === p.deck)!.name}
-              </option>
-            ))}
+            {rivalProfiles
+              .filter((profile) => duelists.some((p) => p.profile === profile))
+              .map((profile) => (
+                <optgroup key={profile} label={rivalProfileNames[profile]}>
+                  {duelists
+                    .filter((p) => p.profile === profile)
+                    .map((p) => (
+                      <option key={p.id} value={p.id}>
+                        {p.name} · {presets.find((d) => d.id === p.deck)!.name}
+                      </option>
+                    ))}
+                </optgroup>
+              ))}
           </select>
         </label>
         <RivalRecord game={game} guestId={opponent} send={send} />

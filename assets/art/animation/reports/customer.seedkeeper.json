@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.seedkeeper",
+  "inputHash": "0ccd1f56a70383f951e9f21492c8b4cc1710305b37d4a799155c802497266345",
+  "specificationHash": "cce18c838ff49d42bb4709251b5ec890f71159ac66e18075c6332da988bbd918",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.seedkeeper/idle/se/0",
+      "hash": "8469a260745221cbf4921ede3a29205a759dff4070366b380d16babc1ca7a424",
+      "colors": 23,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5279,
+      "padding": 8,
+      "bounds": {
+        "x": 35,
+        "y": 8,
+        "w": 57,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seedkeeper/idle/se/1",
+      "hash": "9e2d851f02c3fc164143a3e44b7615296cb90ca6e461d526b10e10ae74e19cf4",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5273,
+      "padding": 8,
+      "bounds": {
+        "x": 35,
+        "y": 8,
+        "w": 57,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seedkeeper/walk/se/0",
+      "hash": "73451949fbc220d2e030e9b697f42e23b9be087ef32f4fcc991b9fa24395afc7",
+      "colors": 25,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5352,
+      "padding": 8,
+      "bounds": {
+        "x": 27,
+        "y": 10,
+        "w": 74,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seedkeeper/walk/se/1",
+      "hash": "98e04f8300f0014df240b2cd6f0407b0301cd5e0ddc163a59e01669848463288",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4600,
+      "padding": 8,
+      "bounds": {
+        "x": 36,
+        "y": 11,
+        "w": 56,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seedkeeper/walk/se/2",
+      "hash": "1d17c250e27fa9ec82a3edb146049fbf2d9b292ace1a3e544b39752a94b8d5ef",
+      "colors": 25,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5337,
+      "padding": 8,
+      "bounds": {
+        "x": 26,
+        "y": 12,
+        "w": 76,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seedkeeper/walk/se/3",
+      "hash": "15a084ee2cc5d4920468604296189587f4cb75ef736f261fad94083e6e4c9310",
+      "colors": 27,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4545,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 12,
+        "w": 54,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

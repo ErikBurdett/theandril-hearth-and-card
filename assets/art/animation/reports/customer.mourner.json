@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.mourner",
+  "inputHash": "734b5f9508b66095760ccaaa4c02a67ef7b66863d57c2b13eeedd0a33800fa5c",
+  "specificationHash": "7041d237dac935d18b3b51216fc281fd3cf01505f66ae66247b1ec1c9c28fbcd",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.mourner/idle/se/0",
+      "hash": "d48f1cb4e036eab3bdda0ab5c76e9525562d411d6e686c1feb3c7564e19d2262",
+      "colors": 39,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5742,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 8,
+        "w": 54,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.mourner/idle/se/1",
+      "hash": "b7423cfc1edbe775ece2a9a312cc634960b45af0076144aa5f25395257fa789a",
+      "colors": 37,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5681,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 8,
+        "w": 53,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.mourner/walk/se/0",
+      "hash": "cfcc969db4971a0e93dc3510ca563567680ec10819d08657f806538eab8b92c6",
+      "colors": 40,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5737,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 11,
+        "w": 70,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.mourner/walk/se/1",
+      "hash": "bf1ba12458ff0bf85df39d5ca00626719eca65906d74e6e2c5cffc538f7619d1",
+      "colors": 41,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4927,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 10,
+        "w": 54,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.mourner/walk/se/2",
+      "hash": "7fc537e4dd9e63fe45a6beadbff082f27b3c173c64d27c0833bd45369ce6dd8d",
+      "colors": 40,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5589,
+      "padding": 8,
+      "bounds": {
+        "x": 27,
+        "y": 12,
+        "w": 73,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.mourner/walk/se/3",
+      "hash": "5faf1fb240c425bb22251caf29a191caa7a959e9ad66c28429cdb7706a68b694",
+      "colors": 42,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4715,
+      "padding": 8,
+      "bounds": {
+        "x": 39,
+        "y": 12,
+        "w": 49,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}
