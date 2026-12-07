@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.soundinghand",
+  "inputHash": "d43856e136c69ef85d7d910f3dda93763dbda778b71eaf3b3b3fb6a82b0cac50",
+  "specificationHash": "396af79031b9d56a70e9edb6fcd987eec0fe70cbca01c2d0b6235980f725791f",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.soundinghand/idle/se/0",
+      "hash": "16046d31cd44451a07fe4bf5aea5f23636935583c5edd7e30b34a7d48c7a88ba",
+      "colors": 36,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5034,
+      "padding": 8,
+      "bounds": {
+        "x": 36,
+        "y": 8,
+        "w": 56,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.soundinghand/idle/se/1",
+      "hash": "edb3b0c0c94dd005bf92a37416ed784bfe1fd90859c3055ed8b44c10f0be80ad",
+      "colors": 37,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4884,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 8,
+        "w": 53,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.soundinghand/walk/se/0",
+      "hash": "46a70592439a81727fb54adc4e471f04f755eda65141dc6a69360b84e42dc7e2",
+      "colors": 38,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4670,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 11,
+        "w": 63,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.soundinghand/walk/se/1",
+      "hash": "4a972b7660d0be4fb0d840158bd0e700c4de1120dd7a7108b7789c3f27d04366",
+      "colors": 37,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4557,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 10,
+        "w": 54,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.soundinghand/walk/se/2",
+      "hash": "4d731f4d411c62c2c4a372893a82d623eb5cd5796dbf689790cbe09900168714",
+      "colors": 40,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4718,
+      "padding": 8,
+      "bounds": {
+        "x": 30,
+        "y": 10,
+        "w": 67,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.soundinghand/walk/se/3",
+      "hash": "3e8194303a1ab90e3c0b9637c84e6c1933310e94323adb092ea11e1d6adfa78e",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4116,
+      "padding": 8,
+      "bounds": {
+        "x": 39,
+        "y": 12,
+        "w": 49,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

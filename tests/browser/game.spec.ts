@@ -427,7 +427,7 @@ test("resource art, hidden opponent hand, drag-to-play and pausable decision win
   await page.getByRole("button", { name: "Duel table", exact: true }).click();
   await expect(
     page.locator('select[aria-label="Opponent strategy"] option'),
-  ).toHaveCount(36);
+  ).toHaveCount(41);
   await page
     .getByRole("combobox", { name: "Opponent strategy" })
     .selectOption("smith");
