@@ -24,7 +24,8 @@ const motifs = [
   "unit.mage",
   "settlement.village.ashen_compact",
 ];
-const motif = (set: CardSet) => motifs[set.release - 1];
+// Releases after the original eight have their own covers; the guard motif is a last resort.
+const motif = (set: CardSet) => motifs[set.release - 1] ?? "unit.guard";
 export function Art({ set, small = false }: { set: CardSet; small?: boolean }) {
   const cover = cardIllustration(setCoverId(set));
   return (
@@ -199,7 +200,11 @@ export function CardView({
           <strong>{card.name}</strong>
         )}
         <span
-          title={`${card.cost - card.colored} generic and ${card.colored} ${card.color} mana`}
+          title={
+            isResource(card)
+              ? "Resources cost nothing to play: one per turn."
+              : `${Math.max(0, card.cost - card.colored)} generic and ${card.colored} ${card.color} mana`
+          }
         >
           {isResource(card)
             ? "RESOURCE"

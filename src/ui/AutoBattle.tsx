@@ -127,7 +127,9 @@ export function AutoBattle({
             {b.result !== "playing"
               ? b.result === "won"
                 ? "Victory"
-                : "Defeat"
+                : b.result === "drawn"
+                  ? "Draw"
+                  : "Defeat"
               : b.autoplay
                 ? "Autoplay"
                 : "Paused"}

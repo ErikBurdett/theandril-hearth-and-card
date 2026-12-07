@@ -29,9 +29,11 @@ export function RivalRecord({
   compact?: boolean;
   send?: (command: Command) => boolean;
 }) {
-  const guest = duelists.find((entry) => entry.id === guestId)!;
+  const guest = duelists.find((entry) => entry.id === guestId);
   const record = game.rivals[guestId];
-  const recipe = presets.find((entry) => entry.id === guest.deck)!;
+  const recipe = presets.find((entry) => entry.id === guest?.deck);
+  // A guest or recipe this build no longer seats leaves the table usable.
+  if (!guest || !recipe) return null;
   const learned = recipeUnlocked(game, guest.deck);
   const needed = new Map<string, number>();
   for (const id of presetDeck(guest.deck))
@@ -85,10 +87,8 @@ export function RivalRecord({
           {record.last.learnedRecipe && (
             <p>
               Learned{" "}
-              {
-                presets.find((entry) => entry.id === record.last.learnedRecipe)!
-                  .name
-              }{" "}
+              {presets.find((entry) => entry.id === record.last.learnedRecipe)
+                ?.name ?? "a recipe"}{" "}
               at this meeting.
             </p>
           )}

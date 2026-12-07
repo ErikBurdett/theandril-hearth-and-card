@@ -10,13 +10,17 @@ export function BattlePresentation({
   pointer,
   held,
   selected,
-  target,
+  attackTargets = {},
+  spellTarget,
 }: {
   battle: Battle;
   pointer: Point | null;
   held?: string;
   selected: number[];
-  target?: string;
+  /** The drop zone each planned attacker is heading for, by permanent uid. */
+  attackTargets?: Record<number, string>;
+  /** The pending spell or ability's chosen destination. */
+  spellTarget?: string;
 }) {
   const [lines, setLines] = useState<
     { from: Point; to: Point; kind: string }[]
@@ -43,7 +47,13 @@ export function BattlePresentation({
           : a.blocker !== null
             ? [a.blocker]
             : [];
-        if (!blockers.length)
+        const attacker = b[b.active].board.find((p) => p.uid === a.uid);
+        // A blocked attacker whose blockers left deals no damage unless it has Overrun.
+        const reaches =
+          !a.blocked ||
+          (!!attacker &&
+            cardById[attacker.cardId].keywords.includes("trample"));
+        if (!blockers.length && reaches)
           add(
             point(`[data-permanent="${a.uid}"]`),
             point(
@@ -62,7 +72,9 @@ export function BattlePresentation({
         for (const uid of selected)
           add(
             point(`[data-permanent="${uid}"]`),
-            point(`[data-battle-drop="${target || "enemy:hearth"}"]`),
+            point(
+              `[data-battle-drop="${attackTargets[uid] ?? "enemy:hearth"}"]`,
+            ),
             "planned",
           );
       if (pointer && held) {
@@ -77,16 +89,23 @@ export function BattlePresentation({
             : pointer,
           "spell",
         );
-      } else if (held && target)
+      } else if (held && spellTarget)
         add(
           point(".casting-ribbon"),
-          point(`[data-battle-drop="${target}"]`),
+          point(`[data-battle-drop="${spellTarget}"]`),
           "spell",
         );
       setLines(next);
     };
     update();
-    const frame = requestAnimationFrame(update);
+    // Follow tapping and arrival transitions for a moment after each change.
+    const settle = performance.now() + 500;
+    let frame = 0;
+    const follow = () => {
+      update();
+      if (performance.now() < settle) frame = requestAnimationFrame(follow);
+    };
+    frame = requestAnimationFrame(follow);
     window.addEventListener("resize", update);
     document.addEventListener("scroll", update, true);
     return () => {
@@ -101,7 +120,8 @@ export function BattlePresentation({
     pointer?.y,
     held,
     selected.join(","),
-    target,
+    JSON.stringify(attackTargets),
+    spellTarget,
   ]);
   return createPortal(
     <>

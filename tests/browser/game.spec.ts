@@ -46,6 +46,11 @@ test(
         () => document.documentElement.scrollHeight <= innerHeight + 1,
       ),
     ).toBe(true);
+    // Movement keys still walk while a tavern control keeps focus after a click.
+    await page.getByRole("button", { name: "Zoom in" }).click();
+    for (const key of ["ArrowUp", "ArrowRight", "ArrowLeft", "ArrowDown"])
+      await page.keyboard.press(key);
+    await expect(page.locator('[data-player-animation="walk"]')).toHaveCount(1);
   },
 );
 test(
@@ -58,6 +63,22 @@ test(
       .first()
       .click();
     await expect(page.getByTestId("gold")).toHaveText("700");
+    // A shelf price can be cleared and retyped; only a whole 1–60 price is sent.
+    const price = page.locator(".product-controls input[type=number]").first();
+    await price.fill("");
+    await expect(price).toHaveValue("");
+    await price.fill("47");
+    await price.press("Enter");
+    await expect
+      .poll(() =>
+        page.evaluate(() =>
+          Object.values(
+            JSON.parse(localStorage.getItem("hearth-hollow-v1")!)
+              .products as Record<string, { price: number }>,
+          ).some((p) => p.price === 47),
+        ),
+      )
+      .toBe(true);
     await page.getByRole("button", { name: "Open shop", exact: true }).click();
     await expect(page.getByText("5 incoming", { exact: true })).not.toBeVisible(
       {

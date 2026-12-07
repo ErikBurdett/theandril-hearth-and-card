@@ -805,13 +805,13 @@ export function BattleTable({
         pointer={pointer}
         held={dragged?.id ?? pending?.id}
         selected={attackers}
-        target={
-          pending
-            ? pending.destination
-            : attackHero
-              ? `enemy:hero:${attackHero}`
-              : "enemy:hearth"
-        }
+        attackTargets={Object.fromEntries(
+          attackers.map((uid) => {
+            const hero = destinations[uid] ?? attackHero;
+            return [uid, hero ? `enemy:hero:${hero}` : "enemy:hearth"];
+          }),
+        )}
+        spellTarget={pending?.destination}
       />
       <div className="battle-status-strip">
         <span>{b.fullControl ? "Full control" : "Assisted responses"}</span>
