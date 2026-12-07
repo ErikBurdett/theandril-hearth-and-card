@@ -1,5 +1,9 @@
 # Hearth & Card implementation status
 
+## Balance pass 6: Keep the Common Works · December 7, 2026
+
+The weakest recipe left after pass 5 trades its readying sorcery, mana rock, archive and two small bodies for two anthems, a removal spell and two Skyborne companions, keeping its binding, rally and most Red Sluice companions. Round robin: 29.6% → 47.2% as the keeper's and 32.4% → 47.2% as a rival, keeper overall 52.2%, no draws or unfinished duels; next-three keeper 52.6%. Its defensive second pilot, Hollis Lockeleven, reads 55.6% (48.1% before). No card definition changed; the recipe digest is regenerated in the full Living Sets fixture. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-6--december-7-2026).
+
 ## Published · December 6, 2026
 
 Published: main `3cb76ec` to `gh-pages` (`41e2b1d`), the first publish since `eb3275d`. It carries pull requests #72, #79 and #81 to #88: three First Keepers' abilities and targeted arrival damage, practice checkmarks in a borrowed-recipe duel, the reviewed shop, pack and table panels with unreadable ledgers kept aside, three 0.187 and the toolchain, thirty guests with every guest drawn, balance passes 4 and 5, and the six culture guests. The Pages build completed, the live index is identical to the local build, and the deployment-path smoke passed 4/4 before and the live smoke 4/4 after. The publish gate ran the ordinary suite (56/56, 2.1 min at two workers). Its save fixture is `published-3cb76ec-save.json`. The provenance archives `art-guests-v1` and `art-culture-guests-v1` are built but not published; that release step waits for the owner.
