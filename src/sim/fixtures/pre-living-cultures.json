@@ -2,6 +2,7 @@
   "sourceCommit": "5da67e3d0bb0d299b03b4db7d8afc3d85888ab36",
   "cardCount": 640,
   "cardHash": "45a05c262a8ce4524d56bd48d41a53599c9f722698ba8a86b00ec1482df2086e",
+  "cardHashAfterKeeperRevision": "6c27c2f28257ef1f8c5184bae37a5c8107e76735037d9dfad327b307e9021531",
   "decks": {
     "fellowship": "e3e728b357a20f98d54158c0964651699d814637b88c9960fb39da9d657cc125",
     "tempo": "c4305cbf6c93ddc7e8838e7c140088bd81c217c7bc3c72d1dda6893fbb28c1ff",

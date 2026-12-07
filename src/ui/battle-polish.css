@@ -764,3 +764,14 @@
     display: none;
   }
 }
+
+.spell-stack .stack-reading {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  overflow-wrap: anywhere;
+}
+.polished-arena .spell-stack .stack-reading small {
+  color: #f1dfb8;
+  line-height: 1.3;
+}

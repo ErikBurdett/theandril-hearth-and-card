@@ -1102,11 +1102,7 @@ export function playReason(b: Battle, c: Card) {
     return "Only instants can respond here; wait for your main phase and an empty stack.";
   const payment = paymentPreview(b, c);
   if (payment.error) return payment.error;
-  if (
-    ["Instant", "Sorcery"].includes(c.type) &&
-    !validateTarget(b, c.effect, null) &&
-    !legalTargets(b, c.effect).length
-  )
+  if (requiresTarget(castEffect(c)) && !legalTargets(b, c.effect).length)
     return "No legal target on the table.";
   return "";
 }
@@ -1119,23 +1115,47 @@ export function affordable(s: Side, c: Card) {
     return false;
   }
 }
+export function requiresTarget(effect: Effect) {
+  return [
+    "damage",
+    "destroy",
+    "bounce",
+    "pump",
+    "counter",
+    "bind",
+    "renew",
+  ].includes(effect);
+}
+
+export function castEffect(c: Card): Effect {
+  return c.type === "Instant" || c.type === "Sorcery" || c.type === "Creature"
+    ? c.effect
+    : "none";
+}
+
+function cardTarget(
+  card: Card,
+  owner: Owner,
+  target: Target | null,
+): Target | null {
+  // Older saves and commands aimed arrival damage at the opposing hearth implicitly.
+  if (card.type === "Creature" && card.effect === "damage" && !target)
+    return { side: other(owner), kind: "hearth" };
+  return requiresTarget(castEffect(card)) ? target : null;
+}
+
+export function stackTarget(item: Battle["stack"][number]): Target | null {
+  if (item.ability)
+    return requiresTarget(item.effect as Effect) ? item.target : null;
+  return cardTarget(cardById[item.cardId], item.owner, item.target);
+}
+
 export function validateTarget(
   b: Battle,
   effect: Effect,
   target: Target | null,
 ) {
-  if (
-    ![
-      "damage",
-      "destroy",
-      "bounce",
-      "pump",
-      "counter",
-      "bind",
-      "renew",
-    ].includes(effect)
-  )
-    return true;
+  if (!requiresTarget(effect)) return true;
   if (!target) return false;
   if (effect === "counter")
     return (
@@ -1245,10 +1265,8 @@ function cast(b: Battle, owner: Owner, index: number, target: Target | null) {
   }
   if (c.type !== "Instant" && !main)
     throw Error("Only instants can be cast at this time.");
-  if (
-    (c.type === "Instant" || c.type === "Sorcery") &&
-    !validateTarget(b, c.effect, target)
-  )
+  const destination = cardTarget(c, owner, target);
+  if (!validateTarget(b, castEffect(c), destination))
     throw Error("Choose a legal target before casting.");
   pay(me, c, owner === "player" ? b.reserveColor : null);
   me.hand.splice(index, 1);
@@ -1260,8 +1278,7 @@ function cast(b: Battle, owner: Owner, index: number, target: Target | null) {
     cardId: c.id,
     effect: c.effect,
     amount: c.amount,
-    // A permanent carries no target: its enter effect aims at the hearth when it resolves.
-    target: c.type === "Instant" || c.type === "Sorcery" ? target : null,
+    target: destination,
     ability: false,
   });
   log(
@@ -1280,10 +1297,7 @@ function resolveTop(b: Battle) {
   const before = publicTable(b);
   const c = cardById[item.cardId];
   const facts: string[] = [];
-  if (
-    (item.ability || c.type === "Instant" || c.type === "Sorcery") &&
-    !validateTarget(b, item.effect as Effect, item.target)
-  )
+  if (!validateTarget(b, item.effect as Effect, stackTarget(item)))
     facts.push("The target was no longer legal; the effect did not resolve.");
   const countered =
     item.effect === "counter" &&
@@ -1343,13 +1357,7 @@ function resolveTopEffect(b: Battle) {
       );
     }
     if (c.effect !== "none")
-      applyEffect(
-        b,
-        owner,
-        c.effect,
-        c.amount,
-        c.effect === "damage" ? { side: other(owner), kind: "hearth" } : null,
-      );
+      applyEffect(b, owner, c.effect, c.amount, stackTarget(item));
   } else {
     applyEffect(b, owner, c.effect, c.amount, item.target);
     b[owner].grave.push(c.id);
@@ -1797,19 +1805,20 @@ export function responseChoice(
   const foe = other(owner),
     me = b[owner],
     spell = cardById[top.cardId],
+    destination = stackTarget(top),
     hand = me.hand
       .map((id, index) => ({ c: cardById[id], index }))
       .filter(({ c }) => c.type === "Instant" && affordable(me, c)),
     // Only a companion can be saved with a pump; a Hero's loyalty is not toughness.
     threatened =
-      top.target?.side === owner && top.target.kind === "creature"
-        ? me.board.find((p) => p.uid === top.target?.uid)
+      destination?.side === owner && destination.kind === "creature"
+        ? me.board.find((p) => p.uid === destination.uid)
         : undefined,
     atMyHearth =
-      top.target?.side === owner &&
-      top.target.kind === "hearth" &&
+      destination?.side === owner &&
+      destination.kind === "hearth" &&
       top.effect === "damage",
-    pointed = top.target?.side === owner,
+    pointed = destination?.side === owner,
     lethalToMe = atMyHearth && top.amount >= me.hp + me.shield,
     worth = spell.type === "Hero" || spell.cost >= 3 || pointed;
   // A damage instant that reaches the opposing hearth ends the duel at once.
@@ -1865,7 +1874,7 @@ export function responseChoice(
       defensive: worth,
       recursive: worth,
       evasive: worth,
-      hero: worth || top.target?.kind === "hero",
+      hero: worth || destination?.kind === "hero",
     }[profile];
   if (counter && counterWanted)
     return {
@@ -2030,7 +2039,7 @@ function activateHero(
     cardId: p.cardId,
     effect: ability.effect,
     amount: ability.amount,
-    target,
+    target: requiresTarget(ability.effect) ? target : null,
     ability: true,
   });
   stateActions(b);
@@ -2141,16 +2150,11 @@ export function plannedCast(
       )
       .map((entry) => ({
         ...entry,
-        target:
-          entry.c.type === "Instant" || entry.c.type === "Sorcery"
-            ? aiTarget(b, entry.c.effect, entry.c.amount, profile, owner)
-            : null,
+        target: requiresTarget(castEffect(entry.c))
+          ? aiTarget(b, entry.c.effect, entry.c.amount, profile, owner)
+          : null,
       }))
-      .filter(
-        ({ c, target }) =>
-          (c.type !== "Instant" && c.type !== "Sorcery") ||
-          validateTarget(b, c.effect, target),
-      )
+      .filter(({ c, target }) => validateTarget(b, castEffect(c), target))
       .map((entry) => ({
         ...entry,
         score: castScore(b, entry.c, profile, owner),
@@ -2193,7 +2197,10 @@ function abilityValue(
   if (a.effect === "shield") value = 2;
   if (a.effect === "rally") value = 3;
   if (a.effect === "pump") value = 2;
-  if (a.effect === "recall") value = 4 + (profile === "recursive" ? 2 : 0);
+  if (a.effect === "recall")
+    value = me.grave.some((id) => cardById[id].type === "Creature")
+      ? 4 + (profile === "recursive" ? 2 : 0)
+      : -1;
   if (p.loyalty + a.loyalty <= 0 && value < 50)
     value -= profile === "hero" ? 100 : 3;
   if (profile === "hero" && a.loyalty > 0) value += 1;

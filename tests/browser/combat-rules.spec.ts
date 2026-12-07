@@ -1,7 +1,7 @@
 import { docScreenshot, reviewCases } from "./screenshots";
 import { test, expect, type Page } from "@playwright/test";
 import { createGame, applyCommand, type Game } from "../../src/sim/game";
-import { cards } from "../../src/content/catalog";
+import { cards, cardById } from "../../src/content/catalog";
 import { duelists } from "../../src/content/tavern";
 import type { Permanent } from "../../src/sim/battle";
 const perm = (
@@ -215,12 +215,16 @@ test("a Gather trigger waits on the stack, cannot be countered, and grows its co
   b.active = "player";
   b.phase = "main";
   b.player.landDrops = 0;
-  b.player.hand = [resource.id];
+  const arrival = cardById["the-quiet.26"];
+  b.player.hand = [resource.id, arrival.id];
+  b.player.mana[arrival.color] = arrival.cost;
   b.enemy.hand = [];
-  b.player.board = [perm(gather.id, 401)];
-  b.enemy.board = [];
+  b.player.board = [perm(gather.id, 401), perm("iron-covenant.70", 402)];
+  b.enemy.board = [perm("saltwind.70", 800)];
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.setViewportSize({ width: 390, height: 844 });
   await restore(page, g);
-  // Selecting the only resource in hand plays it; its Gather trigger then waits.
+  // Selecting the resource plays it; its Gather trigger then waits.
   await page.locator(".hand-card").first().click();
   const stack = page.locator(".spell-stack");
   // The authored motion names the woken source for a moment; the rules never read it.
@@ -231,9 +235,51 @@ test("a Gather trigger waits on the stack, cannot be countered, and grows its co
   await docScreenshot(page, "trigger-window-390.png");
   await expect(stack).toContainText(`Gather · ${gather.name} · trigger`);
   await expect(stack).toContainText("cannot be countered");
+  await expect(stack).toContainText(
+    "Each remaining source gains a +1/+1 counter.",
+  );
   expect((await saved(page)).battle.stack[0].trigger).toBe("gather");
   await page.getByRole("button", { name: "Resolve top of stack" }).click();
   await expect(stack).toHaveCount(0);
   const board = (await saved(page)).battle.player.board as Permanent[];
   expect(board.find((p) => p.uid === 401)!.counters).toBe(1);
+
+  const companion = page.locator('[data-permanent="401"] .permanent-art');
+  await companion.focus();
+  await page.keyboard.press("i");
+  const skills = page.getByRole("region", { name: "Combat skills" });
+  await skills.scrollIntoViewIfNeeded();
+  await expect(skills).toBeInViewport();
+  await expect(skills).toContainText("Stays ready when it attacks.");
+  await docScreenshot(page, "combat-skill-reader-390.png");
+  await page.keyboard.press("Escape");
+  await expect(companion).toBeFocused();
+  await page.locator('[data-permanent="402"] .hero-action').nth(1).click();
+  await companion.click();
+  const ribbon = page.locator(".casting-ribbon");
+  await expect(ribbon).toContainText("−2 devotion");
+  await expect(ribbon).toContainText(`Your ${gather.name} #401`);
+  await expect(ribbon).toContainText("+3/+3 until end of turn");
+  await page.getByRole("button", { name: "Confirm", exact: true }).click();
+  await page.reload();
+  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await expect(stack).toContainText(`Your ${gather.name} #401`);
+  await expect(stack).toContainText("+3/+3 until end of turn");
+  await docScreenshot(page, "keeper-ability-stack-390.png");
+  await page.getByRole("button", { name: "Resolve top of stack" }).click();
+  expect(
+    (await saved(page)).battle.player.board.find(
+      (p: Permanent) => p.uid === 401,
+    ),
+  ).toMatchObject({ boost: 3, counters: 1 });
+  await page.locator(".hand-card .card-art-button").click();
+  await page.locator('[data-permanent="800"] .permanent-art').click();
+  await expect(ribbon).toContainText("On arrival");
+  await expect(ribbon).toContainText("Opposing Outer Isles First Keeper");
+  await page.getByRole("button", { name: "Confirm", exact: true }).click();
+  await page.getByRole("button", { name: "Resolve top of stack" }).click();
+  const after = (await saved(page)).battle;
+  expect(after.enemy.board[0].loyalty).toBe(4 - arrival.amount);
+  expect(after.enemy.hp).toBe(20);
+  expect(after.player.board.at(-1).cardId).toBe(arrival.id);
 });

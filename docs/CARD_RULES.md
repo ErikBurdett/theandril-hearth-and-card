@@ -33,6 +33,16 @@ The chance of at least one mythic is **1 − 0.875 × 0.99 × 0.99 = 14.24125%**
 - Heroes enter with printed devotion. Pay the signed devotion cost on activation, once per Hero per turn. A Hero at zero devotion goes to the graveyard; an already activated ability remains on the stack. Opposing creatures and damage spells can attack/damage Heroes. A second exact same Hero replaces its earlier copy.
 - Life at zero loses; attempting to draw from an empty library loses. If both hearths reach zero together, the duel is drawn; draws have their own lifetime counter and award the participation XP, without a victory reward or recipe unlock. Victories award 35 crowns and 5 renown once. Conceding is free.
 
+### First Keeper abilities
+
+| Hero | Spend 2 devotion during your main phase |
+| --- | --- |
+| Anvilheights First Keeper | Give a target companion +3/+3 through the end of the turn. Its marked damage and the bonus clear together. |
+| Outer Isles First Keeper | Return a target companion to its owner's hand. Rootfast companions resist this ability. |
+| Deepfen First Keeper | Return the most recently fallen companion from your graveyard to your hand. Cards of other types stay in place. |
+
+The keeper chooses a destination when casting Signal-screen Attendant, Margin Stop-cord Warden, Stubble-field Burner or Beacon Stoker. Their printed arrival damage can hit either hearth, a companion or a Hero. Countering the companion spell stops its arrival. Removing the target in response lets the companion enter with its damage effect spent. Older saved casts with no recorded target still hit the opposing hearth.
+
 ## Synergies and explicit simplifications
 
 Gather places +1/+1 counters when a resource enters. Spellcraft grows creatures on instant/sorcery casts. Fellowship grows on friendly lifegain; Mourning drains the other hearth when another friendly creature dies. Anthems increase friendly creatures' stats; sanctuaries heal at upkeep; mana rocks are persistent tap sources. Recall returns the latest fallen creature, leaving noncreatures in the graveyard. Instants provide targeted damage, removal, bounce, counters, temporary boosts and protection.
