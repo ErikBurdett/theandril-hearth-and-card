@@ -1,13 +1,5 @@
 # Hearth & Card implementation status
 
-## Balance pass 5: Room at Every Threshold · December 6, 2026
-
-The weakest recipe left after pass 4 trades two situational spells, two 1-mana bodies and an enchantment for companions that draw, a gatherer and two Overrun finishers, keeping its guards and rally payoff. Round robin: 34.3% → 47.2% as the keeper's and 30.6% → 39.8% as a rival, keeper overall 52.1%, no draws or unfinished duels; next-three keeper 52.6%. No card definition changed; the recipe digest is regenerated in the full Living Sets fixture. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-5--december-6-2026).
-
-## Balance pass 4: the fast Ember lists · December 6, 2026
-
-Cinder March Vanguard and The Kiln Wakes, the two weakest recipes in the round robin, trade their mana rocks for removal and draw and now prefer Skyborne bodies. Root & Cinder keeps its previous list. Round robin: Cinder March Vanguard 31.5% → 38.9% as the keeper's and 38.9% → 53.7% as a rival, The Kiln Wakes 30.6% → 39.8% and 52.8% → 51.9%, keeper overall 52.0% (51.9% before), no draws or unfinished duels; next-three matrix keeper 52.6% → 52.9%. No card definition changed; the two recipe digests are regenerated in both Living Cultures fixtures. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-4--december-6-2026).
-
 ## Six guests from cultures with no face at the table · December 6, 2026
 
 Six present-day cultures in the faction bible had cards in the folios but no guest at the table: the Red Sluice Directorate, Vesper Court, Margin Observance and Cairnwing Concord from Living Cultures, and the Sable Steppe and Rimehorn Clans. Six new guests, Hearth & Card additions in RR 2447 rather than characters from the lore, now come in from them. Their names avoid the bible's character seeds, and their art follows each culture's material notes: the Vesper Court clerk is a living court officer with no fangs, bats or skulls, and the cairnfolk loader's folded wings are costume, not a flight rule. The roster grows to thirty-six and the recipe count stays twenty-eight.
@@ -26,6 +18,14 @@ Every recipe already had a guest, so each new guest is a second pilot for a reci
 Same cards, different habits. The defensive pilot gets far more from Keep the Common Works than the evasive style its own composition suggests, so that recipe's low matrix figures reflect its pilot's style as well as its list. The aggressive pilots of Many Roads Together and Candles Against the Rain are weaker than the originals, and the steady Fellowship steward is stronger. All six fall inside the range the first thirty guests already span. These are fixed-seed autoplay diagnostics, not human balance.
 
 Two built-in image generations through the Codex CLI produced the six walking sprites, cut and approved the same way as the previous sixteen (exact hash, written findings, actual reviewer). The original sprite page is byte-identical; the guests page gains thirty-six frames. Their provenance archive is built reproducibly as `release-artifacts/art-culture-guests-v1.tar.gz` (61 files, 6,320,651 bytes, SHA-256 `8867319661cb8bda734f913cd461b68c8eb1c04160a1bf9ff2d75c2c01b755e8`). It carries the rebuilt guests page, which supersedes the copy in `art-guests-v1`, and like that archive it waits for the owner to publish it.
+
+## Balance pass 5: Room at Every Threshold · December 6, 2026
+
+The weakest recipe left after pass 4 trades two situational spells, two 1-mana bodies and an enchantment for companions that draw, a gatherer and two Overrun finishers, keeping its guards and rally payoff. Round robin: 34.3% → 47.2% as the keeper's and 30.6% → 39.8% as a rival, keeper overall 52.1%, no draws or unfinished duels; next-three keeper 52.6%. No card definition changed; the recipe digest is regenerated in the full Living Sets fixture. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-5--december-6-2026).
+
+## Balance pass 4: the fast Ember lists · December 6, 2026
+
+Cinder March Vanguard and The Kiln Wakes, the two weakest recipes in the round robin, trade their mana rocks for removal and draw and now prefer Skyborne bodies. Root & Cinder keeps its previous list. Round robin: Cinder March Vanguard 31.5% → 38.9% as the keeper's and 38.9% → 53.7% as a rival, The Kiln Wakes 30.6% → 39.8% and 52.8% → 51.9%, keeper overall 52.0% (51.9% before), no draws or unfinished duels; next-three matrix keeper 52.6% → 52.9%. No card definition changed; the two recipe digests are regenerated in both Living Cultures fixtures. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-4--december-6-2026).
 
 ## Ten new guests, and every guest drawn · December 6, 2026
 
