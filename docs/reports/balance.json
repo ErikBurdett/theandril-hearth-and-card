@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T05:03:51.175Z",
+  "generated": "2026-12-07T05:35:43.815Z",
   "notes": "Diagnostic only: fixed seeds, the in-game autoplay in the keeper's seat versus the in-game rival personalities, each recipe against the next three recipes from both seats. Not human balance certification: both seats use the same public-table planners, the keeper's in the style its recipe suggests. No hidden opponent hand or library used in decisions. The recipes summary reads each recipe from both sides of the matrix: as the keeper's recipe and as the rival's recipe under the guest personality that pilots it, with the opponents it met, so a figure is never read without its opposition.",
   "openings": [
     {
@@ -1425,7 +1425,7 @@
     {
       "deck": "Mirrors on the Sallow",
       "opponent": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "opens": "keeper",
       "games": 10,
@@ -1438,7 +1438,7 @@
     {
       "deck": "Mirrors on the Sallow",
       "opponent": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "opens": "guest",
       "games": 10,
@@ -1477,7 +1477,7 @@
     {
       "deck": "The Thornbound Path",
       "opponent": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "opens": "keeper",
       "games": 10,
@@ -1490,7 +1490,7 @@
     {
       "deck": "The Thornbound Path",
       "opponent": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "opens": "guest",
       "games": 10,
@@ -1503,7 +1503,7 @@
     {
       "deck": "The Thornbound Path",
       "opponent": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "opens": "keeper",
       "games": 10,
@@ -1516,7 +1516,7 @@
     {
       "deck": "The Thornbound Path",
       "opponent": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
@@ -1529,7 +1529,7 @@
     {
       "deck": "Winter's Guestbook",
       "opponent": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "opens": "keeper",
       "games": 10,
@@ -1542,7 +1542,7 @@
     {
       "deck": "Winter's Guestbook",
       "opponent": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "opens": "guest",
       "games": 10,
@@ -1555,7 +1555,7 @@
     {
       "deck": "Winter's Guestbook",
       "opponent": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "opens": "keeper",
       "games": 10,
@@ -1568,7 +1568,7 @@
     {
       "deck": "Winter's Guestbook",
       "opponent": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
@@ -1581,33 +1581,33 @@
     {
       "deck": "Winter's Guestbook",
       "opponent": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "opens": "keeper",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.4
+      "averageTurns": 16.1
     },
     {
       "deck": "Winter's Guestbook",
       "opponent": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "opens": "guest",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.3
+      "averageTurns": 16.1
     },
     {
       "deck": "Keep the Common Works",
       "opponent": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "opens": "keeper",
       "games": 10,
@@ -1620,7 +1620,7 @@
     {
       "deck": "Keep the Common Works",
       "opponent": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
@@ -1633,33 +1633,33 @@
     {
       "deck": "Keep the Common Works",
       "opponent": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "opens": "keeper",
       "games": 10,
-      "wins": 4,
-      "losses": 6,
+      "wins": 2,
+      "losses": 8,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.2
+      "averageTurns": 14.8
     },
     {
       "deck": "Keep the Common Works",
       "opponent": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "opens": "guest",
       "games": 10,
-      "wins": 4,
-      "losses": 6,
+      "wins": 2,
+      "losses": 8,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.4
+      "averageTurns": 13.8
     },
     {
       "deck": "Keep the Common Works",
       "opponent": "Leave Room for an Answer",
-      "guest": null,
+      "guest": "Cassia Threadweight",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -1672,7 +1672,7 @@
     {
       "deck": "Keep the Common Works",
       "opponent": "Leave Room for an Answer",
-      "guest": null,
+      "guest": "Cassia Threadweight",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -1685,20 +1685,20 @@
     {
       "deck": "A Service Freely Given",
       "opponent": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "opens": "keeper",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 7,
+      "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.4
+      "averageTurns": 15.5
     },
     {
       "deck": "A Service Freely Given",
       "opponent": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "opens": "guest",
       "games": 10,
@@ -1706,12 +1706,12 @@
       "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15
+      "averageTurns": 16.2
     },
     {
       "deck": "A Service Freely Given",
       "opponent": "Leave Room for an Answer",
-      "guest": null,
+      "guest": "Cassia Threadweight",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -1724,7 +1724,7 @@
     {
       "deck": "A Service Freely Given",
       "opponent": "Leave Room for an Answer",
-      "guest": null,
+      "guest": "Cassia Threadweight",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -1737,7 +1737,7 @@
     {
       "deck": "A Service Freely Given",
       "opponent": "A Fellowship Maintained",
-      "guest": null,
+      "guest": "Ulema Tidering",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -1750,7 +1750,7 @@
     {
       "deck": "A Service Freely Given",
       "opponent": "A Fellowship Maintained",
-      "guest": null,
+      "guest": "Ulema Tidering",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -1763,59 +1763,59 @@
     {
       "deck": "Room at Every Threshold",
       "opponent": "Leave Room for an Answer",
-      "guest": null,
+      "guest": "Cassia Threadweight",
       "tactics": "reactive",
       "opens": "keeper",
-      "games": 10,
-      "wins": 4,
-      "losses": 6,
-      "draws": 0,
-      "unfinished": 0,
-      "averageTurns": 14.6
-    },
-    {
-      "deck": "Room at Every Threshold",
-      "opponent": "Leave Room for an Answer",
-      "guest": null,
-      "tactics": "reactive",
-      "opens": "guest",
-      "games": 10,
-      "wins": 7,
-      "losses": 3,
-      "draws": 0,
-      "unfinished": 0,
-      "averageTurns": 15.1
-    },
-    {
-      "deck": "Room at Every Threshold",
-      "opponent": "A Fellowship Maintained",
-      "guest": null,
-      "tactics": "reactive",
-      "opens": "keeper",
-      "games": 10,
-      "wins": 4,
-      "losses": 6,
-      "draws": 0,
-      "unfinished": 0,
-      "averageTurns": 14.8
-    },
-    {
-      "deck": "Room at Every Threshold",
-      "opponent": "A Fellowship Maintained",
-      "guest": null,
-      "tactics": "reactive",
-      "opens": "guest",
       "games": 10,
       "wins": 5,
       "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.7
+      "averageTurns": 18.1
+    },
+    {
+      "deck": "Room at Every Threshold",
+      "opponent": "Leave Room for an Answer",
+      "guest": "Cassia Threadweight",
+      "tactics": "reactive",
+      "opens": "guest",
+      "games": 10,
+      "wins": 6,
+      "losses": 4,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 16.2
+    },
+    {
+      "deck": "Room at Every Threshold",
+      "opponent": "A Fellowship Maintained",
+      "guest": "Ulema Tidering",
+      "tactics": "reactive",
+      "opens": "keeper",
+      "games": 10,
+      "wins": 7,
+      "losses": 3,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 15.7
+    },
+    {
+      "deck": "Room at Every Threshold",
+      "opponent": "A Fellowship Maintained",
+      "guest": "Ulema Tidering",
+      "tactics": "reactive",
+      "opens": "guest",
+      "games": 10,
+      "wins": 8,
+      "losses": 2,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 16
     },
     {
       "deck": "Room at Every Threshold",
       "opponent": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "opens": "keeper",
       "games": 10,
@@ -1828,7 +1828,7 @@
     {
       "deck": "Room at Every Threshold",
       "opponent": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "opens": "guest",
       "games": 10,
@@ -1836,12 +1836,12 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.6
+      "averageTurns": 17.2
     },
     {
       "deck": "Leave Room for an Answer",
       "opponent": "A Fellowship Maintained",
-      "guest": null,
+      "guest": "Ulema Tidering",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -1854,7 +1854,7 @@
     {
       "deck": "Leave Room for an Answer",
       "opponent": "A Fellowship Maintained",
-      "guest": null,
+      "guest": "Ulema Tidering",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -1867,7 +1867,7 @@
     {
       "deck": "Leave Room for an Answer",
       "opponent": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "opens": "keeper",
       "games": 10,
@@ -1880,7 +1880,7 @@
     {
       "deck": "Leave Room for an Answer",
       "opponent": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "opens": "guest",
       "games": 10,
@@ -1893,7 +1893,7 @@
     {
       "deck": "Leave Room for an Answer",
       "opponent": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -1906,7 +1906,7 @@
     {
       "deck": "Leave Room for an Answer",
       "opponent": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -1919,7 +1919,7 @@
     {
       "deck": "A Fellowship Maintained",
       "opponent": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "opens": "keeper",
       "games": 10,
@@ -1932,7 +1932,7 @@
     {
       "deck": "A Fellowship Maintained",
       "opponent": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "opens": "guest",
       "games": 10,
@@ -1945,7 +1945,7 @@
     {
       "deck": "A Fellowship Maintained",
       "opponent": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -1958,7 +1958,7 @@
     {
       "deck": "A Fellowship Maintained",
       "opponent": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -1971,7 +1971,7 @@
     {
       "deck": "A Fellowship Maintained",
       "opponent": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -1984,7 +1984,7 @@
     {
       "deck": "A Fellowship Maintained",
       "opponent": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -1997,7 +1997,7 @@
     {
       "deck": "A Door Freely Opened",
       "opponent": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
@@ -2010,7 +2010,7 @@
     {
       "deck": "A Door Freely Opened",
       "opponent": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
@@ -2023,7 +2023,7 @@
     {
       "deck": "A Door Freely Opened",
       "opponent": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2036,7 +2036,7 @@
     {
       "deck": "A Door Freely Opened",
       "opponent": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2049,7 +2049,7 @@
     {
       "deck": "A Door Freely Opened",
       "opponent": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2062,7 +2062,7 @@
     {
       "deck": "A Door Freely Opened",
       "opponent": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2075,7 +2075,7 @@
     {
       "deck": "Many Roads Together",
       "opponent": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2088,7 +2088,7 @@
     {
       "deck": "Many Roads Together",
       "opponent": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2101,7 +2101,7 @@
     {
       "deck": "Many Roads Together",
       "opponent": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2114,7 +2114,7 @@
     {
       "deck": "Many Roads Together",
       "opponent": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2127,7 +2127,7 @@
     {
       "deck": "Many Roads Together",
       "opponent": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2140,7 +2140,7 @@
     {
       "deck": "Many Roads Together",
       "opponent": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2153,7 +2153,7 @@
     {
       "deck": "An Answer in Practice",
       "opponent": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2166,7 +2166,7 @@
     {
       "deck": "An Answer in Practice",
       "opponent": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2179,7 +2179,7 @@
     {
       "deck": "An Answer in Practice",
       "opponent": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2192,7 +2192,7 @@
     {
       "deck": "An Answer in Practice",
       "opponent": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2231,7 +2231,7 @@
     {
       "deck": "Keep the Near Fields",
       "opponent": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
@@ -2244,7 +2244,7 @@
     {
       "deck": "Keep the Near Fields",
       "opponent": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
@@ -2387,13 +2387,13 @@
   ],
   "seating": {
     "keeperOpens": {
-      "wins": 467,
-      "losses": 373,
+      "wins": 465,
+      "losses": 375,
       "draws": 0
     },
     "guestOpens": {
-      "wins": 422,
-      "losses": 418,
+      "wins": 419,
+      "losses": 421,
       "draws": 0
     }
   },
@@ -2829,8 +2829,8 @@
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
-        "wins": 36,
-        "rate": 60,
+        "wins": 30,
+        "rate": 50,
         "against": [
           "Keep the Common Works",
           "A Service Freely Given",
@@ -2850,12 +2850,12 @@
     },
     {
       "recipe": "Keep the Common Works",
-      "guest": null,
+      "guest": "Tamsin Lidwater",
       "tactics": "evasive",
       "asKeeper": {
         "games": 60,
-        "wins": 34,
-        "rate": 56.7,
+        "wins": 30,
+        "rate": 50,
         "against": [
           "A Service Freely Given",
           "Room at Every Threshold",
@@ -2875,12 +2875,12 @@
     },
     {
       "recipe": "A Service Freely Given",
-      "guest": null,
+      "guest": "Corra Paidclear",
       "tactics": "recursive",
       "asKeeper": {
         "games": 60,
-        "wins": 28,
-        "rate": 46.7,
+        "wins": 27,
+        "rate": 45,
         "against": [
           "Room at Every Threshold",
           "Leave Room for an Answer",
@@ -2900,12 +2900,12 @@
     },
     {
       "recipe": "Room at Every Threshold",
-      "guest": null,
+      "guest": "Wemm Stillbead",
       "tactics": "steady",
       "asKeeper": {
         "games": 60,
-        "wins": 33,
-        "rate": 55,
+        "wins": 39,
+        "rate": 65,
         "against": [
           "Leave Room for an Answer",
           "A Fellowship Maintained",
@@ -2914,8 +2914,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 21,
-        "rate": 35,
+        "wins": 32,
+        "rate": 53.3,
         "against": [
           "Winter's Guestbook",
           "Keep the Common Works",
@@ -2925,7 +2925,7 @@
     },
     {
       "recipe": "Leave Room for an Answer",
-      "guest": null,
+      "guest": "Cassia Threadweight",
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
@@ -2950,7 +2950,7 @@
     },
     {
       "recipe": "A Fellowship Maintained",
-      "guest": null,
+      "guest": "Ulema Tidering",
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
@@ -2964,8 +2964,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 30,
-        "rate": 50,
+        "wins": 24,
+        "rate": 40,
         "against": [
           "A Service Freely Given",
           "Room at Every Threshold",
@@ -2975,7 +2975,7 @@
     },
     {
       "recipe": "A Door Freely Opened",
-      "guest": null,
+      "guest": "Tessaly Openward",
       "tactics": "steady",
       "asKeeper": {
         "games": 60,
@@ -3000,7 +3000,7 @@
     },
     {
       "recipe": "Many Roads Together",
-      "guest": null,
+      "guest": "Hadda Crosscord",
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
@@ -3025,7 +3025,7 @@
     },
     {
       "recipe": "An Answer in Practice",
-      "guest": null,
+      "guest": "Wessa Seedjar",
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
@@ -3050,7 +3050,7 @@
     },
     {
       "recipe": "Keep the Near Fields",
-      "guest": null,
+      "guest": "Ansel Barleyhook",
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
@@ -3075,7 +3075,7 @@
     },
     {
       "recipe": "Beacon to Beacon",
-      "guest": null,
+      "guest": "Kesta Flintride",
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
@@ -3156,8 +3156,8 @@
       ],
       "keeper": {
         "games": 420,
-        "wins": 220,
-        "rate": 52.4
+        "wins": 226,
+        "rate": 53.8
       }
     },
     {
@@ -3194,8 +3194,8 @@
       ],
       "keeper": {
         "games": 120,
-        "wins": 80,
-        "rate": 66.7
+        "wins": 69,
+        "rate": 57.5
       }
     }
   ]
