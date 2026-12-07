@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.tackmender",
+  "inputHash": "c12107dee4ca4c6757c0d7e2edaa8a9c676d853a61e87051cb1234d7c511d5c9",
+  "specificationHash": "797ec3a24601e57139871d0fc748eb6d9ef41b6a6b4832528a0cf4288659b2b2",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.tackmender/idle/se/0",
+      "hash": "1bd903a9ca10d582be4fbc04421096eb1c90741553a5d3a4c3e15733e1ae3165",
+      "colors": 41,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5686,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 8,
+        "w": 65,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tackmender/idle/se/1",
+      "hash": "ef1816b94220048679268a0f26ed49c037c823a6aada783a77b2a995c5569773",
+      "colors": 43,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5501,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 10,
+        "w": 64,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tackmender/walk/se/0",
+      "hash": "85f80cdd6166fa3a028aec882ba3c41196d6f877af191572ecb69303e1424587",
+      "colors": 37,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5391,
+      "padding": 8,
+      "bounds": {
+        "x": 28,
+        "y": 9,
+        "w": 71,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tackmender/walk/se/1",
+      "hash": "39d3f8cbee16df4e973a41e5026089eb6db4ec1800091aec6701958c30b10584",
+      "colors": 36,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4945,
+      "padding": 8,
+      "bounds": {
+        "x": 28,
+        "y": 10,
+        "w": 71,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tackmender/walk/se/2",
+      "hash": "b4da609ee178dafdac545d9f8f23f956e114d2aa52c40f471d70b233bf7f7ef9",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5330,
+      "padding": 8,
+      "bounds": {
+        "x": 23,
+        "y": 10,
+        "w": 81,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tackmender/walk/se/3",
+      "hash": "1a2fc228f56b22dc29e0986061b7733e6c483cefe8a8f89c76734d2bbed2206d",
+      "colors": 41,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4811,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 9,
+        "w": 64,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

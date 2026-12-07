@@ -131,7 +131,7 @@ export const roadmap: RoadmapItem[] = [
     current:
       "Every guest pilots their recipe with one of six public personalities: aggressive, defensive, reactive, recursive, evasive or Hero-minded. Personalities change casting priority, removal timing, held response mana, protection tricks, counter thresholds, attack risk, blocking, gang blocks, Hero abilities and attack destinations; all of them swing when the public table shows lethal. A duel without a recognizable guest is piloted in the style its deck suggests, as the keeper's autoplay is. Rivals take the keeper's one free opening redraw, cast again in a second main phase after combat and put away their costliest cards at cleanup (2026-10-31). The duel welcome names the tactics, and the loser of the last meeting opens the next one. Reviewed 2026-11-01: no pilot sends more attackers at a Hero than its loyalty needs, since damage past loyalty is lost.",
     acceptance:
-      "Delivered: six personalities on the thirty-guest roster, which covers every prepared recipe, scenario tests for removal timing, held counter mana, protection, lethal attacks, useful and gang blocks, evasion and Hero use, a hidden-information test that swaps the keeper's hand and library without changing any rival decision, and tests for the rival's second main phase, costliest-card discard and opening redraw. Limits: personalities use heuristics, not search, and do not bluff or evaluate every instant-speed trick.",
+      "Delivered: six personalities on the thirty-six-guest roster, which covers every prepared recipe and gives six recipes a second pilot with another personality (each measured from the rival's seat), scenario tests for removal timing, held counter mana, protection, lethal attacks, useful and gang blocks, evasion and Hero use, a hidden-information test that swaps the keeper's hand and library without changing any rival decision, and tests for the rival's second main phase, costliest-card discard and opening redraw. Limits: personalities use heuristics, not search, and do not bluff or evaluate every instant-speed trick.",
     evidence: [
       "src/sim/battle.ts",
       "src/content/tavern.ts",
@@ -263,9 +263,9 @@ export const roadmap: RoadmapItem[] = [
     title: "Build decks and earn guest recipes",
     status: "completed",
     current:
-      "Construct 100-card decks, keep twelve named deck books and discover twenty-six prepared recipes. Six of thirty visitors teach a recipe on first victory; ownership still gates preparation.",
+      "Construct 100-card decks, keep twelve named deck books and discover twenty-six prepared recipes. Six of thirty-six visitors teach a recipe on first victory; ownership still gates preparation.",
     acceptance:
-      "Delivered: deck validation, ownership checks, saved books and once-only challenge unlocks. Thirty visitors each have their own reviewed walking sprite (2026-12-06).",
+      "Delivered: deck validation, ownership checks, saved books and once-only challenge unlocks. Thirty-six visitors each have their own reviewed walking sprite (2026-12-06).",
     evidence: [
       "src/ui/DeckShelf.tsx",
       "src/sim/guest-recipes.test.ts",

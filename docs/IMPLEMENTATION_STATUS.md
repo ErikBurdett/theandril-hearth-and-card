@@ -1,5 +1,24 @@
 # Hearth & Card implementation status
 
+## Six guests from cultures with no face at the table · December 6, 2026
+
+Six present-day cultures in the faction bible had cards in the folios but no guest at the table: the Red Sluice Directorate, Vesper Court, Margin Observance and Cairnwing Concord from Living Cultures, and the Sable Steppe and Rimehorn Clans. Six new guests, Hearth & Card additions in RR 2447 rather than characters from the lore, now come in from them. Their names avoid the bible's character seeds, and their art follows each culture's material notes: the Vesper Court clerk is a living court officer with no fangs, bats or skulls, and the cairnfolk loader's folded wings are costume, not a flight rule. The roster grows to thirty-six and the recipe count stays twenty-eight.
+
+Every recipe already had a guest, so each new guest is a second pilot for a recipe their culture's cards appear in (Rimehorn's three cards are in no recipe, so its steward plays Rekindled Fellowship), with a personality that recipe's first pilot does not use. The balance matrix still reads each recipe through its first pilot, so its figures do not change. `scripts/balance.ts` gains `BALANCE_PILOT` to seat a second pilot and `BALANCE_OPENINGS=0` to skip the opening-hand sample. Each new pilot was measured from the rival's seat against all twenty-seven other recipes in the keeper's autoplay, two seeds per ordered pairing from both seats, on the same seeds as the round robin's column for that recipe, with balance passes 4 and 5 in place:
+
+| Guest | Role | Recipe | Personality | Rival wins | First pilot |
+|---|---|---|---|---|---|
+| Hollis Lockeleven | Red Sluice gate-crew foreman | Keep the Common Works | Defensive | 48.1% (52 of 108) | Tamsin, evasive 32.4% |
+| Renna Vinewell | Vesper Court provision clerk | A Service Freely Given | Hero-minded | 42.6% (46 of 108) | Corra, recursive 41.7% |
+| Ione Gapwright | Margin Observance copyist | Leave Room for an Answer | Recursive | 45.4% (49 of 108) | Cassia, reactive 41.7% |
+| Tavi Coldledge | Cairnwing Concord lift-port loader | Many Roads Together | Aggressive | 38.0% (41 of 108) | Hadda, reactive 46.3% |
+| Neva Longhalter | Sable Steppe tack mender | Candles Against the Rain | Aggressive | 49.1% (53 of 108) | Mira, evasive 63.9% |
+| Eska Drifthold | Rimehorn shelter steward | Rekindled Fellowship | Steady | 56.5% (61 of 108) | Tora, defensive 46.3% |
+
+Same cards, different habits. The defensive pilot gets far more from Keep the Common Works than the evasive style its own composition suggests, so that recipe's low matrix figures reflect its pilot's style as well as its list. The aggressive pilots of Many Roads Together and Candles Against the Rain are weaker than the originals, and the steady Fellowship steward is stronger. All six fall inside the range the first thirty guests already span. These are fixed-seed autoplay diagnostics, not human balance.
+
+Two built-in image generations through the Codex CLI produced the six walking sprites, cut and approved the same way as the previous sixteen (exact hash, written findings, actual reviewer). The original sprite page is byte-identical; the guests page gains thirty-six frames. Their provenance archive is built reproducibly as `release-artifacts/art-culture-guests-v1.tar.gz` (61 files, 6,320,651 bytes, SHA-256 `8867319661cb8bda734f913cd461b68c8eb1c04160a1bf9ff2d75c2c01b755e8`). It carries the rebuilt guests page, which supersedes the copy in `art-guests-v1`, and like that archive it waits for the owner to publish it.
+
 ## Balance pass 5: Room at Every Threshold · December 6, 2026
 
 The weakest recipe left after pass 4 trades two situational spells, two 1-mana bodies and an enchantment for companions that draw, a gatherer and two Overrun finishers, keeping its guards and rally payoff. Round robin: 34.3% → 47.2% as the keeper's and 30.6% → 39.8% as a rival, keeper overall 52.1%, no draws or unfinished duels; next-three keeper 52.6%. No card definition changed; the recipe digest is regenerated in the full Living Sets fixture. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-5--december-6-2026).

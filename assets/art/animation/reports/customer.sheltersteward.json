@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.sheltersteward",
+  "inputHash": "16255d999ca1e284f010c28cdb706d2dab18feb77413f66105577c88c41beefe",
+  "specificationHash": "8e153a0dc59a9a605db18f62077089cfce5ce08b754993449d82d4acee89a449",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.sheltersteward/idle/se/0",
+      "hash": "2cb79966ff26bc132e96781990080c8a0c153dd298d64f08d076da70e5ab5bff",
+      "colors": 43,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6234,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 8,
+        "w": 65,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.sheltersteward/idle/se/1",
+      "hash": "71335951e13df16aa7954b745314a7c05431eb7b046b503e301664b4189011d2",
+      "colors": 44,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5940,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 9,
+        "w": 63,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.sheltersteward/walk/se/0",
+      "hash": "508c114ddcce49a18ce8170d91eeaecb945712d7b33ff73b2d4d56a80fb8f3d0",
+      "colors": 45,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5804,
+      "padding": 8,
+      "bounds": {
+        "x": 30,
+        "y": 8,
+        "w": 68,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.sheltersteward/walk/se/1",
+      "hash": "73a39462a062166a5952feb4f6d12ffed81e7a06d0e112f1bf6a4466318a0384",
+      "colors": 44,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5122,
+      "padding": 8,
+      "bounds": {
+        "x": 34,
+        "y": 10,
+        "w": 59,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.sheltersteward/walk/se/2",
+      "hash": "af83ea1f768edf1e40016568274ca9f01811a7c93375f5490b0cf39be38bb10a",
+      "colors": 42,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5836,
+      "padding": 8,
+      "bounds": {
+        "x": 24,
+        "y": 9,
+        "w": 80,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.sheltersteward/walk/se/3",
+      "hash": "6234f9e9b2347f5365d6f53eacbef5e295b137194d8a59fb4642127e3a49a05e",
+      "colors": 48,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5344,
+      "padding": 8,
+      "bounds": {
+        "x": 35,
+        "y": 10,
+        "w": 58,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

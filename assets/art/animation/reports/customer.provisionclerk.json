@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.provisionclerk",
+  "inputHash": "3cd9dc18838fb6fea1ab0fcbdb85e1f8f3cff76cd893eb05d39d9c480e9910dd",
+  "specificationHash": "89f0d7543367ee8b77a9a4cffa4feea0f14e077133ac5c98528c9f891a9aeea4",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.provisionclerk/idle/se/0",
+      "hash": "4843501cbd35134e6e212978141eb244615c69113e722d8c895a0c2eeaea1944",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4701,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 9,
+        "w": 53,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.provisionclerk/idle/se/1",
+      "hash": "77d4944ec0b3f922b6c5a9bf598d476f0687ce7f73189692f515a2aea306ab89",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4790,
+      "padding": 8,
+      "bounds": {
+        "x": 37,
+        "y": 8,
+        "w": 53,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.provisionclerk/walk/se/0",
+      "hash": "9bb5ff2da2e030b0e8025c3785e7cf875f8839ca8fbe419cbc58e864034fa36f",
+      "colors": 37,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4588,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 15,
+        "w": 63,
+        "h": 137
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.provisionclerk/walk/se/1",
+      "hash": "c8a04df466ae5a9128e3859cb3a1c97e50d0ad7ff43441575d534d0180e432ca",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4293,
+      "padding": 8,
+      "bounds": {
+        "x": 34,
+        "y": 15,
+        "w": 59,
+        "h": 137
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.provisionclerk/walk/se/2",
+      "hash": "03f4a706822ef4f8708fca7b2818b1c0c5ae2551fb645febe25016b713ac1f52",
+      "colors": 35,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4547,
+      "padding": 8,
+      "bounds": {
+        "x": 23,
+        "y": 15,
+        "w": 81,
+        "h": 137
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.provisionclerk/walk/se/3",
+      "hash": "90f4d6e84581eef699818dc638e995cab236811e039a6c15e57e2952f497fec0",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 3982,
+      "padding": 8,
+      "bounds": {
+        "x": 38,
+        "y": 14,
+        "w": 52,
+        "h": 138
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

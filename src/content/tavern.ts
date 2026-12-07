@@ -267,6 +267,61 @@ export const customerTypes = [
     greeting:
       "I rode in ahead of the weather. The next beacon is a day north; there is time for one game.",
   },
+  // Six guests added 2026-12-06 from present-day cultures that had no face at
+  // the table: the Red Sluice Directorate, Vesper Court, Margin Observance,
+  // Cairnwing Concord, Sable Steppe and Rimehorn Clans. Hearth & Card
+  // additions in RR 2447, not characters from the lore; their names avoid the
+  // faction bible's character seeds. Each is a second pilot for a recipe its
+  // culture's cards appear in (Rimehorn's are in no recipe, so Rekindled
+  // Fellowship), with a personality its first pilot does not use.
+  {
+    id: "gateforeman",
+    name: "Hollis Lockeleven",
+    role: "Red Sluice gate-crew foreman",
+    art: "customer.gateforeman",
+    greeting:
+      "The night crew has the gates. I have one dry evening, and the schedule says I may spend it here.",
+  },
+  {
+    id: "provisionclerk",
+    name: "Renna Vinewell",
+    role: "Vesper Court provision clerk",
+    art: "customer.provisionclerk",
+    greeting:
+      "I copy terms for the valley households, and I make sure each one has a way to end. Tonight my own shift has ended.",
+  },
+  {
+    id: "copyist",
+    name: "Ione Gapwright",
+    role: "Margin Observance copyist",
+    art: "customer.copyist",
+    greeting:
+      "I copy what survives, gaps included. Your shelves have a gap where my next pack should be.",
+  },
+  {
+    id: "liftloader",
+    name: "Tavi Coldledge",
+    role: "Cairnwing Concord lift-port loader",
+    art: "customer.liftloader",
+    greeting:
+      "Down from the ledges with a full lift and an empty purse. One of those will change tonight.",
+  },
+  {
+    id: "tackmender",
+    name: "Neva Longhalter",
+    role: "Sable Steppe tack mender",
+    art: "customer.tackmender",
+    greeting:
+      "The camp moves on at first light. I mend reins until then, unless someone deals me in.",
+  },
+  {
+    id: "sheltersteward",
+    name: "Eska Drifthold",
+    role: "Rimehorn shelter steward",
+    art: "customer.sheltersteward",
+    greeting:
+      "The pass is shut until the thaw, so the shelter can spare me. Is there room by the fire?",
+  },
 ] as const;
 /** Public tactical personalities for rivals; the engine never reads hidden cards for them. */
 export const rivalProfiles = [
@@ -675,6 +730,90 @@ export const duelists = (
       profile: "aggressive",
       deck: "beacon-to-beacon",
       manner: "Swift · Quickstep riders and beacon fire",
+    },
+    {
+      customer: "gateforeman",
+      rivalry: {
+        first:
+          "On the channels we hold the line until the water drops. I expect your attacks will drop too.",
+        won: "You pushed at every gate at once, and every gate held. Spread your pressure thinner and something gives.",
+        lost: "You found the one gate I left unwatched. I will note it in the register; that is how we mend things.",
+        drawn:
+          "Both channels overflowed together. The outlying farms always pay for that, so let us call it a warning.",
+      },
+      profile: "defensive",
+      deck: "common-works",
+      manner: "Guarded · binding, readied defenders and Spellcraft",
+    },
+    {
+      customer: "provisionclerk",
+      rivalry: {
+        first:
+          "At court I address whoever signs. At your table, keeper, that means your Heroes.",
+        won: "Your Heroes made promises your companions had to keep. I only held them to the terms.",
+        lost: "You kept your Heroes out of my reach. A well-drafted contract; I would sign it myself.",
+        drawn:
+          "Both terms lapsed in the same hour. We renew, then, but in public.",
+      },
+      profile: "hero",
+      deck: "freely-given",
+      manner: "Formal · Heroes first, recall and drain",
+    },
+    {
+      customer: "copyist",
+      rivalry: {
+        first:
+          "We never discard a page, even a burned one. Expect what you defeat to come back to the table.",
+        won: "You answered my companions, and I copied them back into play. A record is hard to end.",
+        lost: "You left me nothing to copy. I will write that down too; an empty page is still evidence.",
+        drawn:
+          "Two incomplete records. The Observance would keep both and argue about them for years.",
+      },
+      profile: "recursive",
+      deck: "provisional-answer",
+      manner: "Meticulous · recovered attackers and held answers",
+    },
+    {
+      customer: "liftloader",
+      rivalry: {
+        first:
+          "In the lower ports a load goes up the moment it is tied. I play the same way.",
+        won: "Every arrival pulled the next one up behind it. You were still checking the knots.",
+        lost: "You cut my rope halfway up. Fair work; I will tie the next load tighter.",
+        drawn:
+          "Both lifts stalled between ledges. Someone below will have words for us.",
+      },
+      profile: "aggressive",
+      deck: "many-roads-together",
+      manner: "Eager · arrivals, growth and early pressure",
+    },
+    {
+      customer: "tackmender",
+      rivalry: {
+        first:
+          "The road moves with the camp, and the camp does not wait. Neither will my companions.",
+        won: "You stayed behind your fences while I rode past them. Next time, leave a gate open.",
+        lost: "You held the crossing and turned me back. A fair passage agreement; I will remember it.",
+        drawn:
+          "We both ran out of road on the same day. Split the grazing and call it even.",
+      },
+      profile: "aggressive",
+      deck: "candlewatch",
+      manner: "Restless · Skyborne pressure and protection",
+    },
+    {
+      customer: "sheltersteward",
+      rivalry: {
+        first:
+          "In the high cold we share the stores and answer the horn. Expect a long, even game.",
+        won: "You spent your stores in the first storm. Steady rationing outlasts a hard winter.",
+        lost: "You kept a fuller store than I counted. I owe your hearth a contribution.",
+        drawn:
+          "Both shelters burned down to the last log. We would share the walk to the next one.",
+      },
+      profile: "steady",
+      deck: "fellowship",
+      manner: "Even-handed · healing, growth and Steadfast defenders",
     },
   ] satisfies {
     customer: string;
