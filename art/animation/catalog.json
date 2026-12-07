@@ -176,6 +176,14 @@
       "width": 2048,
       "height": 2048,
       "sha256": "36294c3c7c9294c2c047ce3ca97fa845fb497829b638a15ea584ddf73a8cb135"
+    },
+    {
+      "id": "hearth-animation-guests",
+      "imageUrl": "/art/animation/guests.png",
+      "jsonUrl": "/art/animation/guests.json",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3da43c7d7ffe2fe9991bbbe659d62701f2f9bed68225434709389ea2c45bbe82"
     }
   ],
   "assets": [
@@ -3474,6 +3482,3482 @@
           "assets/art/animation/reviews/player.erilian.png"
         ],
         "inputHash": "f65c12af8482bfde0386e2bb6416062a982d41d66c51c41232bc942e0c9e2f05"
+      }
+    },
+    {
+      "id": "customer.attendant",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.attendant"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.attendant/idle/se/0",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.attendant/idle/se/1",
+          "frame": {
+            "x": 138,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.attendant/walk/se/0",
+          "frame": {
+            "x": 272,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.attendant/walk/se/1",
+          "frame": {
+            "x": 406,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.attendant/walk/se/2",
+          "frame": {
+            "x": 540,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.attendant/walk/se/3",
+          "frame": {
+            "x": 674,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.attendant/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.attendant/idle/se/0",
+            "customer.attendant/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.attendant/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.attendant/walk/se/0",
+            "customer.attendant/walk/se/1",
+            "customer.attendant/walk/se/2",
+            "customer.attendant/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.attendant.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d53737eeaf64c3100c1c30c3723e5b33b76daecd7112ae063a27ac4098e73eae",
+        "sourceRefs": [
+          "assets/art/source/animation/shelters-original.png",
+          "assets/art/source/animation/shelters-prompt.txt",
+          "assets/art/source/animation/shelters.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:01.369Z",
+        "notes": "Washed-blue hooded service coat with beeswax trim, shuttered caged lantern and folded cloth consistent; lantern glow stays inside the cage; walk reads clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.attendant.png"
+        ],
+        "inputHash": "35702bdd8db66286c3a4e0c1ecc7fd04aa5e42a2529c9ee263b97cff0503b0ca"
+      }
+    },
+    {
+      "id": "customer.copyist",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.copyist"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.copyist/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.copyist/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.copyist/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.copyist/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.copyist/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.copyist/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.copyist/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.copyist/idle/se/0",
+            "customer.copyist/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.copyist/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.copyist/walk/se/0",
+            "customer.copyist/walk/se/1",
+            "customer.copyist/walk/se/2",
+            "customer.copyist/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.copyist.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b1b54ae2b5bb961012481110e6c9b062af40348be3ecdd34caed6f1efceb35e5",
+        "sourceRefs": [
+          "assets/art/source/animation/registers-original.png",
+          "assets/art/source/animation/registers-prompt.txt",
+          "assets/art/source/animation/registers.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:41.287Z",
+        "notes": "Older copyist with cropped white hair, grey wrap coat with interrupted cinnabar stripes, lead-grey document case and rolled pages; one detached pixel in frame 3 is hair inside the silhouette; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.copyist.png"
+        ],
+        "inputHash": "ab840e21d924168454dd984fb70e229e5c5573917470ff0f25792fe34d984166"
+      }
+    },
+    {
+      "id": "customer.gateforeman",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.gateforeman"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.gateforeman/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.gateforeman/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.gateforeman/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.gateforeman/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.gateforeman/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.gateforeman/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.gateforeman/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.gateforeman/idle/se/0",
+            "customer.gateforeman/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.gateforeman/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.gateforeman/walk/se/0",
+            "customer.gateforeman/walk/se/1",
+            "customer.gateforeman/walk/se/2",
+            "customer.gateforeman/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.gateforeman.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b1b54ae2b5bb961012481110e6c9b062af40348be3ecdd34caed6f1efceb35e5",
+        "sourceRefs": [
+          "assets/art/source/animation/registers-original.png",
+          "assets/art/source/animation/registers-prompt.txt",
+          "assets/art/source/animation/registers.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:40.675Z",
+        "notes": "Grey-bearded canal foreman with a tarred-oak sluice key on the shoulder and a slate schedule board; the palette renders the brick-red rain cape as deep rust; no weapon reading; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.gateforeman.png"
+        ],
+        "inputHash": "11b8cadf11ab7fcaf304e3dcca1e865b737823a5d2beab880c265a7fe2b01a94"
+      }
+    },
+    {
+      "id": "customer.glasswright",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.glasswright"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.glasswright/idle/se/0",
+          "frame": {
+            "x": 406,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.glasswright/idle/se/1",
+          "frame": {
+            "x": 540,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.glasswright/walk/se/0",
+          "frame": {
+            "x": 674,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.glasswright/walk/se/1",
+          "frame": {
+            "x": 808,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.glasswright/walk/se/2",
+          "frame": {
+            "x": 942,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.glasswright/walk/se/3",
+          "frame": {
+            "x": 1076,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.glasswright/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.glasswright/idle/se/0",
+            "customer.glasswright/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.glasswright/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.glasswright/walk/se/0",
+            "customer.glasswright/walk/se/1",
+            "customer.glasswright/walk/se/2",
+            "customer.glasswright/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.glasswright.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b494225866147b787869d199a47a5e09c6e681c9332b86d9f914cf0557b3c71c",
+        "sourceRefs": [
+          "assets/art/source/animation/keepsakes-original.png",
+          "assets/art/source/animation/keepsakes-prompt.txt",
+          "assets/art/source/animation/keepsakes.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:03.468Z",
+        "notes": "Scorched leather apron, sea-green neckerchief, iron blowpipe and blown-glass float consistent; blowpipe stays in hand through the walk; frame edges clean.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.glasswright.png"
+        ],
+        "inputHash": "8ad254213e1c0af2e7d1d096e03a1dfa6fb2d28825ee1c6869dc38feb962b438"
+      }
+    },
+    {
+      "id": "customer.granary",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.granary"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.granary/idle/se/0",
+          "frame": {
+            "x": 1210,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.granary/idle/se/1",
+          "frame": {
+            "x": 1344,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.granary/walk/se/0",
+          "frame": {
+            "x": 1478,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.granary/walk/se/1",
+          "frame": {
+            "x": 1612,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.granary/walk/se/2",
+          "frame": {
+            "x": 1746,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.granary/walk/se/3",
+          "frame": {
+            "x": 1880,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.granary/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.granary/idle/se/0",
+            "customer.granary/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.granary/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.granary/walk/se/0",
+            "customer.granary/walk/se/1",
+            "customer.granary/walk/se/2",
+            "customer.granary/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.granary.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "c46ead634a6173979f9765aa83164dc7b1e16da238262e9a8a52adf43b2e1bdc",
+        "sourceRefs": [
+          "assets/art/source/animation/neighbors-original.png",
+          "assets/art/source/animation/neighbors-prompt.txt",
+          "assets/art/source/animation/neighbors.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:02.514Z",
+        "notes": "Older steward with grey stubble, wide straw hat, oatmeal smock, grain sack and notched tally sticks consistent across all six poses; walk reads clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.granary.png"
+        ],
+        "inputHash": "62ef9d92634d539aae69b1268301032d274e1ec9865ce9a5bfd6d53876739fc4"
+      }
+    },
+    {
+      "id": "customer.hedger",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.hedger"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.hedger/idle/se/0",
+          "frame": {
+            "x": 4,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.hedger/idle/se/1",
+          "frame": {
+            "x": 138,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.hedger/walk/se/0",
+          "frame": {
+            "x": 272,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.hedger/walk/se/1",
+          "frame": {
+            "x": 406,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.hedger/walk/se/2",
+          "frame": {
+            "x": 540,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.hedger/walk/se/3",
+          "frame": {
+            "x": 674,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.hedger/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.hedger/idle/se/0",
+            "customer.hedger/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.hedger/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.hedger/walk/se/0",
+            "customer.hedger/walk/se/1",
+            "customer.hedger/walk/se/2",
+            "customer.hedger/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.hedger.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "f019969b3761e54d1f16766d71d1c8ce309dbfc50cd799a2c630bdbf371840b8",
+        "sourceRefs": [
+          "assets/art/source/animation/hedgerows-original.png",
+          "assets/art/source/animation/hedgerows-prompt.txt",
+          "assets/art/source/animation/hedgerows.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:03.701Z",
+        "notes": "Moss-green quilted jacket, thick gloves, billhook hanging as a farm tool at the belt and cut briar canes over the shoulder; no weapon drawn; walk reads clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.hedger.png"
+        ],
+        "inputHash": "902bf088406a061a380d551d12864c8c05b03bab88afd22d4aa61f68b0e55ee3"
+      }
+    },
+    {
+      "id": "customer.lamplighter",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.lamplighter"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.lamplighter/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.lamplighter/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.lamplighter/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.lamplighter/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.lamplighter/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.lamplighter/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.lamplighter/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.lamplighter/idle/se/0",
+            "customer.lamplighter/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.lamplighter/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.lamplighter/walk/se/0",
+            "customer.lamplighter/walk/se/1",
+            "customer.lamplighter/walk/se/2",
+            "customer.lamplighter/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.lamplighter.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "c46ead634a6173979f9765aa83164dc7b1e16da238262e9a8a52adf43b2e1bdc",
+        "sourceRefs": [
+          "assets/art/source/animation/neighbors-original.png",
+          "assets/art/source/animation/neighbors-prompt.txt",
+          "assets/art/source/animation/neighbors.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:02.755Z",
+        "notes": "Dark braided hair, charcoal coat with brass buttons, brass-capped lighting pole and small oil can consistent; pole stays upright through the walk.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.lamplighter.png"
+        ],
+        "inputHash": "a2f2d3a743e40a822fb668e233391ff78f69879996886b0190ec570286f59d95"
+      }
+    },
+    {
+      "id": "customer.liftloader",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.liftloader"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.liftloader/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.liftloader/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.liftloader/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.liftloader/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.liftloader/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.liftloader/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.liftloader/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.liftloader/idle/se/0",
+            "customer.liftloader/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.liftloader/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.liftloader/walk/se/0",
+            "customer.liftloader/walk/se/1",
+            "customer.liftloader/walk/se/2",
+            "customer.liftloader/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.liftloader.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+        "sourceRefs": [
+          "assets/art/source/animation/highroads-original.png",
+          "assets/art/source/animation/highroads-prompt.txt",
+          "assets/art/source/animation/highroads.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:41.596Z",
+        "notes": "Feathered cairnfolk loader with a short hooked beak, arms and hands, wings folded closed along the back, oxblood harness with copper buckles and a coil of lift rope; wings are costume only, no flight implied; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.liftloader.png"
+        ],
+        "inputHash": "f4960b8533afee9b81dde60d88542416acc62c8d1c05450283b2f311fab5352b"
+      }
+    },
+    {
+      "id": "customer.measurer",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.measurer"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.measurer/idle/se/0",
+          "frame": {
+            "x": 406,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.measurer/idle/se/1",
+          "frame": {
+            "x": 540,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.measurer/walk/se/0",
+          "frame": {
+            "x": 674,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.measurer/walk/se/1",
+          "frame": {
+            "x": 808,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.measurer/walk/se/2",
+          "frame": {
+            "x": 942,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.measurer/walk/se/3",
+          "frame": {
+            "x": 1076,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.measurer/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.measurer/idle/se/0",
+            "customer.measurer/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.measurer/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.measurer/walk/se/0",
+            "customer.measurer/walk/se/1",
+            "customer.measurer/walk/se/2",
+            "customer.measurer/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.measurer.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d11fac78c5b61fed341931441e9181bf40fd6c711d1ddd6f6108ac37a14884e2",
+        "sourceRefs": [
+          "assets/art/source/animation/measures-original.png",
+          "assets/art/source/animation/measures-prompt.txt",
+          "assets/art/source/animation/measures.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:00.444Z",
+        "notes": "Limewashed tunic, turquoise sash, dark lidded jar and notched measuring rod consistent in all six poses; two idle breaths and four walk steps read clearly; edges clean after fringe peel.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.measurer.png"
+        ],
+        "inputHash": "d535ca9789ef0f925b0cd21380d6f6398698d4ec1a4e1009763ba6179999394e"
+      }
+    },
+    {
+      "id": "customer.mourner",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.mourner"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.mourner/idle/se/0",
+          "frame": {
+            "x": 1210,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.mourner/idle/se/1",
+          "frame": {
+            "x": 1344,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.mourner/walk/se/0",
+          "frame": {
+            "x": 1478,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.mourner/walk/se/1",
+          "frame": {
+            "x": 1612,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.mourner/walk/se/2",
+          "frame": {
+            "x": 1746,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.mourner/walk/se/3",
+          "frame": {
+            "x": 1880,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.mourner/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.mourner/idle/se/0",
+            "customer.mourner/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.mourner/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.mourner/walk/se/0",
+            "customer.mourner/walk/se/1",
+            "customer.mourner/walk/se/2",
+            "customer.mourner/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.mourner.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b494225866147b787869d199a47a5e09c6e681c9332b86d9f914cf0557b3c71c",
+        "sourceRefs": [
+          "assets/art/source/animation/keepsakes-original.png",
+          "assets/art/source/animation/keepsakes-prompt.txt",
+          "assets/art/source/animation/keepsakes.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:03.219Z",
+        "notes": "Elderly memorial keeper in charcoal and cream shawls with hand bell and cloth-bound book of names consistent; a neighboring frame's boot toe no longer intrudes after clear-column cutting.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.mourner.png"
+        ],
+        "inputHash": "734b5f9508b66095760ccaaa4c02a67ef7b66863d57c2b13eeedd0a33800fa5c"
+      }
+    },
+    {
+      "id": "customer.observer",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.observer"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.observer/idle/se/0",
+          "frame": {
+            "x": 4,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.observer/idle/se/1",
+          "frame": {
+            "x": 138,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.observer/walk/se/0",
+          "frame": {
+            "x": 272,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.observer/walk/se/1",
+          "frame": {
+            "x": 406,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.observer/walk/se/2",
+          "frame": {
+            "x": 540,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.observer/walk/se/3",
+          "frame": {
+            "x": 674,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.observer/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.observer/idle/se/0",
+            "customer.observer/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.observer/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.observer/walk/se/0",
+            "customer.observer/walk/se/1",
+            "customer.observer/walk/se/2",
+            "customer.observer/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.observer.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d11fac78c5b61fed341931441e9181bf40fd6c711d1ddd6f6108ac37a14884e2",
+        "sourceRefs": [
+          "assets/art/source/animation/measures-original.png",
+          "assets/art/source/animation/measures-prompt.txt",
+          "assets/art/source/animation/measures.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:00.900Z",
+        "notes": "Blue-black stitched coat with madder bands, rolled chart and brass plumb weight consistent; the plumb swings on its cord during the walk; edges clean.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.observer.png"
+        ],
+        "inputHash": "5e397875a5674c5812ab51f32c11807d0b60d566336638d543ef099c99834279"
+      }
+    },
+    {
+      "id": "customer.potter",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.potter"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.potter/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.potter/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.potter/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.potter/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.potter/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.potter/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.potter/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.potter/idle/se/0",
+            "customer.potter/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.potter/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.potter/walk/se/0",
+            "customer.potter/walk/se/1",
+            "customer.potter/walk/se/2",
+            "customer.potter/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.potter.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "c46ead634a6173979f9765aa83164dc7b1e16da238262e9a8a52adf43b2e1bdc",
+        "sourceRefs": [
+          "assets/art/source/animation/neighbors-original.png",
+          "assets/art/source/animation/neighbors-prompt.txt",
+          "assets/art/source/animation/neighbors.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:02.977Z",
+        "notes": "Stocky potter with clay-stained forearms, terracotta apron and glazed jug held in both hands consistent; walk steps read clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.potter.png"
+        ],
+        "inputHash": "6c90311c8f482dc6c7895d8a4ce13ecf59c3ffc763024977bbf6359d305585a8"
+      }
+    },
+    {
+      "id": "customer.provisionclerk",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.provisionclerk"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.provisionclerk/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.provisionclerk/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.provisionclerk/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.provisionclerk/idle/se/0",
+            "customer.provisionclerk/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.provisionclerk/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.provisionclerk/walk/se/0",
+            "customer.provisionclerk/walk/se/1",
+            "customer.provisionclerk/walk/se/2",
+            "customer.provisionclerk/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.provisionclerk.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b1b54ae2b5bb961012481110e6c9b062af40348be3ecdd34caed6f1efceb35e5",
+        "sourceRefs": [
+          "assets/art/source/animation/registers-original.png",
+          "assets/art/source/animation/registers-prompt.txt",
+          "assets/art/source/animation/registers.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:40.981Z",
+        "notes": "Living court clerk with warm skin, pinned dark hair, charcoal split coat over a garnet waistcoat and a silver-clasped ledger; no fangs, bats or skull motifs; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.provisionclerk.png"
+        ],
+        "inputHash": "3cd9dc18838fb6fea1ab0fcbdb85e1f8f3cff76cd893eb05d39d9c480e9910dd"
+      }
+    },
+    {
+      "id": "customer.quartermaster",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.quartermaster"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.quartermaster/idle/se/0",
+          "frame": {
+            "x": 406,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.quartermaster/idle/se/1",
+          "frame": {
+            "x": 540,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.quartermaster/walk/se/0",
+          "frame": {
+            "x": 674,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.quartermaster/walk/se/1",
+          "frame": {
+            "x": 808,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.quartermaster/walk/se/2",
+          "frame": {
+            "x": 942,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.quartermaster/walk/se/3",
+          "frame": {
+            "x": 1076,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.quartermaster/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.quartermaster/idle/se/0",
+            "customer.quartermaster/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.quartermaster/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.quartermaster/walk/se/0",
+            "customer.quartermaster/walk/se/1",
+            "customer.quartermaster/walk/se/2",
+            "customer.quartermaster/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.quartermaster.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d53737eeaf64c3100c1c30c3723e5b33b76daecd7112ae063a27ac4098e73eae",
+        "sourceRefs": [
+          "assets/art/source/animation/shelters-original.png",
+          "assets/art/source/animation/shelters-prompt.txt",
+          "assets/art/source/animation/shelters.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:01.121Z",
+        "notes": "Faded vermilion patched coat, one pewter shoulder plate, document roll case and ledger consistent across poses; boots and coat hem show four distinct walk steps.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.quartermaster.png"
+        ],
+        "inputHash": "9acb6de21171d2db87adf34cd0485008d7d5e3754ce78ef6424e81732aaf1b94"
+      }
+    },
+    {
+      "id": "customer.ringspeaker",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.ringspeaker"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.ringspeaker/idle/se/0",
+          "frame": {
+            "x": 1210,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.ringspeaker/idle/se/1",
+          "frame": {
+            "x": 1344,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.ringspeaker/walk/se/0",
+          "frame": {
+            "x": 1478,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.ringspeaker/walk/se/1",
+          "frame": {
+            "x": 1612,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.ringspeaker/walk/se/2",
+          "frame": {
+            "x": 1746,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.ringspeaker/walk/se/3",
+          "frame": {
+            "x": 1880,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.ringspeaker/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.ringspeaker/idle/se/0",
+            "customer.ringspeaker/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.ringspeaker/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.ringspeaker/walk/se/0",
+            "customer.ringspeaker/walk/se/1",
+            "customer.ringspeaker/walk/se/2",
+            "customer.ringspeaker/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.ringspeaker.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d4a60542a478ead8da78bdd074bde0c948f2b0121f7347707bccf9d7c22c0ae9",
+        "sourceRefs": [
+          "assets/art/source/animation/passages-original.png",
+          "assets/art/source/animation/passages-prompt.txt",
+          "assets/art/source/animation/passages.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:02.060Z",
+        "notes": "Upright clothed speaking person of a horned lineage, pale tawny hide, bark-black and moss-blue garments with crossed path cords and coiled cord; dignified traveler, not a beast; walk reads clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.ringspeaker.png"
+        ],
+        "inputHash": "20dcc53e3a362ce568bb32b279c0ff778033d09244d0746a82f0c1008e182803"
+      }
+    },
+    {
+      "id": "customer.seedkeeper",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.seedkeeper"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.seedkeeper/idle/se/0",
+          "frame": {
+            "x": 4,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.seedkeeper/idle/se/1",
+          "frame": {
+            "x": 138,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.seedkeeper/walk/se/0",
+          "frame": {
+            "x": 272,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.seedkeeper/walk/se/1",
+          "frame": {
+            "x": 406,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.seedkeeper/walk/se/2",
+          "frame": {
+            "x": 540,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.seedkeeper/walk/se/3",
+          "frame": {
+            "x": 674,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.seedkeeper/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.seedkeeper/idle/se/0",
+            "customer.seedkeeper/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.seedkeeper/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.seedkeeper/walk/se/0",
+            "customer.seedkeeper/walk/se/1",
+            "customer.seedkeeper/walk/se/2",
+            "customer.seedkeeper/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.seedkeeper.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d53737eeaf64c3100c1c30c3723e5b33b76daecd7112ae063a27ac4098e73eae",
+        "sourceRefs": [
+          "assets/art/source/animation/shelters-original.png",
+          "assets/art/source/animation/shelters-prompt.txt",
+          "assets/art/source/animation/shelters.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:01.600Z",
+        "notes": "Ash-white and smoked-orange layers, sulfur-green scarf, perforated ceramic screen pushed up and two clay seed jars consistent; scarf and skirt swing during the walk.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.seedkeeper.png"
+        ],
+        "inputHash": "0ccd1f56a70383f951e9f21492c8b4cc1710305b37d4a799155c802497266345"
+      }
+    },
+    {
+      "id": "customer.sheltersteward",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.sheltersteward"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.sheltersteward/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.sheltersteward/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.sheltersteward/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.sheltersteward/idle/se/0",
+            "customer.sheltersteward/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.sheltersteward/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.sheltersteward/walk/se/0",
+            "customer.sheltersteward/walk/se/1",
+            "customer.sheltersteward/walk/se/2",
+            "customer.sheltersteward/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.sheltersteward.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+        "sourceRefs": [
+          "assets/art/source/animation/highroads-original.png",
+          "assets/art/source/animation/highroads-prompt.txt",
+          "assets/art/source/animation/highroads.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:42.207Z",
+        "notes": "Shelter steward in ivory wool and dusky blue with a grey fur collar, fur-trimmed boots, a curved horn at the hip and a tally board in mittened hands; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.sheltersteward.png"
+        ],
+        "inputHash": "16255d999ca1e284f010c28cdb706d2dab18feb77413f66105577c88c41beefe"
+      }
+    },
+    {
+      "id": "customer.shorevoice",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.shorevoice"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.shorevoice/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.shorevoice/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.shorevoice/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.shorevoice/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.shorevoice/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.shorevoice/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.shorevoice/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.shorevoice/idle/se/0",
+            "customer.shorevoice/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.shorevoice/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.shorevoice/walk/se/0",
+            "customer.shorevoice/walk/se/1",
+            "customer.shorevoice/walk/se/2",
+            "customer.shorevoice/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.shorevoice.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d11fac78c5b61fed341931441e9181bf40fd6c711d1ddd6f6108ac37a14884e2",
+        "sourceRefs": [
+          "assets/art/source/animation/measures-original.png",
+          "assets/art/source/animation/measures-prompt.txt",
+          "assets/art/source/animation/measures.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:00.674Z",
+        "notes": "Blue-grey brinefolk delegate on two walking legs with dexterous hands and small neck fins; coral and eelgrass robe and shell-marker cord consistent; no tail, gills or fish anatomy; walk reads clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.shorevoice.png"
+        ],
+        "inputHash": "f534b87a2784989852e33ddfd484817e12c35c6f9e4ea2bca8404ded31af0bf9"
+      }
+    },
+    {
+      "id": "customer.signalrider",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.signalrider"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.signalrider/idle/se/0",
+          "frame": {
+            "x": 406,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.signalrider/idle/se/1",
+          "frame": {
+            "x": 540,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.signalrider/walk/se/0",
+          "frame": {
+            "x": 674,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.signalrider/walk/se/1",
+          "frame": {
+            "x": 808,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.signalrider/walk/se/2",
+          "frame": {
+            "x": 942,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.signalrider/walk/se/3",
+          "frame": {
+            "x": 1076,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.signalrider/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.signalrider/idle/se/0",
+            "customer.signalrider/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.signalrider/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.signalrider/walk/se/0",
+            "customer.signalrider/walk/se/1",
+            "customer.signalrider/walk/se/2",
+            "customer.signalrider/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.signalrider.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d4a60542a478ead8da78bdd074bde0c948f2b0121f7347707bccf9d7c22c0ae9",
+        "sourceRefs": [
+          "assets/art/source/animation/passages-original.png",
+          "assets/art/source/animation/passages-prompt.txt",
+          "assets/art/source/animation/passages.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:02.278Z",
+        "notes": "Rust-red riding cloak, soot-dark jerkin, tall boots, signal horn and unlit beacon torch consistent; long strides read clearly in the four walk frames.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.signalrider.png"
+        ],
+        "inputHash": "9cbec06b58b415f9d0150432f010fa91291f5e88872eb751b12a1611966c87d4"
+      }
+    },
+    {
+      "id": "customer.tackmender",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.tackmender"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.tackmender/idle/se/0",
+          "frame": {
+            "x": 1210,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.tackmender/idle/se/1",
+          "frame": {
+            "x": 1344,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.tackmender/walk/se/0",
+          "frame": {
+            "x": 1478,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tackmender/walk/se/1",
+          "frame": {
+            "x": 1612,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tackmender/walk/se/2",
+          "frame": {
+            "x": 1746,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tackmender/walk/se/3",
+          "frame": {
+            "x": 1880,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.tackmender/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.tackmender/idle/se/0",
+            "customer.tackmender/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.tackmender/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.tackmender/walk/se/0",
+            "customer.tackmender/walk/se/1",
+            "customer.tackmender/walk/se/2",
+            "customer.tackmender/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.tackmender.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+        "sourceRefs": [
+          "assets/art/source/animation/highroads-original.png",
+          "assets/art/source/animation/highroads-prompt.txt",
+          "assets/art/source/animation/highroads.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:41.895Z",
+        "notes": "Tack mender in a long rust felt riding coat with ochre panels, indigo hem binding and a lamellar shoulder piece, carrying mended rein; the five-pixel piece in frame 4 is the rein loop inside the silhouette; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.tackmender.png"
+        ],
+        "inputHash": "c12107dee4ca4c6757c0d7e2edaa8a9c676d853a61e87051cb1234d7c511d5c9"
+      }
+    },
+    {
+      "id": "customer.tallykeeper",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.tallykeeper"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.tallykeeper/idle/se/0",
+          "frame": {
+            "x": 4,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.tallykeeper/idle/se/1",
+          "frame": {
+            "x": 138,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.tallykeeper/walk/se/0",
+          "frame": {
+            "x": 272,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tallykeeper/walk/se/1",
+          "frame": {
+            "x": 406,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tallykeeper/walk/se/2",
+          "frame": {
+            "x": 540,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tallykeeper/walk/se/3",
+          "frame": {
+            "x": 674,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.tallykeeper/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.tallykeeper/idle/se/0",
+            "customer.tallykeeper/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.tallykeeper/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.tallykeeper/walk/se/0",
+            "customer.tallykeeper/walk/se/1",
+            "customer.tallykeeper/walk/se/2",
+            "customer.tallykeeper/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.tallykeeper.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "d4a60542a478ead8da78bdd074bde0c948f2b0121f7347707bccf9d7c22c0ae9",
+        "sourceRefs": [
+          "assets/art/source/animation/passages-original.png",
+          "assets/art/source/animation/passages-prompt.txt",
+          "assets/art/source/animation/passages.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:01.835Z",
+        "notes": "Compact furred burrowfolk with rounded ears, broad hands and amber-marked tally beads, no deepfolk features; shared sheet scale keeps him about three quarters of human height; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.tallykeeper.png"
+        ],
+        "inputHash": "d6bf0c7d7e42c85163f84e0926dd10f1e002db902e1b1b537e7316bc1d4351fb"
+      }
+    },
+    {
+      "id": "customer.winterguest",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.winterguest"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.winterguest/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.winterguest/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.winterguest/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.winterguest/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.winterguest/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.winterguest/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 1332,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.winterguest/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.winterguest/idle/se/0",
+            "customer.winterguest/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.winterguest/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.winterguest/walk/se/0",
+            "customer.winterguest/walk/se/1",
+            "customer.winterguest/walk/se/2",
+            "customer.winterguest/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.winterguest.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "f019969b3761e54d1f16766d71d1c8ce309dbfc50cd799a2c630bdbf371840b8",
+        "sourceRefs": [
+          "assets/art/source/animation/hedgerows-original.png",
+          "assets/art/source/animation/hedgerows-prompt.txt",
+          "assets/art/source/animation/hedgerows.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:01:03.947Z",
+        "notes": "Heavy blue-grey wool coat, fur-trimmed hat, leather guestbook under one arm and ink bottle on a cord consistent; walk reads clearly.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.winterguest.png"
+        ],
+        "inputHash": "582d57205337a5bc1fac2409375767a95b78dac2d0917b1e60a5bb87e926f0b5"
       }
     }
   ]
