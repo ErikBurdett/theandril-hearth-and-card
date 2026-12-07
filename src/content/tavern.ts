@@ -743,7 +743,7 @@ export const duelists = (
       },
       profile: "defensive",
       deck: "common-works",
-      manner: "Guarded · binding, readied defenders and Spellcraft",
+      manner: "Guarded · binding, banners and Spellcraft",
     },
     {
       customer: "provisionclerk",
