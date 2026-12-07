@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01T08:25:08.892Z",
+  "generated": "2026-12-07T03:52:49.146Z",
   "notes": "Diagnostic only: fixed seeds, the in-game autoplay in the keeper's seat versus the in-game rival personalities, each recipe against the next three recipes from both seats. Not human balance certification: both seats use the same public-table planners, the keeper's in the style its recipe suggests. No hidden opponent hand or library used in decisions. The recipes summary reads each recipe from both sides of the matrix: as the keeper's recipe and as the rival's recipe under the guest personality that pilots it, with the opponents it met, so a figure is never read without its opposition.",
   "openings": [
     {
@@ -237,7 +237,7 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 22.2
+      "averageTurns": 22
     },
     {
       "deck": "Rekindled Fellowship",
@@ -246,11 +246,11 @@
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
-      "wins": 4,
-      "losses": 6,
+      "wins": 3,
+      "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 34.1
+      "averageTurns": 35
     },
     {
       "deck": "Rekindled Fellowship",
@@ -263,7 +263,7 @@
       "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.4
+      "averageTurns": 17.6
     },
     {
       "deck": "Rekindled Fellowship",
@@ -276,7 +276,7 @@
       "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 20.3
+      "averageTurns": 20.7
     },
     {
       "deck": "Paper & Flame",
@@ -289,7 +289,7 @@
       "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.4
+      "averageTurns": 17.2
     },
     {
       "deck": "Paper & Flame",
@@ -363,11 +363,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.2
+      "averageTurns": 16.3
     },
     {
       "deck": "The Returning Grove",
@@ -380,7 +380,7 @@
       "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.4
+      "averageTurns": 16.9
     },
     {
       "deck": "The Returning Grove",
@@ -389,11 +389,11 @@
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 6,
+      "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 20.8
+      "averageTurns": 21.4
     },
     {
       "deck": "The Returning Grove",
@@ -406,7 +406,7 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 20.8
+      "averageTurns": 21
     },
     {
       "deck": "The Returning Grove",
@@ -415,11 +415,11 @@
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 6,
+      "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 18.1
+      "averageTurns": 18.2
     },
     {
       "deck": "The Returning Grove",
@@ -432,7 +432,7 @@
       "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 20.6
+      "averageTurns": 19.6
     },
     {
       "deck": "Cinder March Vanguard",
@@ -471,7 +471,7 @@
       "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 18
+      "averageTurns": 17.8
     },
     {
       "deck": "Cinder March Vanguard",
@@ -480,11 +480,11 @@
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16
+      "averageTurns": 15.9
     },
     {
       "deck": "Cinder March Vanguard",
@@ -497,7 +497,7 @@
       "losses": 9,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 25.7
+      "averageTurns": 25.9
     },
     {
       "deck": "Cinder March Vanguard",
@@ -653,7 +653,7 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 22.1
+      "averageTurns": 22.6
     },
     {
       "deck": "Debts of the Long Ash",
@@ -848,7 +848,7 @@
       "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 18.3
+      "averageTurns": 18.1
     },
     {
       "deck": "Keepers of Lost Things",
@@ -857,11 +857,11 @@
       "tactics": "hero",
       "opens": "keeper",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.9
+      "averageTurns": 15.8
     },
     {
       "deck": "Keepers of Lost Things",
@@ -874,7 +874,7 @@
       "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.4
+      "averageTurns": 16
     },
     {
       "deck": "Keepers of Lost Things",
@@ -1277,7 +1277,7 @@
       "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.4
+      "averageTurns": 14.8
     },
     {
       "deck": "The Kiln Wakes",
@@ -1286,11 +1286,11 @@
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 3,
+      "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.1
+      "averageTurns": 15.5
     },
     {
       "deck": "The Last Lantern",
@@ -1325,11 +1325,11 @@
       "tactics": "recursive",
       "opens": "keeper",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 25.8
+      "averageTurns": 25.5
     },
     {
       "deck": "The Last Lantern",
@@ -1342,7 +1342,7 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 22.4
+      "averageTurns": 22.2
     },
     {
       "deck": "The Last Lantern",
@@ -1377,11 +1377,11 @@
       "tactics": "recursive",
       "opens": "keeper",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 18.6
+      "averageTurns": 18.7
     },
     {
       "deck": "Mirrors on the Sallow",
@@ -1390,11 +1390,11 @@
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 6,
+      "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.9
+      "averageTurns": 18
     },
     {
       "deck": "Mirrors on the Sallow",
@@ -1468,11 +1468,11 @@
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 9,
+      "losses": 1,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 18.4
+      "averageTurns": 18.7
     },
     {
       "deck": "The Thornbound Path",
@@ -1485,7 +1485,7 @@
       "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.1
+      "averageTurns": 15.3
     },
     {
       "deck": "The Thornbound Path",
@@ -1498,7 +1498,7 @@
       "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.5
+      "averageTurns": 15.3
     },
     {
       "deck": "The Thornbound Path",
@@ -1511,7 +1511,7 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.2
+      "averageTurns": 15.4
     },
     {
       "deck": "The Thornbound Path",
@@ -1901,7 +1901,7 @@
       "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.1
+      "averageTurns": 18.7
     },
     {
       "deck": "Leave Room for an Answer",
@@ -1910,11 +1910,11 @@
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17
+      "averageTurns": 18.1
     },
     {
       "deck": "A Fellowship Maintained",
@@ -1953,7 +1953,7 @@
       "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 26.4
+      "averageTurns": 25
     },
     {
       "deck": "A Fellowship Maintained",
@@ -1962,11 +1962,11 @@
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 6,
+      "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 30.9
+      "averageTurns": 28.6
     },
     {
       "deck": "A Fellowship Maintained",
@@ -2001,11 +2001,11 @@
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 30
+      "averageTurns": 31.5
     },
     {
       "deck": "A Door Freely Opened",
@@ -2014,11 +2014,11 @@
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 3,
+      "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 24.7
+      "averageTurns": 22.9
     },
     {
       "deck": "A Door Freely Opened",
@@ -2096,7 +2096,7 @@
       "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.5
+      "averageTurns": 14.1
     },
     {
       "deck": "Many Roads Together",
@@ -2105,11 +2105,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 3,
-      "losses": 7,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.1
+      "averageTurns": 16.8
     },
     {
       "deck": "Many Roads Together",
@@ -2122,7 +2122,7 @@
       "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.2
+      "averageTurns": 15.8
     },
     {
       "deck": "Many Roads Together",
@@ -2148,7 +2148,7 @@
       "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.6
+      "averageTurns": 14.8
     },
     {
       "deck": "An Answer in Practice",
@@ -2161,7 +2161,7 @@
       "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 13.3
+      "averageTurns": 13.7
     },
     {
       "deck": "An Answer in Practice",
@@ -2369,7 +2369,7 @@
       "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.3
+      "averageTurns": 14.5
     },
     {
       "deck": "Beacon to Beacon",
@@ -2392,8 +2392,8 @@
       "draws": 0
     },
     "guestOpens": {
-      "wins": 424,
-      "losses": 416,
+      "wins": 418,
+      "losses": 422,
       "draws": 0
     }
   },
@@ -2404,8 +2404,8 @@
       "tactics": "defensive",
       "asKeeper": {
         "games": 60,
-        "wins": 38,
-        "rate": 63.3,
+        "wins": 37,
+        "rate": 61.7,
         "against": [
           "Paper & Flame",
           "The Returning Grove",
@@ -2454,8 +2454,8 @@
       "tactics": "recursive",
       "asKeeper": {
         "games": 60,
-        "wins": 32,
-        "rate": 53.3,
+        "wins": 33,
+        "rate": 55,
         "against": [
           "Cinder March Vanguard",
           "Witnesses at Dusk",
@@ -2464,8 +2464,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 29,
-        "rate": 48.3,
+        "wins": 30,
+        "rate": 50,
         "against": [
           "Rekindled Fellowship",
           "Paper & Flame",
@@ -2479,8 +2479,8 @@
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
-        "wins": 14,
-        "rate": 23.3,
+        "wins": 15,
+        "rate": 25,
         "against": [
           "Witnesses at Dusk",
           "Debts of the Long Ash",
@@ -2489,8 +2489,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 22,
-        "rate": 36.7,
+        "wins": 21,
+        "rate": 35,
         "against": [
           "Rekindled Fellowship",
           "Paper & Flame",
@@ -2514,8 +2514,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 30,
-        "rate": 50,
+        "wins": 31,
+        "rate": 51.7,
         "against": [
           "Paper & Flame",
           "The Returning Grove",
@@ -2539,8 +2539,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 23,
-        "rate": 38.3,
+        "wins": 21,
+        "rate": 35,
         "against": [
           "The Returning Grove",
           "Cinder March Vanguard",
@@ -2604,8 +2604,8 @@
       "tactics": "defensive",
       "asKeeper": {
         "games": 60,
-        "wins": 22,
-        "rate": 36.7,
+        "wins": 21,
+        "rate": 35,
         "against": [
           "Reedwater Revel",
           "The Open Door",
@@ -2664,8 +2664,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 28,
-        "rate": 46.7,
+        "wins": 29,
+        "rate": 48.3,
         "against": [
           "Root & Cinder",
           "Keepers of Lost Things",
@@ -2729,8 +2729,8 @@
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
-        "wins": 23,
-        "rate": 38.3,
+        "wins": 21,
+        "rate": 35,
         "against": [
           "The Last Lantern",
           "Mirrors on the Sallow",
@@ -2754,8 +2754,8 @@
       "tactics": "defensive",
       "asKeeper": {
         "games": 60,
-        "wins": 31,
-        "rate": 51.7,
+        "wins": 30,
+        "rate": 50,
         "against": [
           "Mirrors on the Sallow",
           "The Thornbound Path",
@@ -2779,8 +2779,8 @@
       "tactics": "hero",
       "asKeeper": {
         "games": 60,
-        "wins": 37,
-        "rate": 61.7,
+        "wins": 35,
+        "rate": 58.3,
         "against": [
           "The Thornbound Path",
           "Winter's Guestbook",
@@ -2804,8 +2804,8 @@
       "tactics": "recursive",
       "asKeeper": {
         "games": 60,
-        "wins": 37,
-        "rate": 61.7,
+        "wins": 38,
+        "rate": 63.3,
         "against": [
           "Winter's Guestbook",
           "Keep the Common Works",
@@ -2814,8 +2814,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 22,
-        "rate": 36.7,
+        "wins": 27,
+        "rate": 45,
         "against": [
           "The Kiln Wakes",
           "The Last Lantern",
@@ -2839,8 +2839,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 26,
-        "rate": 43.3,
+        "wins": 25,
+        "rate": 41.7,
         "against": [
           "The Last Lantern",
           "Mirrors on the Sallow",
@@ -2929,8 +2929,8 @@
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
-        "wins": 33,
-        "rate": 55,
+        "wins": 32,
+        "rate": 53.3,
         "against": [
           "A Fellowship Maintained",
           "A Door Freely Opened",
@@ -2954,8 +2954,8 @@
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
-        "wins": 46,
-        "rate": 76.7,
+        "wins": 45,
+        "rate": 75,
         "against": [
           "A Door Freely Opened",
           "Many Roads Together",
@@ -2979,8 +2979,8 @@
       "tactics": "steady",
       "asKeeper": {
         "games": 60,
-        "wins": 39,
-        "rate": 65,
+        "wins": 38,
+        "rate": 63.3,
         "against": [
           "Many Roads Together",
           "An Answer in Practice",
@@ -3004,8 +3004,8 @@
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
-        "wins": 36,
-        "rate": 60,
+        "wins": 37,
+        "rate": 61.7,
         "against": [
           "An Answer in Practice",
           "Keep the Near Fields",
@@ -3014,8 +3014,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 27,
-        "rate": 45,
+        "wins": 30,
+        "rate": 50,
         "against": [
           "Leave Room for an Answer",
           "A Fellowship Maintained",
@@ -3064,8 +3064,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 33,
-        "rate": 55,
+        "wins": 32,
+        "rate": 53.3,
         "against": [
           "A Door Freely Opened",
           "Many Roads Together",
@@ -3123,8 +3123,8 @@
       ],
       "keeper": {
         "games": 180,
-        "wins": 106,
-        "rate": 58.9
+        "wins": 100,
+        "rate": 55.6
       }
     },
     {
@@ -3139,8 +3139,8 @@
       ],
       "keeper": {
         "games": 360,
-        "wins": 220,
-        "rate": 61.1
+        "wins": 222,
+        "rate": 61.7
       }
     },
     {
@@ -3156,8 +3156,8 @@
       ],
       "keeper": {
         "games": 420,
-        "wins": 218,
-        "rate": 51.9
+        "wins": 217,
+        "rate": 51.7
       }
     },
     {
@@ -3182,8 +3182,8 @@
       ],
       "keeper": {
         "games": 120,
-        "wins": 62,
-        "rate": 51.7
+        "wins": 61,
+        "rate": 50.8
       }
     },
     {
