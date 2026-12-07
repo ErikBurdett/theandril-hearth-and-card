@@ -1,5 +1,9 @@
 # Hearth & Card implementation status
 
+## Balance pass 5: Room at Every Threshold · December 6, 2026
+
+The weakest recipe left after pass 4 trades two situational spells, two 1-mana bodies and an enchantment for companions that draw, a gatherer and two Overrun finishers, keeping its guards and rally payoff. Round robin: 34.3% → 47.2% as the keeper's and 30.6% → 39.8% as a rival, keeper overall 52.1%, no draws or unfinished duels; next-three keeper 52.6%. No card definition changed; the recipe digest is regenerated in the full Living Sets fixture. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-5--december-6-2026).
+
 ## Balance pass 4: the fast Ember lists · December 6, 2026
 
 Cinder March Vanguard and The Kiln Wakes, the two weakest recipes in the round robin, trade their mana rocks for removal and draw and now prefer Skyborne bodies. Root & Cinder keeps its previous list. Round robin: Cinder March Vanguard 31.5% → 38.9% as the keeper's and 38.9% → 53.7% as a rival, The Kiln Wakes 30.6% → 39.8% and 52.8% → 51.9%, keeper overall 52.0% (51.9% before), no draws or unfinished duels; next-three matrix keeper 52.6% → 52.9%. No card definition changed; the two recipe digests are regenerated in both Living Cultures fixtures. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-4--december-6-2026).
