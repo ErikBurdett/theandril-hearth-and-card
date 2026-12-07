@@ -11,9 +11,11 @@ import existingSave from "./fixtures/pre-full-living-sets-save.json";
 const hash = (value: unknown) =>
   createHash("sha256").update(JSON.stringify(value)).digest("hex");
 
-it("preserves all 736 released definitions and twenty-two exact saved recipes", () => {
+it("pins all 736 released definitions after three Keeper revisions and twenty-two exact saved recipes", () => {
   expect(baseline.ids).toHaveLength(736);
-  expect(hash(baseline.ids.map((id) => cardById[id]))).toBe(baseline.cardHash);
+  expect(hash(baseline.ids.map((id) => cardById[id]))).toBe(
+    baseline.cardHashAfterKeeperRevision,
+  );
   for (const [id, digest] of Object.entries(baseline.decks))
     expect(hash(presetDeck(id)), id).toBe(digest);
 });

@@ -1,9 +1,16 @@
+import {
+  battleTargetName,
+  spellDescription,
+  stackDescription,
+} from "./battle-card-text";
 import { BattlePresentation } from "./BattlePresentation";
 import { BattleSound } from "./SoundControls";
 import { assetUrl } from "../content/artwork";
 import { createPortal } from "react-dom";
 import { tableWords, skillGuide } from "../content/wording";
 import {
+  castEffect,
+  requiresTarget,
   missingDeckCopies,
   recipeUnlocked,
   redrawAvailable,
@@ -12,6 +19,7 @@ import {
 import { useEffect, useRef, useState } from "react";
 import {
   cardById,
+  effectText,
   isResource,
   manaColors,
   manaNames,
@@ -337,16 +345,13 @@ export function BattleTable({
         "Target selected. Confirm to cast, or choose another target.",
       );
     } else {
-      setPending({ index, id, destination: "enemy:hearth" });
+      setPending({ index, id });
       setFeedback("Confirm to cast.");
     }
   }
   function confirmCast() {
     if (!pending || !b) return;
-    const effect =
-      pending.hero !== undefined
-        ? cardById[pending.id].abilities[pending.ability!].effect
-        : cardById[pending.id].effect;
+    const effect = heldEffect(pending);
     const t = pending.destination ? targetValue(pending.destination) : null;
     if (!validateTarget(b, effect, t)) return;
     if (
@@ -380,29 +385,11 @@ export function BattleTable({
   const heldEffect = (held: { id: string; hero?: number; ability?: number }) =>
     held.hero !== undefined
       ? cardById[held.id].abilities[held.ability!].effect
-      : cardById[held.id].effect;
+      : castEffect(cardById[held.id]);
 
-  const targeted = (c: Card) =>
-    [
-      "damage",
-      "destroy",
-      "bounce",
-      "pump",
-      "counter",
-      "bind",
-      "renew",
-    ].includes(c.effect);
-  function targetName(value: string) {
-    const t = targetValue(value);
-    if (t.kind === "hearth")
-      return t.side === "player" ? "Your hearth" : "Opposing hearth";
-    const p =
-      t.kind === "stack"
-        ? b!.stack.find((p) => p.uid === t.uid)
-        : b![t.side].board.find((p) => p.uid === t.uid);
-    return p ? cardById[p.cardId].name : "Target left the table";
-  }
+  const targeted = (c: Card) => requiresTarget(castEffect(c));
   function selectTarget(destination: string) {
+    if (pending && !requiresTarget(heldEffect(pending))) return;
     setTarget(destination);
     if (pending) {
       if (validateTarget(b!, heldEffect(pending), targetValue(destination))) {
@@ -470,15 +457,7 @@ export function BattleTable({
     const held = dragged ?? pending;
     return (
       !!held &&
-      [
-        "damage",
-        "destroy",
-        "bounce",
-        "pump",
-        "counter",
-        "bind",
-        "renew",
-      ].includes(heldEffect(held)) &&
+      requiresTarget(heldEffect(held)) &&
       validateTarget(b!, heldEffect(held), targetValue(value))
     );
   }
@@ -498,6 +477,10 @@ export function BattleTable({
     touch.current = null;
     setDragged(null);
   }
+  const pendingAbility =
+    pending?.hero !== undefined
+      ? cardById[pending.id].abilities[pending.ability!]
+      : null;
   const payment =
     pending && pending.hero === undefined
       ? paymentPreview(b, cardById[pending.id])
@@ -632,9 +615,6 @@ export function BattleTable({
                   id: c.id,
                   hero: p.uid,
                   ability: i,
-                  ...(validateTarget(b!, a.effect, null)
-                    ? { destination: target }
-                    : {}),
                 })
               }
             >
@@ -809,8 +789,11 @@ export function BattleTable({
         held={dragged?.id ?? pending?.id}
         selected={attackers}
         target={
-          pending?.destination ??
-          (attackHero ? `enemy:hero:${attackHero}` : "enemy:hearth")
+          pending
+            ? pending.destination
+            : attackHero
+              ? `enemy:hero:${attackHero}`
+              : "enemy:hearth"
         }
       />
       <div className="battle-status-strip">
@@ -849,10 +832,17 @@ export function BattleTable({
           <span>
             <b>{cardById[pending.id].name}</b>
             <small>
-              {pending.destination
-                ? `→ ${targetName(pending.destination)}`
-                : "Choose a highlighted target"}
+              {pendingAbility
+                ? `${pendingAbility.loyalty > 0 ? "+" : "−"}${Math.abs(pendingAbility.loyalty)} devotion · ${effectText(pendingAbility.effect, pendingAbility.amount)}`
+                : spellDescription(cardById[pending.id])}
             </small>
+            {requiresTarget(heldEffect(pending)) && (
+              <small>
+                {pending.destination
+                  ? `→ ${battleTargetName(b, targetValue(pending.destination))}`
+                  : "Choose a highlighted target"}
+              </small>
+            )}
           </span>
           {payment && (
             <span className="payment-preview">
@@ -906,9 +896,11 @@ export function BattleTable({
         </strong>
         {" · "}
         {pending
-          ? pending.destination
-            ? "Confirm the selected spell, or click another target. Escape cancels."
-            : `Choose a glowing target for ${cardById[pending.id].name}. Escape cancels.`
+          ? !requiresTarget(heldEffect(pending))
+            ? "Confirm to commit. Escape cancels."
+            : pending.destination
+              ? "Confirm the selected effect, or click another target. Escape cancels."
+              : `Choose a glowing target for ${cardById[pending.id].name}. Escape cancels.`
           : feedback ||
             (main
               ? "Your main phase · drag a resource onto your side of the felt, or cast a spell. Hover to read; double-click a table card for its story."
@@ -1307,11 +1299,7 @@ export function BattleTable({
         </details>
         {b.stack.length > 0 && (
           <section className="spell-stack">
-            <h3>Stack · respond with an instant, or resolve the top</h3>
-            <small>
-              Triggers wait here too; they cannot be countered and fade if their
-              source leaves the table.
-            </small>
+            <h3>Stack · resolves from the top</h3>
             {[...b.stack].reverse().map((s, i) => (
               <div
                 key={s.uid}
@@ -1343,15 +1331,26 @@ export function BattleTable({
                     s.trigger || selectTarget(`${s.owner}:stack:${s.uid}`)
                   }
                 />
-                <b>
-                  {i === 0 ? "Next → " : ""}
-                  {s.trigger
-                    ? `${triggerLabel(s)} · trigger`
-                    : `${cardById[s.cardId].name}${s.ability ? " · Hero ability" : ""}`}
-                </b>
-                <small>{s.owner === "player" ? "You" : b.opponent}</small>
+                <div className="stack-reading">
+                  <b>
+                    {i === 0 ? "Next → " : ""}
+                    {s.trigger
+                      ? `${triggerLabel(s)} · trigger`
+                      : `${cardById[s.cardId].name}${s.ability ? " · Hero ability" : ""}`}
+                  </b>
+                  <small>
+                    {s.owner === "player" ? "You" : b.opponent} ·{" "}
+                    {stackDescription(b, s)}
+                  </small>
+                </div>
               </div>
             ))}
+            {b.stack.some((item) => item.trigger) && (
+              <small>
+                Triggers cannot be countered. Removing a source stops its
+                effect.
+              </small>
+            )}
           </section>
         )}
         <div

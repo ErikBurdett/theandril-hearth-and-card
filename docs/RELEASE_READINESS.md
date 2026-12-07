@@ -4,6 +4,10 @@ Status: **pre-1.0**. The current [roadmap checklist](ROADMAP.md) and [interactiv
 
 Current open release work: archetype tuning from the matchup matrix and long-session economy balance, real phones and supported browsers, slow-network and sustained-session performance, agreed single-player scope, and an evidenced final acceptance review. Queued trigger timing, authored action animation (2026-10-30), rival personalities and the rival's seat matched to the keeper's (2026-10-31) are delivered; observed newcomer lessons and a listening and viewing review on real speakers and phones remain development priorities. Staff/market systems, free building, multiplayer and cloud/offline progression remain proposals or scope decisions, not silently accepted 1.0 obligations.
 
+## December 4 battle cards
+
+Three foundation Heroes gained distinct two-devotion abilities. Four companions can aim their printed arrival damage at either hearth, a companion or a Hero. The card reader explains combat skills, and a waiting ability shows its effect and target after reloading. Deterministic tests cover expired buffs, targets leaving in response and older queued effects. Local validation passed the production build, 191 unit/content/art tests, 22 covering Chromium scenarios and all six smoke scenarios. The [implementation record](IMPLEMENTATION_STATUS.md) includes the narrow matchup sample and reviewed desktop and phone views. Human balance review remains open.
+
 ## October 31 the rival's seat, balance pass 3 and agent-run merges
 
 Published: source `c1bdb69` and then `c8e0de6` from `main` to `gh-pages` (`ac52129`, `cb0a1a1`), each with the ordinary suite (56/56 at two workers), the deployment-path smoke before and the live smoke after, the live index identical to the local build, and a save fixture per published build. The owner lifted branch protection on `main`, so pull requests #46 to #49 were squash-merged by the agent after the required `check` passed; only Dependabot #28 remains, which the agent cannot close.

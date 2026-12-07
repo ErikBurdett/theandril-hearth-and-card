@@ -739,6 +739,7 @@
     "unfinished-answer.24"
   ],
   "cardHash": "00e321d166852986d91362e4dd7729ebc6d3ae2cc694c2794cf7382f0655e469",
+  "cardHashAfterKeeperRevision": "12e7c050c5f17d3b92e983402be2bed966a984e4a7848345e4a14e87e4e10f5a",
   "decks": {
     "fellowship": "e3e728b357a20f98d54158c0964651699d814637b88c9960fb39da9d657cc125",
     "tempo": "c4305cbf6c93ddc7e8838e7c140088bd81c217c7bc3c72d1dda6893fbb28c1ff",

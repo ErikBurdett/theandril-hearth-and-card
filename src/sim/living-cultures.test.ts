@@ -33,8 +33,10 @@ import oldSave from "./fixtures/pre-living-cultures-save.json";
 
 const hash = (value: unknown) =>
   createHash("sha256").update(JSON.stringify(value)).digest("hex");
-it("preserves all 640 original rules, eighteen exact recipes and a recorded seeded booster", () => {
-  expect(hash(cards.slice(0, baseline.cardCount))).toBe(baseline.cardHash);
+it("pins the 640 foundation definitions after three Keeper revisions, eighteen exact recipes and a recorded seeded booster", () => {
+  expect(hash(cards.slice(0, baseline.cardCount))).toBe(
+    baseline.cardHashAfterKeeperRevision,
+  );
   for (const [id, digest] of Object.entries(baseline.decks))
     expect(hash(presetDeck(id)), id).toBe(digest);
   const opened = applyCommand(decodeSave(JSON.stringify(oldSave)), {

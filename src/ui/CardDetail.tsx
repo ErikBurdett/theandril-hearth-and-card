@@ -7,6 +7,7 @@ import {
   buyback,
   manaNames,
 } from "../content/catalog";
+import { skillNames, skillReminders } from "../content/wording";
 import { cardLore } from "../content/lore";
 import type { Game } from "../sim/game";
 import { CardView } from "./CardView";
@@ -94,6 +95,26 @@ export function CardDetail({
           <p className="detail-subtitle">
             {card.type} · {card.tradition} · {manaNames[card.color]}
           </p>
+          {card.keywords.length > 0 && (
+            <section aria-label="Combat skills">
+              <h3>Combat skills</h3>
+              {card.keywords.map((key) => (
+                <p key={key}>
+                  <strong>{skillNames[key]}</strong> · {skillReminders[key]}
+                </p>
+              ))}
+            </section>
+          )}
+          {card.type === "Hero" && (
+            <section aria-label="Hero abilities">
+              <h3>Using devotion</h3>
+              <p>
+                Choose one ability per turn during your main phase with an empty
+                stack. Devotion changes on activation. The ability can still
+                resolve if the Hero leaves the table.
+              </p>
+            </section>
+          )}
           <blockquote>{lore.flavor}</blockquote>
           <div className="detail-inventory">
             <span>

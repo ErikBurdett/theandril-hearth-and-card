@@ -1,6 +1,6 @@
 export const repository =
   "https://github.com/ErikBurdett/theandril-hearth-and-card";
-export const reviewedOn = "2026-10-30";
+export const reviewedOn = "2026-12-04";
 export const baseline = "841cd943c49ea136479fa8bc9f45411322c54c62";
 export const statuses = ["completed", "in-progress", "pending"] as const;
 export type Status = (typeof statuses)[number];
@@ -109,11 +109,14 @@ export const roadmap: RoadmapItem[] = [
     title: "Finish the deeper duel rules",
     status: "completed",
     current:
-      "Saved assisted/Full control priority, consecutive passes, payment previews, cleanup choices and drawn results are implemented. Each attacker now chooses its own destination, any number of blockers may share an attacker, the attacking player orders damage among them, Overrun spills past every blocker's lethal share, and rivals gang-block and order damage from the public table. Older saves with single blockers load as one-entry lists. Automatic triggers (Gather, Fellowship lifegain, Spellcraft, Welcome, Recordwork, Mourning) now wait on the stack with a response window: the triggers one event wakes share one item, the active player's wait first so the other side's resolve first, they cannot be countered, and a trigger fades for every source that left the table before it resolved. Rivals shield a lethal Mourning drain and otherwise let triggers resolve; the keeper's autoplay passes them. Reviewed 2026-11-01: a Mourning drain spends a shield first like every other hearth damage, Welcome heals once per watcher, a Recordwork watcher is spent when its draw happens, lifelink gains queue the active side's Fellowship trigger first, and the combat preview resolves queued triggers as if nobody responded.",
+      "Saved assisted/Full control priority, consecutive passes, payment previews, cleanup choices and drawn results are implemented. Each attacker now chooses its own destination, any number of blockers may share an attacker, the attacking player orders damage among them, Overrun spills past every blocker's lethal share, and rivals gang-block and order damage from the public table. Older saves with single blockers load as one-entry lists. Automatic triggers (Gather, Fellowship lifegain, Spellcraft, Welcome, Recordwork, Mourning) now wait on the stack with a response window: the triggers one event wakes share one item, the active player's wait first so the other side's resolve first, they cannot be countered, and a trigger fades for every source that left the table before it resolved. Rivals shield a lethal Mourning drain and otherwise let triggers resolve; the keeper's autoplay passes them. Reviewed 2026-11-01: a Mourning drain spends a shield first like every other hearth damage, Welcome heals once per watcher, a Recordwork watcher is spent when its draw happens, lifelink gains queue the active side's Fellowship trigger first, and the combat preview resolves queued triggers as if nobody responded. Four companions can aim their printed arrival damage. Three foundation First Keepers have distinct middle abilities, and the casting ribbon and stack show the effect and its actual target.",
     acceptance:
       "Delivered: per-attacker destinations, ordered multiple blockers, queued trigger timing with a response window, save/reload continuity and the same rules on both seats, verified in simulation and Chromium.",
     evidence: [
       "src/sim/battle.ts",
+      "src/ui/battle-card-text.ts",
+      "src/sim/battle.test.ts",
+      "docs/screenshots/keeper-ability-stack-390.png",
       "src/sim/combat-rules.test.ts",
       "tests/browser/combat-rules.spec.ts",
       "docs/CARD_RULES.md",

@@ -17,6 +17,7 @@ import {
   availableResources,
   paymentPreview,
   battleSchema,
+  plannedCast,
   plannedAttackers,
   type Permanent,
   type Battle,
@@ -257,6 +258,107 @@ it("Hero abilities pay loyalty on activation, use the stack, and activate only o
   expect(() =>
     battleCommand(b, { type: "hero", uid: 91, ability: 0 }),
   ).toThrow();
+});
+it("the three First Keepers spend devotion for distinct effects, including across a saved response window", () => {
+  const target = { side: "player", kind: "creature", uid: 92 } as const;
+  for (const [id, effect] of [
+    ["iron-covenant.70", "pump"],
+    ["saltwind.70", "bounce"],
+    ["deepfen.70", "recall"],
+  ] as const) {
+    let g = applyCommand(createGame(230), { type: "duel" });
+    const b = g.battle!;
+    b.turn = 3;
+    b.enemy.hand = [];
+    b.player.hand = [];
+    b.player.grave = [creature.id, "first-oaths.25"];
+    b.player.board = [perm(cardById[id], 91), perm(creature, 92)];
+    b.nextId = 100;
+    const ability = { type: "hero", uid: 91, ability: 1 } as const;
+    if (effect !== "recall") {
+      const original = JSON.stringify(g);
+      expect(() => applyCommand(g, ability)).toThrow(/legal target/);
+      expect(JSON.stringify(g)).toBe(original);
+    }
+    g = applyCommand(g, { ...ability, target });
+    expect(g.battle!.stack.at(-1)).toMatchObject({
+      effect,
+      target: effect === "recall" ? null : target,
+    });
+    expect(g.battle!.player.board[0].loyalty).toBe(2);
+    const resolved = applyCommand(decodeSave(JSON.stringify(g)), {
+      type: "pass",
+    });
+    expect(resolved).toEqual(applyCommand(g, { type: "pass" }));
+    const side = resolved.battle!.player;
+    if (effect === "pump") {
+      expect(side.board[1].boost).toBe(3);
+      expect(
+        applyCommand(resolved, { type: "end-turn" }).battle!.player.board[1]
+          .boost,
+      ).toBe(0);
+    } else {
+      expect(side.hand).toEqual([creature.id]);
+      expect(side.board.length).toBe(effect === "bounce" ? 1 : 2);
+      expect(side.grave).toEqual(
+        effect === "recall" ? ["first-oaths.25"] : b.player.grave,
+      );
+    }
+  }
+});
+it("arrival damage can be aimed by either seat and a vanished target still lets the companion enter", () => {
+  const card = cardById["unfinished-answer.70"];
+  const b = battle();
+  b.player.hand = [card.id];
+  resources(b, card);
+  b.enemy.board = [perm(creature, 91), perm(cardById["deepfen.70"], 92)];
+  b.nextId = 100;
+  const target = { side: "enemy", kind: "hero", uid: 92 } as const;
+  battleCommand(b, { type: "play", index: 0, target });
+  expect(b.stack.at(-1)?.target).toEqual(target);
+  const legacy = battleSchema.parse(b);
+  legacy.stack[0].target = null;
+  battleCommand(legacy, { type: "pass" });
+  expect(legacy.enemy.hp).toBe(20 - card.amount);
+  const removed = battleSchema.parse(b);
+  removed.enemy.board = [];
+  battleCommand(removed, { type: "pass" });
+  expect(removed.player.board.at(-1)?.cardId).toBe(card.id);
+  expect(removed.enemy.hp).toBe(20);
+  const resumed = battleSchema.parse(JSON.parse(JSON.stringify(b)));
+  battleCommand(resumed, { type: "pass" });
+  expect(resumed.enemy.board[1].loyalty).toBe(4 - card.amount);
+  expect(resumed.enemy.hp).toBe(20);
+  const rival = battle();
+  rival.enemy.hand = [card.id];
+  rival.enemy.mana[card.color] = card.cost;
+  rival.player.board = [perm(creature, 88, { damage: creature.health - 1 })];
+  expect(plannedCast(rival, "enemy")?.target).toEqual({
+    side: "player",
+    kind: "creature",
+    uid: 88,
+  });
+});
+it("a previously activated Outer Isles draw resolves as recorded in its save", () => {
+  const g = applyCommand(createGame(231), { type: "duel" });
+  const b = g.battle!;
+  b.enemy.hand = [];
+  b.stack = [
+    {
+      uid: b.nextId++,
+      owner: "player",
+      cardId: "saltwind.70",
+      ability: true,
+      effect: "draw",
+      amount: 2,
+      target: { side: "enemy", kind: "hearth" },
+    },
+  ];
+  const resumed = applyCommand(decodeSave(JSON.stringify(g)), { type: "pass" });
+  expect(resumed.battle!.player.hand).toEqual([
+    ...b.player.hand,
+    ...b.player.draw.slice(0, 2),
+  ]);
 });
 it("a Hero ultimate persists on the stack when its loyalty cost sends it to the graveyard", () => {
   const b = battle(),

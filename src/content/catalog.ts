@@ -474,7 +474,7 @@ const creatureRoles = [
   "River-wing Drake",
   "Stoneback Guardian",
 ];
-const effectText = (effect: Effect, n: number) =>
+export const effectText = (effect: Effect, n: number) =>
   ({
     bind: "Exhaust target companion; it skips its next ready step.",
     renew: "Ready target companion and remove its binding.",
@@ -492,6 +492,13 @@ const effectText = (effect: Effect, n: number) =>
       "Return your most recently fallen creature from your graveyard to your hand.",
     shield: `Prevent the next ${n} damage to your hearth.`,
   })[effect];
+const keeperTechniques: Partial<
+  Record<string, Pick<HeroAbility, "effect" | "amount">>
+> = {
+  "iron-covenant.70": { effect: "pump", amount: 3 },
+  "saltwind.70": { effect: "bounce", amount: 1 },
+  "deepfen.70": { effect: "recall", amount: 1 },
+};
 function makeCard(
   set: CardSet,
   index: number,
@@ -734,6 +741,13 @@ export const cards: Card[] = foundationSets
             text: "−6: Deal 8 damage to any target.",
           },
         ];
+        const technique = keeperTechniques[c.id];
+        if (technique)
+          c.abilities[1] = {
+            ...technique,
+            loyalty: -2,
+            text: `−2: ${effectText(technique.effect, technique.amount)}`,
+          };
       }
       c.rules = c.type.includes("Resource")
         ? `${c.entersTapped ? "Enters tapped. " : ""}Tap: add one ${c.produces.map((x) => manaNames[x]).join(" or ")} mana.${c.amount ? " Gain 1 life when this enters." : ""}`

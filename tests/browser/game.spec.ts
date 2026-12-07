@@ -208,6 +208,9 @@ test("100-card deck editing, paid mana, stack, Hero activation and save resume w
   await expect(page.getByText("Ledger restored. Welcome home.")).toBeVisible();
   await page.getByRole("button", { name: "Duel table", exact: true }).click();
   await page.getByRole("button", { name: "Cast spell", exact: true }).click();
+  await expect(page.locator(".casting-ribbon")).toContainText("Draw");
+  await expect(page.locator(".casting-ribbon")).not.toContainText("hearth");
+  await expect(page.locator(".battle-connections path.spell")).toHaveCount(0);
   await page.getByRole("button", { name: "Confirm", exact: true }).click();
   await expect(page.locator(".spell-stack")).toBeVisible();
   await expect(page.locator(".resource-grid .tapped")).toHaveCount(spell.cost);
