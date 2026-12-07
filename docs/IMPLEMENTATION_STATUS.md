@@ -1,5 +1,9 @@
 # Hearth & Card implementation status
 
+## Published · December 6, 2026
+
+Published: main `3cb76ec` to `gh-pages` (`41e2b1d`), the first publish since `eb3275d`. It carries pull requests #72, #79 and #81 to #88: three First Keepers' abilities and targeted arrival damage, practice checkmarks in a borrowed-recipe duel, the reviewed shop, pack and table panels with unreadable ledgers kept aside, three 0.187 and the toolchain, thirty guests with every guest drawn, balance passes 4 and 5, and the six culture guests. The Pages build completed, the live index is identical to the local build, and the deployment-path smoke passed 4/4 before and the live smoke 4/4 after. The publish gate ran the ordinary suite (56/56, 2.1 min at two workers). Its save fixture is `published-3cb76ec-save.json`. The provenance archives `art-guests-v1` and `art-culture-guests-v1` are built but not published; that release step waits for the owner.
+
 ## Six guests from cultures with no face at the table · December 6, 2026
 
 Six present-day cultures in the faction bible had cards in the folios but no guest at the table: the Red Sluice Directorate, Vesper Court, Margin Observance and Cairnwing Concord from Living Cultures, and the Sable Steppe and Rimehorn Clans. Six new guests, Hearth & Card additions in RR 2447 rather than characters from the lore, now come in from them. Their names avoid the bible's character seeds, and their art follows each culture's material notes: the Vesper Court clerk is a living court officer with no fangs, bats or skulls, and the cairnfolk loader's folded wings are costume, not a flight rule. The roster grows to thirty-six and the recipe count stays twenty-eight.

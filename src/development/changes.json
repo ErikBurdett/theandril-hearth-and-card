@@ -1,5 +1,142 @@
 [
   {
+    "sha": "3cb76ecff3b82756f6e9539ef52febaff3208d34",
+    "date": "2026-12-06T23:53:35-06:00",
+    "subject": "Seat six guests from cultures with no face at the table (#87)",
+    "body": "* Seat six guests from cultures with no face at the table\n\nThe Red Sluice Directorate, Vesper Court, Margin Observance, Cairnwing\nConcord, Sable Steppe and Rimehorn Clans each send a guest: Hearth & Card\nadditions in RR 2447 whose names avoid the faction bible's seeds. Each is a\nsecond pilot for a recipe their culture's cards appear in, with a\npersonality that recipe's first pilot does not use. Two Codex built-in\nimage generations give them walking sprites, approved by exact hash; the\noriginal sprite page is byte-identical.\n\nscripts/balance.ts gains BALANCE_PILOT, to seat a second pilot, and\nBALANCE_OPENINGS, to skip the opening-hand sample for quick measurements.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Document the six culture guests and their measured pilots\n\nEach second pilot measured from the rival's seat against every other\nrecipe, on the round robin's seeds with balance passes 4 and 5 in place,\nbeside the recipe's first pilot. Roster counts become thirty-six across\nthe README, rules, release and roadmap pages; the provenance archive is\nbuilt locally and waits for the owner to publish it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* List the six culture guests first in the status page\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 52,
+    "areas": [
+      "README.md",
+      "assets/art",
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/RELEASE_SCOPE.md"
+    ]
+  },
+  {
+    "sha": "76488d52583c0b3ff3734f4eca43b3e014eef0fe",
+    "date": "2026-12-06T23:52:10-06:00",
+    "subject": "Balance pass 5: give Room at Every Threshold bodies that draw and a finisher (#88)",
+    "body": "* Balance pass 5: give Room at Every Threshold bodies that draw and a finisher\n\nTraces showed the recipe emptying its hand by turn eight with a board of\nsmall guards and the rival ending its losses above starting health.\nLeave a Gap in the Fence, Brace the Loaded Lift, Reedfen Tenant,\nLower-port Rigger and The Habitable Lease become Foxfolk Route-questioner,\nRoute-dispute Recorder, Boarfolk Forage Steward, Boarfolk Cartpath Breaker\nand Storm-step Concord Warden; the rally payoff stays. Six seeds per\nordered pairing: 38% -> 48% as the keeper's, 28% -> 40% as a rival. The\nrecipe digest is regenerated in the full Living Sets fixture; no card\ndefinition changed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Record balance pass 5 in the matrices and docs\n\nRound robin (3,024 duels): Room at Every Threshold 34.3% -> 47.2% as the\nkeeper's and 30.6% -> 39.8% as a rival, keeper overall 52.0% -> 52.1%, no\ndraws or unfinished duels, no other recipe beyond four points. Next-three\nmatrix: keeper 52.9% -> 52.6%.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 9,
+    "areas": [
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/ROADMAP.md",
+      "docs/reports",
+      "src/content"
+    ]
+  },
+  {
+    "sha": "b52f5298b0c8fe6b9757b2db7323cf2487a98e81",
+    "date": "2026-12-06T23:20:56-06:00",
+    "subject": "Balance pass 4: rebuild Cinder March Vanguard and The Kiln Wakes (#86)",
+    "body": "* Balance pass 4: rebuild Cinder March Vanguard and The Kiln Wakes\n\nBoth fast Ember lists favour Skyborne bodies, then Overrun. Cinder March\nVanguard trades three mana rocks and a pump for a fifth burn spell, two\nremovals and a draw; The Kiln Wakes trades its last mana rock and costliest\nburn for a second removal and a second draw. Root & Cinder keeps its own\ncopy of the previous lists. Recipe digests for these two lists are\nregenerated in both Living Cultures fixtures; no card definition changed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Record balance pass 4 in the matrices and docs\n\nRound robin (3,024 duels): Cinder March Vanguard 31.5% -> 38.9% as the\nkeeper's and 38.9% -> 53.7% as a rival, The Kiln Wakes 30.6% -> 39.8% and\n52.8% -> 51.9%, keeper overall 51.9% -> 52.0%, no draws or unfinished\nduels. Next-three matrix: keeper 52.6% -> 52.9%.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 10,
+    "areas": [
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/ROADMAP.md",
+      "docs/reports",
+      "src/development"
+    ]
+  },
+  {
+    "sha": "422f57f3c4c775df821e85cbc915449adb27d838",
+    "date": "2026-12-06T22:38:40-06:00",
+    "subject": "Seat ten new guests so every recipe has a rival, and draw every guest (#85)",
+    "body": "Ten Hearth & Card additions in RR 2447 pilot the ten recipes that had no\nguest: the four Living Cultures folios' prepared decks and The Quiet's two.\nEach personality equals the deck's own profile, so the balance matrix is\nunchanged. Codex built-in image generation produced sixteen walking\nsprites (the ten new guests and six who borrowed art); the cutter keys\nmagenta ground, peels the fringe, clears specks and cuts rows at clear\ncolumns. Every frame is approved by exact hash with its actual reviewer.\nThe sprites ship on a second atlas page; the opponent list is grouped by\npersonality.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 104,
+    "areas": [
+      "README.md",
+      "assets/art",
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/RELEASE_SCOPE.md"
+    ]
+  },
+  {
+    "sha": "e0e08c65789d4892e4149e8fc751785aeb3b4dcf",
+    "date": "2026-12-06T22:30:37-06:00",
+    "subject": "Update three to 0.187 and the development toolchain (#84)",
+    "body": "Applies Dependabot #74 (three and @types/three 0.187) and #80 (Playwright\n1.65, Prettier 3.10, Vite 8.4, Vitest 5.1, React and Node types, the React\nplugin) together on today's main, since both lockfiles predate it.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 2,
+    "areas": ["package.json", "pnpm-lock.yaml"]
+  },
+  {
+    "sha": "e19415341e7d64bb21326dcda610d79d88a38091",
+    "date": "2026-12-06T22:27:22-06:00",
+    "subject": "Bump lucide-react from 1.65.0 to 1.82.0 (#79)",
+    "body": "Bumps [lucide-react](https://github.com/lucide-icons/lucide/tree/HEAD/packages/lucide-react) from 1.65.0 to 1.82.0.\n- [Release notes](https://github.com/lucide-icons/lucide/releases)\n- [Commits](https://github.com/lucide-icons/lucide/commits/1.82.0/packages/lucide-react)\n\n---\nupdated-dependencies:\n- dependency-name: lucide-react\n  dependency-version: 1.82.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "files": 2,
+    "areas": ["package.json", "pnpm-lock.yaml"]
+  },
+  {
+    "sha": "98f17cad3842668c60f80b16b19d9de7da8e6929",
+    "date": "2026-12-06T22:27:04-06:00",
+    "subject": "Bump pnpm/action-setup from 6.1.0 to 6.1.1 (#72)",
+    "body": "Bumps [pnpm/action-setup](https://github.com/pnpm/action-setup) from 6.1.0 to 6.1.1.\n- [Release notes](https://github.com/pnpm/action-setup/releases)\n- [Commits](https://github.com/pnpm/action-setup/compare/ea17c68df8912ef543352723c149a84f56e3d413...73e46992e05b19abd31f2f3c20e0e7370d762115)\n\n---\nupdated-dependencies:\n- dependency-name: pnpm/action-setup\n  dependency-version: 6.1.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "files": 3,
+    "areas": [".github/workflows"]
+  },
+  {
+    "sha": "73dfae1a7471696c82c938d1f637c780b7042a52",
+    "date": "2026-12-06T22:26:44-06:00",
+    "subject": "Keep unreadable ledgers aside and fix the shop, pack and table panels (#83)",
+    "body": "Code review of local-save.ts, Tavern.tsx and the remaining panels. An\nunreadable ledger moves to its own key and can be exported; a session that\nfails the save check keeps the last saved ledger; identical writes from\nanother tab are not conflicts. The price field commits whole numbers 1-60,\norders stop at MAX_ORDERS, attack arrows follow each attacker's\ndestination, drawn autoplay duels read \"Draw\", and several panels tolerate\nmissing data. Two suggestions were reverted because the covering specs show\nthe original behaviour is intended: the last pack stays revealed, and a\nstair click climbs to its landing.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 20,
+    "areas": [
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/ROADMAP.md",
+      "src/development",
+      "src/render",
+      "src/sim",
+      "src/ui"
+    ]
+  },
+  {
+    "sha": "b0bffdbb373040c2abb2f526f0b607e5d52bb951",
+    "date": "2026-12-06T22:17:10-06:00",
+    "subject": "Follow saved practice checkmarks into a borrowed-recipe duel (#82)",
+    "body": "Completing a lesson shows how many of the four the keeper has learned, the\nnext button follows the saved checkmarks in teaching order, and after the\nfourth lesson the keeper can move straight to the borrowed recipe selector.\nAt 844x390 the lesson and guest selection views use the available height\nand keep a visible close button.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 17,
+    "areas": [
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/ROADMAP.md",
+      "docs/development",
+      "docs/screenshots"
+    ]
+  },
+  {
+    "sha": "049979963b561b19ded43c777b0467ff670b8591",
+    "date": "2026-12-06T22:13:38-06:00",
+    "subject": "Give three First Keepers their own abilities and let arrival damage choose a target (#81)",
+    "body": "* Give three First Keepers their own abilities and let arrival damage choose a target\n\nAnvilheights, Outer Isles and Deepfen First Keepers spend two devotion to\nstrengthen a companion (+3/+3 until end of turn), return a companion to its\nowner's hand, or recover the most recently fallen friendly companion. Both\nseats use the same abilities, and the rival only values a recall when its\ngraveyard holds a companion.\n\nSignal-screen Attendant, Margin Stop-cord Warden, Stubble-field Burner and\nBeacon Stoker now choose where their printed arrival damage lands: either\nhearth, a companion or a Hero. Countering the companion stops the arrival;\nremoving the target in response spends the effect. Older saved casts with no\nrecorded target still hit the opposing hearth, and a queued ability resolves\nits recorded effect and amount.\n\nThe card reader explains each combat skill on the cards that carry it, the\ncasting ribbon names the effect and the selected target, and the stack\ndescribes each waiting spell, ability or trigger with the side and copy of its\ntarget. A draw, heal or recall no longer presents a hearth as its target.\n\nThe 640- and 736-card hash pins move to the revised definitions; the original\nhashes stay beside them, and restoring only those three Heroes' abilities\nreproduces both exactly.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Re-measure both balance matrices after the First Keeper abilities\n\nRound robin keeper 51.9% (51.8% before), next-three 52.6% (53.0%), no\ndraws or unfinished duels. Many Roads Together gains six points from both\nseats now that arrival damage chooses its target; the fast Ember lists are\nunchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 26,
+    "areas": [
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/ROADMAP.md",
+      "docs/reports"
+    ]
+  },
+  {
+    "sha": "7598c1d5b4d2af57e6257652d68ff1beff3ef12d",
+    "date": "2026-11-01T04:13:15-06:00",
+    "subject": "Record the eb3275d publish, its save fixture and the change ledger from main (#70)",
+    "body": "Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+    "files": 3,
+    "areas": ["docs/IMPLEMENTATION_STATUS.md", "src/development", "src/sim"]
+  },
+  {
     "sha": "eb3275da6ce95954b8fd8b0e9efc73f057a6a1d7",
     "date": "2026-11-01T04:09:56-06:00",
     "subject": "Loosen the room save bounds, route once at load, and drop a stray saved route (#69)",
