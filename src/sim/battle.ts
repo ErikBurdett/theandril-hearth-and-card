@@ -456,16 +456,20 @@ export function presetDeck(preset = "fellowship"): string[] {
   // trades with Venom.
   // Balance pass 3 (2026-10-31): Lanternwatch Company protects a line that
   // can close, Skyborne and Hearthbond bodies first, then Highguard and Venom.
-  const favored: Keyword[][] = ["cinder", "wildfire", "kiln"].includes(p.id)
-    ? [["trample", "flying"], ["haste"]]
-    : p.id === "thicket"
-      ? [["flying", "reach"], ["deathtouch"]]
-      : p.id === "lantern"
-        ? [
-            ["flying", "lifelink"],
-            ["reach", "deathtouch"],
-          ]
-        : [];
+  // Balance pass 4 (2026-12-06): Cinder March Vanguard and The Kiln Wakes
+  // take Skyborne bodies first, then Overrun; Root & Cinder keeps Quickstep.
+  const favored: Keyword[][] = ["cinder", "kiln"].includes(p.id)
+    ? [["flying"], ["trample"]]
+    : p.id === "wildfire"
+      ? [["trample", "flying"], ["haste"]]
+      : p.id === "thicket"
+        ? [["flying", "reach"], ["deathtouch"]]
+        : p.id === "lantern"
+          ? [
+              ["flying", "lifelink"],
+              ["reach", "deathtouch"],
+            ]
+          : [];
   const tier = (c: Card) => {
     const i = favored.findIndex((tier) =>
       tier.some((k) => c.keywords.includes(k)),
@@ -543,8 +547,24 @@ export function presetDeck(preset = "fellowship"): string[] {
       "draw",
     ],
     // Balance pass 2 (2026-10-30): The Kiln Wakes trades a pump and two mana
-    // rocks for a fifth burn spell, a removal spell and a draw.
+    // rocks for a fifth burn spell, a removal spell and a draw. Balance pass 4
+    // (2026-12-06): its last mana rock and Last-light Volley, its biggest burn, become
+    // a second removal and a second draw.
     kiln: [
+      "damage",
+      "damage",
+      "damage",
+      "damage",
+      "pump",
+      "pump",
+      "destroy",
+      "destroy",
+      "draw",
+      "draw",
+    ],
+    // Balance pass 4: Cinder March Vanguard trades its three mana rocks and a
+    // pump for a fifth burn spell, two removals and a draw.
+    cinder: [
       "damage",
       "damage",
       "damage",
@@ -553,10 +573,10 @@ export function presetDeck(preset = "fellowship"): string[] {
       "pump",
       "pump",
       "destroy",
+      "destroy",
       "draw",
-      "none",
     ],
-    cinder: [
+    wildfire: [
       "damage",
       "damage",
       "damage",
@@ -633,7 +653,6 @@ export function presetDeck(preset = "fellowship"): string[] {
   spellPackages.winter = spellPackages.binding;
   spellPackages.candlewatch = spellPackages.lantern;
   spellPackages.funeral = spellPackages.relics;
-  spellPackages.wildfire = spellPackages.cinder;
   spellPackages.mirror = spellPackages.tempo;
   spellPackages.river = spellPackages.recursion;
   const effects = spellPackages[p.id] ?? [

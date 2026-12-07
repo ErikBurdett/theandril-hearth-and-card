@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T03:52:49.146Z",
+  "generated": "2026-12-07T05:03:51.175Z",
   "notes": "Diagnostic only: fixed seeds, the in-game autoplay in the keeper's seat versus the in-game rival personalities, each recipe against the next three recipes from both seats. Not human balance certification: both seats use the same public-table planners, the keeper's in the style its recipe suggests. No hidden opponent hand or library used in decisions. The recipes summary reads each recipe from both sides of the matrix: as the keeper's recipe and as the rival's recipe under the guest personality that pilots it, with the opponents it met, so a figure is never read without its opposition.",
   "openings": [
     {
@@ -259,11 +259,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 6,
+      "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.6
+      "averageTurns": 18.8
     },
     {
       "deck": "Rekindled Fellowship",
@@ -272,11 +272,11 @@
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 20.7
+      "averageTurns": 19.9
     },
     {
       "deck": "Paper & Flame",
@@ -311,11 +311,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 7,
+      "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.6
+      "averageTurns": 14.9
     },
     {
       "deck": "Paper & Flame",
@@ -363,11 +363,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 3,
+      "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.3
+      "averageTurns": 16.7
     },
     {
       "deck": "The Returning Grove",
@@ -376,11 +376,11 @@
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 2,
+      "losses": 8,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.9
+      "averageTurns": 17.2
     },
     {
       "deck": "The Returning Grove",
@@ -441,11 +441,11 @@
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
-      "wins": 3,
-      "losses": 7,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.5
+      "averageTurns": 17.4
     },
     {
       "deck": "Cinder March Vanguard",
@@ -458,19 +458,6 @@
       "losses": 8,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.4
-    },
-    {
-      "deck": "Cinder March Vanguard",
-      "opponent": "Debts of the Long Ash",
-      "guest": "Orren Sallow",
-      "tactics": "reactive",
-      "opens": "keeper",
-      "games": 10,
-      "wins": 4,
-      "losses": 6,
-      "draws": 0,
-      "unfinished": 0,
       "averageTurns": 17.8
     },
     {
@@ -478,13 +465,26 @@
       "opponent": "Debts of the Long Ash",
       "guest": "Orren Sallow",
       "tactics": "reactive",
-      "opens": "guest",
+      "opens": "keeper",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 7,
+      "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.9
+      "averageTurns": 17.4
+    },
+    {
+      "deck": "Cinder March Vanguard",
+      "opponent": "Debts of the Long Ash",
+      "guest": "Orren Sallow",
+      "tactics": "reactive",
+      "opens": "guest",
+      "games": 10,
+      "wins": 4,
+      "losses": 6,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 17
     },
     {
       "deck": "Cinder March Vanguard",
@@ -493,11 +493,11 @@
       "tactics": "defensive",
       "opens": "keeper",
       "games": 10,
-      "wins": 1,
-      "losses": 9,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 25.9
+      "averageTurns": 24.4
     },
     {
       "deck": "Cinder March Vanguard",
@@ -506,11 +506,11 @@
       "tactics": "defensive",
       "opens": "guest",
       "games": 10,
-      "wins": 0,
-      "losses": 10,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 21.8
+      "averageTurns": 23.2
     },
     {
       "deck": "Witnesses at Dusk",
@@ -1039,11 +1039,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15
+      "averageTurns": 15.9
     },
     {
       "deck": "The Open Door",
@@ -1052,11 +1052,11 @@
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.1
+      "averageTurns": 14.4
     },
     {
       "deck": "Letters of Restraint",
@@ -1095,7 +1095,7 @@
       "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.4
+      "averageTurns": 17.1
     },
     {
       "deck": "Letters of Restraint",
@@ -1104,11 +1104,11 @@
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
-      "wins": 2,
-      "losses": 8,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.2
+      "averageTurns": 16.6
     },
     {
       "deck": "Letters of Restraint",
@@ -1143,11 +1143,11 @@
       "tactics": "aggressive",
       "opens": "keeper",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 8,
+      "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.9
+      "averageTurns": 15.4
     },
     {
       "deck": "Candles Against the Rain",
@@ -1156,11 +1156,11 @@
       "tactics": "aggressive",
       "opens": "guest",
       "games": 10,
-      "wins": 8,
-      "losses": 2,
+      "wins": 9,
+      "losses": 1,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16
+      "averageTurns": 16.1
     },
     {
       "deck": "Candles Against the Rain",
@@ -1221,11 +1221,11 @@
       "tactics": "defensive",
       "opens": "keeper",
       "games": 10,
-      "wins": 1,
-      "losses": 9,
+      "wins": 2,
+      "losses": 8,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 20.1
+      "averageTurns": 22.4
     },
     {
       "deck": "The Kiln Wakes",
@@ -1234,11 +1234,11 @@
       "tactics": "defensive",
       "opens": "guest",
       "games": 10,
-      "wins": 0,
-      "losses": 10,
+      "wins": 3,
+      "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 22.4
+      "averageTurns": 22
     },
     {
       "deck": "The Kiln Wakes",
@@ -1247,50 +1247,50 @@
       "tactics": "hero",
       "opens": "keeper",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 6,
+      "losses": 4,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.5
+      "averageTurns": 15.8
     },
     {
       "deck": "The Kiln Wakes",
       "opponent": "Mirrors on the Sallow",
       "guest": "Iven Shardwake",
       "tactics": "hero",
-      "opens": "guest",
-      "games": 10,
-      "wins": 4,
-      "losses": 6,
-      "draws": 0,
-      "unfinished": 0,
-      "averageTurns": 16.1
-    },
-    {
-      "deck": "The Kiln Wakes",
-      "opponent": "The Thornbound Path",
-      "guest": "Branna Briarstitch",
-      "tactics": "recursive",
-      "opens": "keeper",
-      "games": 10,
-      "wins": 8,
-      "losses": 2,
-      "draws": 0,
-      "unfinished": 0,
-      "averageTurns": 14.8
-    },
-    {
-      "deck": "The Kiln Wakes",
-      "opponent": "The Thornbound Path",
-      "guest": "Branna Briarstitch",
-      "tactics": "recursive",
       "opens": "guest",
       "games": 10,
       "wins": 3,
       "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.5
+      "averageTurns": 16.3
+    },
+    {
+      "deck": "The Kiln Wakes",
+      "opponent": "The Thornbound Path",
+      "guest": "Branna Briarstitch",
+      "tactics": "recursive",
+      "opens": "keeper",
+      "games": 10,
+      "wins": 7,
+      "losses": 3,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 15.1
+    },
+    {
+      "deck": "The Kiln Wakes",
+      "opponent": "The Thornbound Path",
+      "guest": "Branna Briarstitch",
+      "tactics": "recursive",
+      "opens": "guest",
+      "games": 10,
+      "wins": 5,
+      "losses": 5,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 16.5
     },
     {
       "deck": "The Last Lantern",
@@ -2387,13 +2387,13 @@
   ],
   "seating": {
     "keeperOpens": {
-      "wins": 466,
-      "losses": 374,
+      "wins": 467,
+      "losses": 373,
       "draws": 0
     },
     "guestOpens": {
-      "wins": 418,
-      "losses": 422,
+      "wins": 422,
+      "losses": 418,
       "draws": 0
     }
   },
@@ -2404,8 +2404,8 @@
       "tactics": "defensive",
       "asKeeper": {
         "games": 60,
-        "wins": 37,
-        "rate": 61.7,
+        "wins": 33,
+        "rate": 55,
         "against": [
           "Paper & Flame",
           "The Returning Grove",
@@ -2429,8 +2429,8 @@
       "tactics": "evasive",
       "asKeeper": {
         "games": 60,
-        "wins": 40,
-        "rate": 66.7,
+        "wins": 39,
+        "rate": 65,
         "against": [
           "The Returning Grove",
           "Cinder March Vanguard",
@@ -2454,8 +2454,8 @@
       "tactics": "recursive",
       "asKeeper": {
         "games": 60,
-        "wins": 33,
-        "rate": 55,
+        "wins": 28,
+        "rate": 46.7,
         "against": [
           "Cinder March Vanguard",
           "Witnesses at Dusk",
@@ -2479,8 +2479,8 @@
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
-        "wins": 15,
-        "rate": 25,
+        "wins": 25,
+        "rate": 41.7,
         "against": [
           "Witnesses at Dusk",
           "Debts of the Long Ash",
@@ -2489,8 +2489,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 21,
-        "rate": 35,
+        "wins": 31,
+        "rate": 51.7,
         "against": [
           "Rekindled Fellowship",
           "Paper & Flame",
@@ -2514,8 +2514,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 31,
-        "rate": 51.7,
+        "wins": 30,
+        "rate": 50,
         "against": [
           "Paper & Flame",
           "The Returning Grove",
@@ -2539,8 +2539,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 21,
-        "rate": 35,
+        "wins": 19,
+        "rate": 31.7,
         "against": [
           "The Returning Grove",
           "Cinder March Vanguard",
@@ -2564,8 +2564,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 40,
-        "rate": 66.7,
+        "wins": 33,
+        "rate": 55,
         "against": [
           "Cinder March Vanguard",
           "Witnesses at Dusk",
@@ -2654,8 +2654,8 @@
       "tactics": "hero",
       "asKeeper": {
         "games": 60,
-        "wins": 30,
-        "rate": 50,
+        "wins": 26,
+        "rate": 43.3,
         "against": [
           "Letters of Restraint",
           "Candles Against the Rain",
@@ -2679,8 +2679,8 @@
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
-        "wins": 19,
-        "rate": 31.7,
+        "wins": 21,
+        "rate": 35,
         "against": [
           "Candles Against the Rain",
           "The Kiln Wakes",
@@ -2704,8 +2704,8 @@
       "tactics": "evasive",
       "asKeeper": {
         "games": 60,
-        "wins": 37,
-        "rate": 61.7,
+        "wins": 39,
+        "rate": 65,
         "against": [
           "The Kiln Wakes",
           "The Last Lantern",
@@ -2729,8 +2729,8 @@
       "tactics": "aggressive",
       "asKeeper": {
         "games": 60,
-        "wins": 21,
-        "rate": 35,
+        "wins": 26,
+        "rate": 43.3,
         "against": [
           "The Last Lantern",
           "Mirrors on the Sallow",
@@ -2764,8 +2764,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 41,
-        "rate": 68.3,
+        "wins": 37,
+        "rate": 61.7,
         "against": [
           "Letters of Restraint",
           "Candles Against the Rain",
@@ -2814,8 +2814,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 27,
-        "rate": 45,
+        "wins": 26,
+        "rate": 43.3,
         "against": [
           "The Kiln Wakes",
           "The Last Lantern",
@@ -3123,8 +3123,8 @@
       ],
       "keeper": {
         "games": 180,
-        "wins": 100,
-        "rate": 55.6
+        "wins": 101,
+        "rate": 56.1
       }
     },
     {
@@ -3139,8 +3139,8 @@
       ],
       "keeper": {
         "games": 360,
-        "wins": 222,
-        "rate": 61.7
+        "wins": 212,
+        "rate": 58.9
       }
     },
     {
@@ -3156,8 +3156,8 @@
       ],
       "keeper": {
         "games": 420,
-        "wins": 217,
-        "rate": 51.7
+        "wins": 220,
+        "rate": 52.4
       }
     },
     {
@@ -3170,8 +3170,8 @@
       ],
       "keeper": {
         "games": 240,
-        "wins": 86,
-        "rate": 35.8
+        "wins": 97,
+        "rate": 40.4
       }
     },
     {
