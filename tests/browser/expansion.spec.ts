@@ -90,7 +90,7 @@ test("binding drag, unavailable reasons and attack shortcuts give a visible comb
   await tray.getByRole("button", { name: "Deal combat damage" }).click();
   await expect(page.locator(".enemy .hearth-life")).toHaveText("♥ 15");
 });
-test("all thirty visitors load their own reviewed portraits and collection recipes remain ownership gated", async ({
+test("all thirty-six visitors load their own reviewed portraits and collection recipes remain ownership gated", async ({
   page,
 }) => {
   await page.goto("/");
@@ -108,7 +108,7 @@ test("all thirty visitors load their own reviewed portraits and collection recip
       .toBe(true);
     paths.add((await portrait.getAttribute("src")) as string);
   }
-  expect(paths.size).toBe(30);
+  expect(paths.size).toBe(36);
   for (const id of ["shelter", "binding"])
     await expect(
       page.getByLabel("Prepared recipe").locator(`option[value=${id}]`),

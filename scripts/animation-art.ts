@@ -123,6 +123,26 @@ const groups: Record<
     cols: 6,
     magenta: true,
   },
+  registers: {
+    ids: [
+      "customer.gateforeman",
+      "customer.provisionclerk",
+      "customer.copyist",
+    ],
+    rows: [0, 334, 677, 1024],
+    cols: 6,
+    magenta: true,
+  },
+  highroads: {
+    ids: [
+      "customer.liftloader",
+      "customer.tackmender",
+      "customer.sheltersteward",
+    ],
+    rows: [0, 324, 674, 1024],
+    cols: 6,
+    magenta: true,
+  },
 };
 const blank = (width: number, height: number): RgbaImage => ({
   width,

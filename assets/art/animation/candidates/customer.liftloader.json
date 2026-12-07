@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "customer.liftloader",
+  "type": "unit",
+  "status": "CANDIDATE",
+  "version": 1,
+  "nativeResolution": {
+    "width": 128,
+    "height": 160
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "customer.liftloader"
+  ],
+  "prompt": "Use case: stylized-concept. Production pixel-art animation sprite sheet for Theandril: Hearth & Card, a cozy dark medieval card tavern. Rich hand-placed pixel clusters, detailed cloth folds, warm amber rim light, deep umber and desaturated moss palette, realistic adult proportions, isometric three-quarter facing southeast. EXACT grid 6 columns x 3 rows. Landscape 1536x1024. The background everywhere outside the figures is one perfectly flat solid chroma-key magenta RGB(255,0,255), including every gap between arms, legs and props; no checkerboard, gradient, floor, cast shadow, text or grid lines. No magenta, pink or violet anywhere on the characters. Each row is ONE consistent character in SIX evenly spaced full-body poses, same scale and costume, feet aligned along the row baseline. Generous empty margin between cells; all heads, horns, hats, props, hands and feet fully inside each cell. Columns 1 and 2: two subtle idle breathing poses; columns 3,4,5,6: four distinct sequential walk-cycle poses (left step, passing, right step, passing), articulate legs and arms, no sliding whole image. Keep head size, face, props and light consistent across poses. No scenery or effects outside silhouettes. No weapons drawn, no crowns, no magic effects. The three rows from top to bottom depict: Row 1: Tavi: a feathered cairnfolk lift-port loader, an upright speaking person with a short hooked beak, tawny brown layered feathers over head and body, two ordinary arms with dexterous four-fingered hands, and broad folded layered wings lying closed along the back like a cloak; a narrow oxblood-red cord harness with oxidized green-copper buckles, a coil of lift rope over one shoulder, walking on two sturdy scaled feet. Row 2: Neva: a wiry human woman tack mender in her late twenties with a dark braid, a long layered rust-brown felt riding coat with dull ochre panels and indigo-blue bindings, a small dark lamellar shoulder piece, soft riding boots, a coil of mended leather rein over one arm and a stitching awl tucked at the belt. Row 3: Eska: a sturdy human woman shelter steward in her forties with weathered cheeks, compact cold-weather layers in weathered ivory wool and dusky blue, a grey fur collar and fur-trimmed boots, a small curved horn on a cord at her hip and a wooden store tally board held in mittened hands.",
+  "frames": [
+    {
+      "id": "customer.liftloader/idle/se/0",
+      "state": "idle",
+      "index": 0,
+      "direction": "se",
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.liftloader-0.png"
+    },
+    {
+      "id": "customer.liftloader/idle/se/1",
+      "state": "idle",
+      "index": 1,
+      "direction": "se",
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.liftloader-1.png"
+    },
+    {
+      "id": "customer.liftloader/walk/se/0",
+      "state": "walk",
+      "index": 0,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.liftloader-2.png"
+    },
+    {
+      "id": "customer.liftloader/walk/se/1",
+      "state": "walk",
+      "index": 1,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.liftloader-3.png"
+    },
+    {
+      "id": "customer.liftloader/walk/se/2",
+      "state": "walk",
+      "index": 2,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.liftloader-4.png"
+    },
+    {
+      "id": "customer.liftloader/walk/se/3",
+      "state": "walk",
+      "index": 3,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.liftloader-5.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 2,
+        "fps": 1.5384615384615385,
+        "loop": true
+      },
+      "walk": {
+        "frames": 4,
+        "fps": 7.142857142857143,
+        "loop": true
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+    "sourceRefs": [
+      "assets/art/source/animation/highroads-original.png",
+      "assets/art/source/animation/highroads-prompt.txt",
+      "assets/art/source/animation/highroads.generation.json"
+    ],
+    "licenseNotes": [
+      "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+    ]
+  },
+  "createdAt": "2026-12-07T04:45:55.061Z",
+  "referenceHashes": [
+    "c462260954eb3bafed68f4ff6471becf4bae20b718f045744b9b41b2cec3d5d7"
+  ],
+  "processing": [
+    {
+      "tool": "hearth-animation-extraction",
+      "version": "1",
+      "profile": "shared-scale-foot-registration-alpha220-nearest",
+      "settingsHash": "9a55f5ecd84f6cc16e634c41d2c940cb1e9a59cad723ef3d77a6c7866852568e",
+      "inputHash": "c462260954eb3bafed68f4ff6471becf4bae20b718f045744b9b41b2cec3d5d7",
+      "outputHash": "9a83fb04772b1d8552dca3772e67baff7d14a144e09c7cf926e7193838445db5"
+    }
+  ],
+  "validation": null,
+  "review": null,
+  "constraints": {
+    "transparentPadding": 4,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 48,
+    "requireMotion": true,
+    "terrain": "none"
+  }
+}

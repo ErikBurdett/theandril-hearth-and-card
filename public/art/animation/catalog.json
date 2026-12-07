@@ -183,7 +183,7 @@
       "jsonUrl": "/art/animation/guests.json",
       "width": 2048,
       "height": 2048,
-      "sha256": "bc9f1e419d68459d4d3532b5fdc0161235d9160ad57610cc63a63f5ebcd63840"
+      "sha256": "3da43c7d7ffe2fe9991bbbe659d62701f2f9bed68225434709389ea2c45bbe82"
     }
   ],
   "assets": [
@@ -3643,6 +3643,322 @@
       }
     },
     {
+      "id": "customer.copyist",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.copyist"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.copyist/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.copyist/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.copyist/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.copyist/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.copyist/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.copyist/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.copyist/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.copyist/idle/se/0",
+            "customer.copyist/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.copyist/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.copyist/walk/se/0",
+            "customer.copyist/walk/se/1",
+            "customer.copyist/walk/se/2",
+            "customer.copyist/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.copyist.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b1b54ae2b5bb961012481110e6c9b062af40348be3ecdd34caed6f1efceb35e5",
+        "sourceRefs": [
+          "assets/art/source/animation/registers-original.png",
+          "assets/art/source/animation/registers-prompt.txt",
+          "assets/art/source/animation/registers.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:41.287Z",
+        "notes": "Older copyist with cropped white hair, grey wrap coat with interrupted cinnabar stripes, lead-grey document case and rolled pages; one detached pixel in frame 3 is hair inside the silhouette; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.copyist.png"
+        ],
+        "inputHash": "ab840e21d924168454dd984fb70e229e5c5573917470ff0f25792fe34d984166"
+      }
+    },
+    {
+      "id": "customer.gateforeman",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.gateforeman"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.gateforeman/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.gateforeman/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.gateforeman/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 4,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.gateforeman/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.gateforeman/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.gateforeman/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 170,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.gateforeman/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.gateforeman/idle/se/0",
+            "customer.gateforeman/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.gateforeman/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.gateforeman/walk/se/0",
+            "customer.gateforeman/walk/se/1",
+            "customer.gateforeman/walk/se/2",
+            "customer.gateforeman/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.gateforeman.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b1b54ae2b5bb961012481110e6c9b062af40348be3ecdd34caed6f1efceb35e5",
+        "sourceRefs": [
+          "assets/art/source/animation/registers-original.png",
+          "assets/art/source/animation/registers-prompt.txt",
+          "assets/art/source/animation/registers.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:40.675Z",
+        "notes": "Grey-bearded canal foreman with a tarred-oak sluice key on the shoulder and a slate schedule board; the palette renders the brick-red rain cape as deep rust; no weapon reading; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.gateforeman.png"
+        ],
+        "inputHash": "11b8cadf11ab7fcaf304e3dcca1e865b737823a5d2beab880c265a7fe2b01a94"
+      }
+    },
+    {
       "id": "customer.glasswright",
       "type": "unit",
       "status": "ATLASED",
@@ -3662,8 +3978,8 @@
         {
           "id": "customer.glasswright/idle/se/0",
           "frame": {
-            "x": 808,
-            "y": 4,
+            "x": 406,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3675,8 +3991,8 @@
         {
           "id": "customer.glasswright/idle/se/1",
           "frame": {
-            "x": 942,
-            "y": 4,
+            "x": 540,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3688,8 +4004,8 @@
         {
           "id": "customer.glasswright/walk/se/0",
           "frame": {
-            "x": 1076,
-            "y": 4,
+            "x": 674,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3701,8 +4017,8 @@
         {
           "id": "customer.glasswright/walk/se/1",
           "frame": {
-            "x": 1210,
-            "y": 4,
+            "x": 808,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3714,8 +4030,8 @@
         {
           "id": "customer.glasswright/walk/se/2",
           "frame": {
-            "x": 1344,
-            "y": 4,
+            "x": 942,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3727,8 +4043,8 @@
         {
           "id": "customer.glasswright/walk/se/3",
           "frame": {
-            "x": 1478,
-            "y": 4,
+            "x": 1076,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3820,8 +4136,8 @@
         {
           "id": "customer.granary/idle/se/0",
           "frame": {
-            "x": 1612,
-            "y": 4,
+            "x": 1210,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3833,8 +4149,8 @@
         {
           "id": "customer.granary/idle/se/1",
           "frame": {
-            "x": 1746,
-            "y": 4,
+            "x": 1344,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3846,8 +4162,8 @@
         {
           "id": "customer.granary/walk/se/0",
           "frame": {
-            "x": 1880,
-            "y": 4,
+            "x": 1478,
+            "y": 170,
             "w": 128,
             "h": 160
           },
@@ -3859,7 +4175,7 @@
         {
           "id": "customer.granary/walk/se/1",
           "frame": {
-            "x": 4,
+            "x": 1612,
             "y": 170,
             "w": 128,
             "h": 160
@@ -3872,7 +4188,7 @@
         {
           "id": "customer.granary/walk/se/2",
           "frame": {
-            "x": 138,
+            "x": 1746,
             "y": 170,
             "w": 128,
             "h": 160
@@ -3885,7 +4201,7 @@
         {
           "id": "customer.granary/walk/se/3",
           "frame": {
-            "x": 272,
+            "x": 1880,
             "y": 170,
             "w": 128,
             "h": 160
@@ -3978,8 +4294,8 @@
         {
           "id": "customer.hedger/idle/se/0",
           "frame": {
-            "x": 406,
-            "y": 170,
+            "x": 4,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -3991,8 +4307,8 @@
         {
           "id": "customer.hedger/idle/se/1",
           "frame": {
-            "x": 540,
-            "y": 170,
+            "x": 138,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4004,8 +4320,8 @@
         {
           "id": "customer.hedger/walk/se/0",
           "frame": {
-            "x": 674,
-            "y": 170,
+            "x": 272,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4017,8 +4333,8 @@
         {
           "id": "customer.hedger/walk/se/1",
           "frame": {
-            "x": 808,
-            "y": 170,
+            "x": 406,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4030,8 +4346,8 @@
         {
           "id": "customer.hedger/walk/se/2",
           "frame": {
-            "x": 942,
-            "y": 170,
+            "x": 540,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4043,8 +4359,8 @@
         {
           "id": "customer.hedger/walk/se/3",
           "frame": {
-            "x": 1076,
-            "y": 170,
+            "x": 674,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4136,8 +4452,8 @@
         {
           "id": "customer.lamplighter/idle/se/0",
           "frame": {
-            "x": 1210,
-            "y": 170,
+            "x": 808,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4149,8 +4465,8 @@
         {
           "id": "customer.lamplighter/idle/se/1",
           "frame": {
-            "x": 1344,
-            "y": 170,
+            "x": 942,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4162,8 +4478,8 @@
         {
           "id": "customer.lamplighter/walk/se/0",
           "frame": {
-            "x": 1478,
-            "y": 170,
+            "x": 1076,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4175,8 +4491,8 @@
         {
           "id": "customer.lamplighter/walk/se/1",
           "frame": {
-            "x": 1612,
-            "y": 170,
+            "x": 1210,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4188,8 +4504,8 @@
         {
           "id": "customer.lamplighter/walk/se/2",
           "frame": {
-            "x": 1746,
-            "y": 170,
+            "x": 1344,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4201,8 +4517,8 @@
         {
           "id": "customer.lamplighter/walk/se/3",
           "frame": {
-            "x": 1880,
-            "y": 170,
+            "x": 1478,
+            "y": 336,
             "w": 128,
             "h": 160
           },
@@ -4275,6 +4591,164 @@
       }
     },
     {
+      "id": "customer.liftloader",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.liftloader"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.liftloader/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.liftloader/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.liftloader/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 336,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.liftloader/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.liftloader/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.liftloader/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 502,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.liftloader/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.liftloader/idle/se/0",
+            "customer.liftloader/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.liftloader/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.liftloader/walk/se/0",
+            "customer.liftloader/walk/se/1",
+            "customer.liftloader/walk/se/2",
+            "customer.liftloader/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.liftloader.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+        "sourceRefs": [
+          "assets/art/source/animation/highroads-original.png",
+          "assets/art/source/animation/highroads-prompt.txt",
+          "assets/art/source/animation/highroads.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:41.596Z",
+        "notes": "Feathered cairnfolk loader with a short hooked beak, arms and hands, wings folded closed along the back, oxblood harness with copper buckles and a coil of lift rope; wings are costume only, no flight implied; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.liftloader.png"
+        ],
+        "inputHash": "f4960b8533afee9b81dde60d88542416acc62c8d1c05450283b2f311fab5352b"
+      }
+    },
+    {
       "id": "customer.measurer",
       "type": "unit",
       "status": "ATLASED",
@@ -4294,8 +4768,8 @@
         {
           "id": "customer.measurer/idle/se/0",
           "frame": {
-            "x": 4,
-            "y": 336,
+            "x": 406,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4307,8 +4781,8 @@
         {
           "id": "customer.measurer/idle/se/1",
           "frame": {
-            "x": 138,
-            "y": 336,
+            "x": 540,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4320,8 +4794,8 @@
         {
           "id": "customer.measurer/walk/se/0",
           "frame": {
-            "x": 272,
-            "y": 336,
+            "x": 674,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4333,8 +4807,8 @@
         {
           "id": "customer.measurer/walk/se/1",
           "frame": {
-            "x": 406,
-            "y": 336,
+            "x": 808,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4346,8 +4820,8 @@
         {
           "id": "customer.measurer/walk/se/2",
           "frame": {
-            "x": 540,
-            "y": 336,
+            "x": 942,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4359,8 +4833,8 @@
         {
           "id": "customer.measurer/walk/se/3",
           "frame": {
-            "x": 674,
-            "y": 336,
+            "x": 1076,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4452,8 +4926,8 @@
         {
           "id": "customer.mourner/idle/se/0",
           "frame": {
-            "x": 808,
-            "y": 336,
+            "x": 1210,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4465,8 +4939,8 @@
         {
           "id": "customer.mourner/idle/se/1",
           "frame": {
-            "x": 942,
-            "y": 336,
+            "x": 1344,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4478,8 +4952,8 @@
         {
           "id": "customer.mourner/walk/se/0",
           "frame": {
-            "x": 1076,
-            "y": 336,
+            "x": 1478,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4491,8 +4965,8 @@
         {
           "id": "customer.mourner/walk/se/1",
           "frame": {
-            "x": 1210,
-            "y": 336,
+            "x": 1612,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4504,8 +4978,8 @@
         {
           "id": "customer.mourner/walk/se/2",
           "frame": {
-            "x": 1344,
-            "y": 336,
+            "x": 1746,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4517,8 +4991,8 @@
         {
           "id": "customer.mourner/walk/se/3",
           "frame": {
-            "x": 1478,
-            "y": 336,
+            "x": 1880,
+            "y": 502,
             "w": 128,
             "h": 160
           },
@@ -4610,8 +5084,8 @@
         {
           "id": "customer.observer/idle/se/0",
           "frame": {
-            "x": 1612,
-            "y": 336,
+            "x": 4,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4623,8 +5097,8 @@
         {
           "id": "customer.observer/idle/se/1",
           "frame": {
-            "x": 1746,
-            "y": 336,
+            "x": 138,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4636,8 +5110,8 @@
         {
           "id": "customer.observer/walk/se/0",
           "frame": {
-            "x": 1880,
-            "y": 336,
+            "x": 272,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4649,8 +5123,8 @@
         {
           "id": "customer.observer/walk/se/1",
           "frame": {
-            "x": 4,
-            "y": 502,
+            "x": 406,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4662,8 +5136,8 @@
         {
           "id": "customer.observer/walk/se/2",
           "frame": {
-            "x": 138,
-            "y": 502,
+            "x": 540,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4675,8 +5149,8 @@
         {
           "id": "customer.observer/walk/se/3",
           "frame": {
-            "x": 272,
-            "y": 502,
+            "x": 674,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4768,8 +5242,8 @@
         {
           "id": "customer.potter/idle/se/0",
           "frame": {
-            "x": 406,
-            "y": 502,
+            "x": 808,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4781,8 +5255,8 @@
         {
           "id": "customer.potter/idle/se/1",
           "frame": {
-            "x": 540,
-            "y": 502,
+            "x": 942,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4794,8 +5268,8 @@
         {
           "id": "customer.potter/walk/se/0",
           "frame": {
-            "x": 674,
-            "y": 502,
+            "x": 1076,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4807,8 +5281,8 @@
         {
           "id": "customer.potter/walk/se/1",
           "frame": {
-            "x": 808,
-            "y": 502,
+            "x": 1210,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4820,8 +5294,8 @@
         {
           "id": "customer.potter/walk/se/2",
           "frame": {
-            "x": 942,
-            "y": 502,
+            "x": 1344,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4833,8 +5307,8 @@
         {
           "id": "customer.potter/walk/se/3",
           "frame": {
-            "x": 1076,
-            "y": 502,
+            "x": 1478,
+            "y": 668,
             "w": 128,
             "h": 160
           },
@@ -4907,6 +5381,164 @@
       }
     },
     {
+      "id": "customer.provisionclerk",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.provisionclerk"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.provisionclerk/idle/se/0",
+          "frame": {
+            "x": 1612,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.provisionclerk/idle/se/1",
+          "frame": {
+            "x": 1746,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/0",
+          "frame": {
+            "x": 1880,
+            "y": 668,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/1",
+          "frame": {
+            "x": 4,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/2",
+          "frame": {
+            "x": 138,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.provisionclerk/walk/se/3",
+          "frame": {
+            "x": 272,
+            "y": 834,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.provisionclerk/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.provisionclerk/idle/se/0",
+            "customer.provisionclerk/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.provisionclerk/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.provisionclerk/walk/se/0",
+            "customer.provisionclerk/walk/se/1",
+            "customer.provisionclerk/walk/se/2",
+            "customer.provisionclerk/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.provisionclerk.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "b1b54ae2b5bb961012481110e6c9b062af40348be3ecdd34caed6f1efceb35e5",
+        "sourceRefs": [
+          "assets/art/source/animation/registers-original.png",
+          "assets/art/source/animation/registers-prompt.txt",
+          "assets/art/source/animation/registers.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:40.981Z",
+        "notes": "Living court clerk with warm skin, pinned dark hair, charcoal split coat over a garnet waistcoat and a silver-clasped ledger; no fangs, bats or skull motifs; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.provisionclerk.png"
+        ],
+        "inputHash": "3cd9dc18838fb6fea1ab0fcbdb85e1f8f3cff76cd893eb05d39d9c480e9910dd"
+      }
+    },
+    {
       "id": "customer.quartermaster",
       "type": "unit",
       "status": "ATLASED",
@@ -4926,8 +5558,8 @@
         {
           "id": "customer.quartermaster/idle/se/0",
           "frame": {
-            "x": 1210,
-            "y": 502,
+            "x": 406,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -4939,8 +5571,8 @@
         {
           "id": "customer.quartermaster/idle/se/1",
           "frame": {
-            "x": 1344,
-            "y": 502,
+            "x": 540,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -4952,8 +5584,8 @@
         {
           "id": "customer.quartermaster/walk/se/0",
           "frame": {
-            "x": 1478,
-            "y": 502,
+            "x": 674,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -4965,8 +5597,8 @@
         {
           "id": "customer.quartermaster/walk/se/1",
           "frame": {
-            "x": 1612,
-            "y": 502,
+            "x": 808,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -4978,8 +5610,8 @@
         {
           "id": "customer.quartermaster/walk/se/2",
           "frame": {
-            "x": 1746,
-            "y": 502,
+            "x": 942,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -4991,8 +5623,8 @@
         {
           "id": "customer.quartermaster/walk/se/3",
           "frame": {
-            "x": 1880,
-            "y": 502,
+            "x": 1076,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5084,8 +5716,8 @@
         {
           "id": "customer.ringspeaker/idle/se/0",
           "frame": {
-            "x": 4,
-            "y": 668,
+            "x": 1210,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5097,8 +5729,8 @@
         {
           "id": "customer.ringspeaker/idle/se/1",
           "frame": {
-            "x": 138,
-            "y": 668,
+            "x": 1344,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5110,8 +5742,8 @@
         {
           "id": "customer.ringspeaker/walk/se/0",
           "frame": {
-            "x": 272,
-            "y": 668,
+            "x": 1478,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5123,8 +5755,8 @@
         {
           "id": "customer.ringspeaker/walk/se/1",
           "frame": {
-            "x": 406,
-            "y": 668,
+            "x": 1612,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5136,8 +5768,8 @@
         {
           "id": "customer.ringspeaker/walk/se/2",
           "frame": {
-            "x": 540,
-            "y": 668,
+            "x": 1746,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5149,8 +5781,8 @@
         {
           "id": "customer.ringspeaker/walk/se/3",
           "frame": {
-            "x": 674,
-            "y": 668,
+            "x": 1880,
+            "y": 834,
             "w": 128,
             "h": 160
           },
@@ -5242,8 +5874,8 @@
         {
           "id": "customer.seedkeeper/idle/se/0",
           "frame": {
-            "x": 808,
-            "y": 668,
+            "x": 4,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5255,8 +5887,8 @@
         {
           "id": "customer.seedkeeper/idle/se/1",
           "frame": {
-            "x": 942,
-            "y": 668,
+            "x": 138,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5268,8 +5900,8 @@
         {
           "id": "customer.seedkeeper/walk/se/0",
           "frame": {
-            "x": 1076,
-            "y": 668,
+            "x": 272,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5281,8 +5913,8 @@
         {
           "id": "customer.seedkeeper/walk/se/1",
           "frame": {
-            "x": 1210,
-            "y": 668,
+            "x": 406,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5294,8 +5926,8 @@
         {
           "id": "customer.seedkeeper/walk/se/2",
           "frame": {
-            "x": 1344,
-            "y": 668,
+            "x": 540,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5307,8 +5939,8 @@
         {
           "id": "customer.seedkeeper/walk/se/3",
           "frame": {
-            "x": 1478,
-            "y": 668,
+            "x": 674,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5381,6 +6013,164 @@
       }
     },
     {
+      "id": "customer.sheltersteward",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.sheltersteward"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.sheltersteward/idle/se/0",
+          "frame": {
+            "x": 808,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.sheltersteward/idle/se/1",
+          "frame": {
+            "x": 942,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/0",
+          "frame": {
+            "x": 1076,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/1",
+          "frame": {
+            "x": 1210,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/2",
+          "frame": {
+            "x": 1344,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.sheltersteward/walk/se/3",
+          "frame": {
+            "x": 1478,
+            "y": 1000,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.sheltersteward/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.sheltersteward/idle/se/0",
+            "customer.sheltersteward/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.sheltersteward/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.sheltersteward/walk/se/0",
+            "customer.sheltersteward/walk/se/1",
+            "customer.sheltersteward/walk/se/2",
+            "customer.sheltersteward/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.sheltersteward.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+        "sourceRefs": [
+          "assets/art/source/animation/highroads-original.png",
+          "assets/art/source/animation/highroads-prompt.txt",
+          "assets/art/source/animation/highroads.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:42.207Z",
+        "notes": "Shelter steward in ivory wool and dusky blue with a grey fur collar, fur-trimmed boots, a curved horn at the hip and a tally board in mittened hands; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.sheltersteward.png"
+        ],
+        "inputHash": "16255d999ca1e284f010c28cdb706d2dab18feb77413f66105577c88c41beefe"
+      }
+    },
+    {
       "id": "customer.shorevoice",
       "type": "unit",
       "status": "ATLASED",
@@ -5401,7 +6191,7 @@
           "id": "customer.shorevoice/idle/se/0",
           "frame": {
             "x": 1612,
-            "y": 668,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5414,7 +6204,7 @@
           "id": "customer.shorevoice/idle/se/1",
           "frame": {
             "x": 1746,
-            "y": 668,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5427,7 +6217,7 @@
           "id": "customer.shorevoice/walk/se/0",
           "frame": {
             "x": 1880,
-            "y": 668,
+            "y": 1000,
             "w": 128,
             "h": 160
           },
@@ -5440,7 +6230,7 @@
           "id": "customer.shorevoice/walk/se/1",
           "frame": {
             "x": 4,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5453,7 +6243,7 @@
           "id": "customer.shorevoice/walk/se/2",
           "frame": {
             "x": 138,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5466,7 +6256,7 @@
           "id": "customer.shorevoice/walk/se/3",
           "frame": {
             "x": 272,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5559,7 +6349,7 @@
           "id": "customer.signalrider/idle/se/0",
           "frame": {
             "x": 406,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5572,7 +6362,7 @@
           "id": "customer.signalrider/idle/se/1",
           "frame": {
             "x": 540,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5585,7 +6375,7 @@
           "id": "customer.signalrider/walk/se/0",
           "frame": {
             "x": 674,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5598,7 +6388,7 @@
           "id": "customer.signalrider/walk/se/1",
           "frame": {
             "x": 808,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5611,7 +6401,7 @@
           "id": "customer.signalrider/walk/se/2",
           "frame": {
             "x": 942,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5624,7 +6414,7 @@
           "id": "customer.signalrider/walk/se/3",
           "frame": {
             "x": 1076,
-            "y": 834,
+            "y": 1166,
             "w": 128,
             "h": 160
           },
@@ -5697,6 +6487,164 @@
       }
     },
     {
+      "id": "customer.tackmender",
+      "type": "unit",
+      "status": "ATLASED",
+      "contentIds": [
+        "customer.tackmender"
+      ],
+      "nativeResolution": {
+        "width": 128,
+        "height": 160
+      },
+      "pivot": [
+        64,
+        152
+      ],
+      "atlasId": "hearth-animation-guests",
+      "frames": [
+        {
+          "id": "customer.tackmender/idle/se/0",
+          "frame": {
+            "x": 1210,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 0,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.tackmender/idle/se/1",
+          "frame": {
+            "x": 1344,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "idle",
+          "index": 1,
+          "durationMs": 650
+        },
+        {
+          "id": "customer.tackmender/walk/se/0",
+          "frame": {
+            "x": 1478,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 0,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tackmender/walk/se/1",
+          "frame": {
+            "x": 1612,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 1,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tackmender/walk/se/2",
+          "frame": {
+            "x": 1746,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 2,
+          "durationMs": 140
+        },
+        {
+          "id": "customer.tackmender/walk/se/3",
+          "frame": {
+            "x": 1880,
+            "y": 1166,
+            "w": 128,
+            "h": 160
+          },
+          "direction": "se",
+          "state": "walk",
+          "index": 3,
+          "durationMs": 140
+        }
+      ],
+      "clips": [
+        {
+          "id": "customer.tackmender/idle/se",
+          "direction": "se",
+          "state": "idle",
+          "frames": [
+            "customer.tackmender/idle/se/0",
+            "customer.tackmender/idle/se/1"
+          ],
+          "durationsMs": [
+            650,
+            650
+          ],
+          "loop": true
+        },
+        {
+          "id": "customer.tackmender/walk/se",
+          "direction": "se",
+          "state": "walk",
+          "frames": [
+            "customer.tackmender/walk/se/0",
+            "customer.tackmender/walk/se/1",
+            "customer.tackmender/walk/se/2",
+            "customer.tackmender/walk/se/3"
+          ],
+          "durationsMs": [
+            140,
+            140,
+            140,
+            140
+          ],
+          "loop": true
+        }
+      ],
+      "validation": {
+        "score": 100,
+        "passed": true,
+        "reportPath": "assets/art/animation/reports/customer.tackmender.json"
+      },
+      "provenance": {
+        "provider": "codex-imagegen",
+        "model": "not-exposed-by-tool",
+        "promptHash": "bf3508d0378454fd60e3ea7791d93277933317e77aa79848ef4e98b94c011f04",
+        "sourceRefs": [
+          "assets/art/source/animation/highroads-original.png",
+          "assets/art/source/animation/highroads-prompt.txt",
+          "assets/art/source/animation/highroads.generation.json"
+        ],
+        "licenseNotes": [
+          "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+        ]
+      },
+      "review": {
+        "reviewer": "Claude visual review (Hearth & Card session)",
+        "reviewedAt": "2026-12-07T04:46:41.895Z",
+        "notes": "Tack mender in a long rust felt riding coat with ochre panels, indigo hem binding and a lamellar shoulder piece, carrying mended rein; the five-pixel piece in frame 4 is the rein loop inside the silhouette; four walk steps read.",
+        "evidencePaths": [
+          "assets/art/animation/reviews/customer.tackmender.png"
+        ],
+        "inputHash": "c12107dee4ca4c6757c0d7e2edaa8a9c676d853a61e87051cb1234d7c511d5c9"
+      }
+    },
+    {
       "id": "customer.tallykeeper",
       "type": "unit",
       "status": "ATLASED",
@@ -5716,8 +6664,8 @@
         {
           "id": "customer.tallykeeper/idle/se/0",
           "frame": {
-            "x": 1210,
-            "y": 834,
+            "x": 4,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5729,8 +6677,8 @@
         {
           "id": "customer.tallykeeper/idle/se/1",
           "frame": {
-            "x": 1344,
-            "y": 834,
+            "x": 138,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5742,8 +6690,8 @@
         {
           "id": "customer.tallykeeper/walk/se/0",
           "frame": {
-            "x": 1478,
-            "y": 834,
+            "x": 272,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5755,8 +6703,8 @@
         {
           "id": "customer.tallykeeper/walk/se/1",
           "frame": {
-            "x": 1612,
-            "y": 834,
+            "x": 406,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5768,8 +6716,8 @@
         {
           "id": "customer.tallykeeper/walk/se/2",
           "frame": {
-            "x": 1746,
-            "y": 834,
+            "x": 540,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5781,8 +6729,8 @@
         {
           "id": "customer.tallykeeper/walk/se/3",
           "frame": {
-            "x": 1880,
-            "y": 834,
+            "x": 674,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5874,8 +6822,8 @@
         {
           "id": "customer.winterguest/idle/se/0",
           "frame": {
-            "x": 4,
-            "y": 1000,
+            "x": 808,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5887,8 +6835,8 @@
         {
           "id": "customer.winterguest/idle/se/1",
           "frame": {
-            "x": 138,
-            "y": 1000,
+            "x": 942,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5900,8 +6848,8 @@
         {
           "id": "customer.winterguest/walk/se/0",
           "frame": {
-            "x": 272,
-            "y": 1000,
+            "x": 1076,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5913,8 +6861,8 @@
         {
           "id": "customer.winterguest/walk/se/1",
           "frame": {
-            "x": 406,
-            "y": 1000,
+            "x": 1210,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5926,8 +6874,8 @@
         {
           "id": "customer.winterguest/walk/se/2",
           "frame": {
-            "x": 540,
-            "y": 1000,
+            "x": 1344,
+            "y": 1332,
             "w": 128,
             "h": 160
           },
@@ -5939,8 +6887,8 @@
         {
           "id": "customer.winterguest/walk/se/3",
           "frame": {
-            "x": 674,
-            "y": 1000,
+            "x": 1478,
+            "y": 1332,
             "w": 128,
             "h": 160
           },

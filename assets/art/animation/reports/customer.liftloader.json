@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.liftloader",
+  "inputHash": "f4960b8533afee9b81dde60d88542416acc62c8d1c05450283b2f311fab5352b",
+  "specificationHash": "d9007ae5da856779b35d14f61447fbef55e665746e22a5ddc9b48bc21a7eb608",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.liftloader/idle/se/0",
+      "hash": "326a7b7498789d872490b0869216bf131bb40b665d38342a6383588d897c69f1",
+      "colors": 45,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 7119,
+      "padding": 8,
+      "bounds": {
+        "x": 23,
+        "y": 8,
+        "w": 81,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.liftloader/idle/se/1",
+      "hash": "cec6fa0f670159baedff1930ed4f4b83d95584237fef36fcaf055dd727c495aa",
+      "colors": 45,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6989,
+      "padding": 8,
+      "bounds": {
+        "x": 24,
+        "y": 8,
+        "w": 79,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.liftloader/walk/se/0",
+      "hash": "db645c84fa20cc7a450d60a14499d58a861a44d78049135b695808ac1172c117",
+      "colors": 45,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6717,
+      "padding": 8,
+      "bounds": {
+        "x": 19,
+        "y": 10,
+        "w": 90,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.liftloader/walk/se/1",
+      "hash": "6373becc21a5ac1118894559b74b1a89934ad6a498c4816732107ec937e14cbf",
+      "colors": 47,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5921,
+      "padding": 8,
+      "bounds": {
+        "x": 21,
+        "y": 11,
+        "w": 86,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.liftloader/walk/se/2",
+      "hash": "dd7185fcc0624e553a868ca0afd0eeb8c8575105d6cc198853f6a25404cc44cd",
+      "colors": 46,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6356,
+      "padding": 8,
+      "bounds": {
+        "x": 18,
+        "y": 8,
+        "w": 93,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.liftloader/walk/se/3",
+      "hash": "f033b877690ad381d992f54095cca67de405557e8d32f9b8fa90c2a0baccb1ef",
+      "colors": 42,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5863,
+      "padding": 8,
+      "bounds": {
+        "x": 27,
+        "y": 11,
+        "w": 74,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

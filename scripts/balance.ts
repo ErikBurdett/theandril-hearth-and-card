@@ -45,18 +45,29 @@ const report: {
 // BALANCE_OPPONENTS=fellowship,witness names the rival recipes instead of the
 // next BALANCE_MATCHUPS (default 3) recipes in the list, and BALANCE_MATCHUPS=all
 // is the round robin (every recipe meets every other recipe, both seats); BALANCE_SEEDS
-// and BALANCE_OUT adjust the sample and the report path.
+// and BALANCE_OUT adjust the sample and the report path. BALANCE_PILOT=copyist
+// seats that guest at their recipe instead of the recipe's first pilot, to
+// measure a second guest who shares a recipe with another personality.
+// BALANCE_OPENINGS (default 2000) sets the opening-hand sample per recipe; 0
+// skips it for a quick duel-only measurement.
 const ROUND_ROBIN = process.env.BALANCE_MATCHUPS === "all",
   MATCHUPS = ROUND_ROBIN ? 0 : Number(process.env.BALANCE_MATCHUPS ?? 3),
   SEEDS = Number(process.env.BALANCE_SEEDS ?? 10),
   only = process.env.BALANCE_RECIPES?.split(",").filter(Boolean),
   rivals = process.env.BALANCE_OPPONENTS?.split(",").filter(Boolean),
   out = process.env.BALANCE_OUT ?? "docs/reports/balance.json",
+  pilotGuest = process.env.BALANCE_PILOT,
+  OPENINGS = Number(process.env.BALANCE_OPENINGS ?? 2000),
+  pilotOf = (id: string) =>
+    duelists.find((d) => d.deck === id && d.customer === pilotGuest) ??
+    duelists.find((d) => d.deck === id),
   seats = ["player", "enemy"] as const,
   unknown = [...(only ?? []), ...(rivals ?? [])].filter(
     (id) => !presets.some((p) => p.id === id),
   );
 if (unknown.length) throw Error(`Unknown recipe ids: ${unknown.join(", ")}`);
+if (pilotGuest && !duelists.some((d) => d.customer === pilotGuest))
+  throw Error(`Unknown guest id: ${pilotGuest}`);
 report.notes = `Diagnostic only: fixed seeds, the in-game autoplay in the keeper's seat versus the in-game rival personalities, ${
   ROUND_ROBIN
     ? "every recipe against every other recipe from both seats (round robin)"
@@ -69,12 +80,14 @@ if (
   SEEDS < 1
 )
   throw Error("BALANCE_MATCHUPS and BALANCE_SEEDS must be positive integers.");
-for (const p of presets) {
+if (!Number.isInteger(OPENINGS) || OPENINGS < 0)
+  throw Error("BALANCE_OPENINGS must be a whole number.");
+for (const p of OPENINGS ? presets : []) {
   if (only && !only.includes(p.id)) continue;
   let healthy = 0,
     both = 0,
     resources = 0;
-  for (let seed = 1; seed <= 2000; seed++) {
+  for (let seed = 1; seed <= OPENINGS; seed++) {
     const s = applyCommand(fixture(seed, p.id), { type: "duel" }),
       hand = s.battle!.player.hand.map((id) => cardById[id]),
       n = hand.filter(isResource).length;
@@ -89,10 +102,10 @@ for (const p of presets) {
   }
   report.openings.push({
     deck: p.name,
-    seeds: 2000,
-    averageOpeningResources: resources / 2000,
-    twoToFiveResources: healthy / 2000,
-    bothColors: both / 2000,
+    seeds: OPENINGS,
+    averageOpeningResources: resources / OPENINGS,
+    twoToFiveResources: healthy / OPENINGS,
+    bothColors: both / OPENINGS,
   });
 }
 // Matchup matrix: each recipe meets the next three recipes from both seats,
@@ -112,7 +125,7 @@ for (const p of presets) {
           (_, i) => presets[(presets.indexOf(p) + i + 1) % presets.length],
         );
   for (const opponent of opponents) {
-    const guest = duelists.find((d) => d.deck === opponent.id);
+    const guest = pilotOf(opponent.id);
     for (const first of seats) {
       let wins = 0,
         losses = 0,
@@ -198,7 +211,7 @@ report.recipes = presets
   .map((p) => {
     const asKeeper = duels.filter((d) => d.deck === p.name),
       asRival = duels.filter((d) => d.opponent === p.name),
-      guest = duelists.find((d) => d.deck === p.id);
+      guest = pilotOf(p.id);
     if (!asKeeper.length && !asRival.length) return null;
     return {
       recipe: p.name,

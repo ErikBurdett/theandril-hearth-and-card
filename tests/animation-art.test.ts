@@ -9,7 +9,7 @@ import {
   decodePng,
   sha256,
 } from "../packages/art-pipeline/src/index";
-it("all thirty-one actors and eight props have reviewed moving frames, exact sources and matching runtime atlas pages", async () => {
+it("all thirty-seven actors and eight props have reviewed moving frames, exact sources and matching runtime atlas pages", async () => {
   const catalog = runtimeCatalogSchema.parse(
       JSON.parse(await readFile("public/art/animation/catalog.json", "utf8")),
     ),
@@ -18,8 +18,8 @@ it("all thirty-one actors and eight props have reviewed moving frames, exact sou
         await readFile("assets/palettes/theandril-master.json", "utf8"),
       ),
     );
-  expect(catalog.assets).toHaveLength(39);
-  expect(catalog.assets.reduce((n, a) => n + a.frames.length, 0)).toBe(218);
+  expect(catalog.assets).toHaveLength(45);
+  expect(catalog.assets.reduce((n, a) => n + a.frames.length, 0)).toBe(254);
   expect(catalog.atlases.map((a) => a.imageUrl)).toEqual([
     "/art/animation/sprites.png",
     "/art/animation/guests.png",
