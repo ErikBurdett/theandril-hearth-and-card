@@ -11,8 +11,8 @@ deliberately not done. Keep it honest when a tier changes.
 | Checks              | `npm run check`                       | Prettier, the roadmap ledger, TypeScript and the whole Vitest suite (rules, saves, content, art provenance).    | About 16 s; the unit suite alone is 12 s.         |
 | Smoke               | `npm run test:smoke`                  | Six Chromium scenarios tagged `@smoke`: the tavern scene, the shop loop with a real checkout and save reload, a duel's drag and targeting, the phone menu and local saving, the card catalogue's paintings, and the development helper. | About 30 s at two workers.                        |
 | Covering specs      | `npx playwright test tests/browser/<file>.spec.ts` | The spec files whose names match the feature you changed. Run these, not the suite.                 | 10–60 s per file.                                 |
-| Ordinary suite      | `npm run test:gameplay`               | Every Chromium scenario, one representative per equivalent case (55 scenarios, 17 files).                       | About 2 min at two workers.                       |
-| Review run          | `npm run test:screenshots`            | Every equivalent case (each viewport width, each folio: 64 scenarios) and a refresh of `docs/screenshots`.     | About 3 min at two workers, plus image inspection. |
+| Ordinary suite      | `npm run test:gameplay`               | Every Chromium scenario, one representative per equivalent case (56 scenarios, 17 files).                       | About 2 min at two workers.                       |
+| Review run          | `npm run test:screenshots`            | Every equivalent case (each viewport width, each folio: 65 scenarios) and a refresh of `docs/screenshots`.     | About 3 min at two workers, plus image inspection. |
 | Deployment path     | `PAGES_SMOKE=1 npm run test:gameplay` | Four scenarios against the production build at the GitHub Pages sub-path; `PAGES_SMOKE_URL=…` against the live site. | Under 10 s.                                       |
 | Firefox             | `npm run test:firefox [files]`        | The same scenarios in Playwright's Firefox build, one file at a time with one worker (WebGL and drag scenarios skip). | About 8 min for every file.                       |
 | Diagnostics         | `scripts/balance.ts`, `scripts/economy.ts`, `scripts/performance.ts` | Dated reports under `docs/reports/`. Evidence for a decision, never a gate.                    | 1–15 min each.                                    |
@@ -37,4 +37,4 @@ deliberately not done. Keep it honest when a tier changes.
 
 ## Counts
 
-Counts are not a target. The ordinary suite is 55 Chromium scenarios because that is what the game's player-facing surfaces need, not because 64 was too many or 40 would be enough. When a surface is removed, remove its scenarios.
+Counts are not a target. The ordinary suite is 56 Chromium scenarios because that is what the game's player-facing surfaces need, not because 65 was too many or 40 would be enough. When a surface is removed, remove its scenarios.

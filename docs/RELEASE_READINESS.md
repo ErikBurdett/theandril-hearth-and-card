@@ -8,6 +8,10 @@ Current open release work: archetype tuning from the matchup matrix and long-ses
 
 Three foundation Heroes gained distinct two-devotion abilities. Four companions can aim their printed arrival damage at either hearth, a companion or a Hero. The card reader explains combat skills, and a waiting ability shows its effect and target after reloading. Deterministic tests cover expired buffs, targets leaving in response and older queued effects. Local validation passed the production build, 191 unit/content/art tests, 22 covering Chromium scenarios and all six smoke scenarios. The [implementation record](IMPLEMENTATION_STATUS.md) includes the narrow matchup sample and reviewed desktop and phone views. Human balance review remains open.
 
+## December 4 practice progression
+
+The keeper can follow saved checkmarks through the four lessons and continue into free practice. Chromium coverage includes 1366×768 desktop, 390×844 portrait and the transition from the fourth lesson to a borrowed recipe at 844×390 landscape. The [phone lesson](screenshots/practice-protection-complete-390.png) and [landscape recipe selector](screenshots/practice-duel-landscape.png) show the controls at player scale. Local verification passed the production build, 188 unit/content/art tests, all four practice scenarios in the desktop and portrait review run, eight covering battle scenarios and six Chromium smoke scenarios. Newcomer observation and a physical phone session remain open.
+
 ## October 31 the rival's seat, balance pass 3 and agent-run merges
 
 Published: source `c1bdb69` and then `c8e0de6` from `main` to `gh-pages` (`ac52129`, `cb0a1a1`), each with the ordinary suite (56/56 at two workers), the deployment-path smoke before and the live smoke after, the live index identical to the local build, and a save fixture per published build. The owner lifted branch protection on `main`, so pull requests #46 to #49 were squash-merged by the agent after the required `check` passed; only Dependabot #28 remains, which the agent cannot close.

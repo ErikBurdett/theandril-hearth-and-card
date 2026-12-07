@@ -304,11 +304,14 @@
 }
 .game-panel
   :is(.practice-table, .practice-lessons)
-  :is(h3, p, strong, span, li) {
+  :is(h3, p, strong, span, li, label) {
   color: var(--tome-ink);
 }
 .practice-instruction h3 {
   scroll-margin-top: 72px;
+}
+.practice-lessons label select {
+  margin-block-start: 6px;
 }
 .practice-actions {
   display: flex;
@@ -639,6 +642,22 @@
 
 /* Short landscape uses the whole screen; the visible close button returns to the room. */
 @media (max-height: 520px) and (orientation: landscape) {
+  .tavern-interface:has(.station-duel-table :is(.practice-table, .duel-welcome))
+    :is(.game-dock-wrap, .game-hud-top) {
+    display: none;
+  }
+  .game-panel.station-duel-table:has(.practice-table, .duel-welcome) {
+    top: max(4px, env(safe-area-inset-top)) !important;
+    bottom: max(4px, env(safe-area-inset-bottom)) !important;
+    height: auto !important;
+  }
+  .station-duel-table:has(.practice-table, .duel-welcome)
+    :is(.close-game-panel, .practice-lessons button, .practice-lessons select) {
+    min-height: 44px;
+  }
+  .station-duel-table:has(.practice-table, .duel-welcome) .close-game-panel {
+    min-width: 44px;
+  }
   .tavern-interface:has(.polished-arena) .game-dock-wrap {
     display: none;
   }

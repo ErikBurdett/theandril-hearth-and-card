@@ -61,19 +61,17 @@ for (const width of reviewCases([1366, 390], [390])) {
       .click();
     await expect(guidance).toContainText("Lesson complete");
     await expect(guidance).toContainText("two resources paid");
-    await practice
-      .getByRole("button", { name: "Return to guest selection", exact: true })
-      .click();
+    await page.reload();
+    await openTable();
+    await expect(guidance.getByRole("heading")).toContainText("1 of 4 learned");
+    await page.keyboard.press("Tab");
     await expect(
-      page.getByRole("button", {
-        name: "Pay for a companion · Completed",
-        exact: true,
-      }),
-    ).toBeVisible();
-
-    await page
-      .getByRole("button", { name: "Answer a spell", exact: true })
-      .click();
+      guidance.getByRole("button", { name: "Next lesson · Answer a spell" }),
+    ).toBeFocused();
+    await page.keyboard.press("Enter");
+    await expect(guidance.getByRole("heading")).toHaveAccessibleDescription(
+      "Answer a spell",
+    );
     await practice
       .getByRole("button", {
         name: "Let the incoming spell resolve",
@@ -108,12 +106,8 @@ for (const width of reviewCases([1366, 390], [390])) {
       .getByRole("button", { name: "Resolve your counterspell", exact: true })
       .click();
     await expect(guidance).toContainText("Lesson complete");
-    await practice
-      .getByRole("button", { name: "Return to guest selection", exact: true })
-      .click();
-
-    await page
-      .getByRole("button", { name: "Protect your hearth", exact: true })
+    await guidance
+      .getByRole("button", { name: "Next lesson · Protect your hearth" })
       .click();
     await practice
       .getByRole("button", { name: "Take the attack unblocked", exact: true })
@@ -201,6 +195,25 @@ for (const width of reviewCases([1366, 390], [390])) {
       "products",
     ] as const)
       expect(saved[key]).toEqual(original[key]);
+    await page
+      .getByRole("button", {
+        name: "Pay for a companion · Completed",
+        exact: true,
+      })
+      .click();
+    for (const name of [
+      "Play Cold Ford Dawnfield",
+      "Cast Pool-court Listener",
+      "Resolve your companion",
+    ])
+      await guidance.getByRole("button", { name, exact: true }).click();
+    await expect(guidance.getByRole("heading")).toContainText("3 of 4 learned");
+    await expect(
+      guidance.getByRole("button", { name: "Next lesson · Save a companion" }),
+    ).toBeVisible();
+    await practice
+      .getByRole("button", { name: "Return to guest selection", exact: true })
+      .click();
     await page
       .getByRole("button", { name: "Sit down & shuffle", exact: true })
       .click();
