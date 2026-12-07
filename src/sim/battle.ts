@@ -548,8 +548,8 @@ export function presetDeck(preset = "fellowship"): string[] {
     ],
     // Balance pass 2 (2026-10-30): The Kiln Wakes trades a pump and two mana
     // rocks for a fifth burn spell, a removal spell and a draw. Balance pass 4
-    // (2026-12-06): its last mana rock and the costliest burn become a second
-    // removal and a second draw.
+    // (2026-12-06): its last mana rock and Last-light Volley, its biggest burn, become
+    // a second removal and a second draw.
     kiln: [
       "damage",
       "damage",

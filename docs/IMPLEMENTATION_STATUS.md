@@ -1,5 +1,9 @@
 # Hearth & Card implementation status
 
+## Balance pass 4: the fast Ember lists · December 6, 2026
+
+Cinder March Vanguard and The Kiln Wakes, the two weakest recipes in the round robin, trade their mana rocks for removal and draw and now prefer Skyborne bodies. Root & Cinder keeps its previous list. Round robin: Cinder March Vanguard 31.5% → 38.9% as the keeper's and 38.9% → 53.7% as a rival, The Kiln Wakes 30.6% → 39.8% and 52.8% → 51.9%, keeper overall 52.0% (51.9% before), no draws or unfinished duels; next-three matrix keeper 52.6% → 52.9%. No card definition changed; the two recipe digests are regenerated in both Living Cultures fixtures. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-4--december-6-2026).
+
 ## Ten new guests, and every guest drawn · December 6, 2026
 
 Ten recipes had no one to play them at the table: the four Living Cultures folios' prepared decks and The Quiet's two. Ten new guests now pilot them, so all twenty-eight recipes have a rival and the roster grows from twenty to thirty. They are Hearth & Card additions in RR 2447, not characters from the lore. Their cultures, colors and anatomy follow the faction bible (brinefolk walk on two legs with small neck fins; the Underhush tally keeper is a compact, furred burrowfolk, not deepfolk; the Manytrack ring speaker is a horned speaking person). Their names are new and avoid the bible's proposed seed characters. Ansel Barleyhook's family story about the Quiet is told as family belief, not fact.
