@@ -138,7 +138,34 @@ for (const width of reviewCases([1366, 390], [390])) {
     await docScreenshot(page, `practice-protection-complete-${width}.png`, {
       animations: "disabled",
     });
-    await action("Return to guest selection");
+    if (width === 390) {
+      await page.setViewportSize({ width: 844, height: 390 });
+      await expect(
+        page.getByRole("dialog", { name: "Duel table" }),
+      ).toBeInViewport();
+      await expect(
+        page.getByRole("button", { name: "Return to tavern", exact: true }),
+      ).toBeInViewport();
+    }
+    await expect(guidance.getByRole("heading")).toContainText("4 of 4 learned");
+    await page.keyboard.press("Tab");
+    await expect(
+      guidance.getByRole("button", {
+        name: "Choose a borrowed recipe for a practice duel",
+      }),
+    ).toBeFocused();
+    await page.keyboard.press("Enter");
+    const recipe = page.getByRole("combobox", { name: "Borrowed recipe" });
+    await expect(recipe).toBeFocused();
+    await recipe.click({ trial: true });
+    if (width === 390) {
+      const panel = page.getByRole("dialog", { name: "Duel table" });
+      expect((await panel.boundingBox())!.height).toBeGreaterThan(370);
+      expect((await recipe.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+      await docScreenshot(page, "practice-duel-landscape.png", {
+        animations: "disabled",
+      });
+    }
     await expect(
       page.getByRole("button", {
         name: "Save a companion · Completed",
@@ -166,6 +193,15 @@ for (const width of reviewCases([1366, 390], [390])) {
       "products",
     ] as const)
       expect(completed[key]).toEqual(original[key]);
+    await recipe.selectOption("binding");
+    await page
+      .getByRole("button", { name: "Practice with borrowed cards" })
+      .click();
+    await page.reload();
+    await openTable();
+    await expect(
+      page.getByRole("dialog", { name: "Duel table" }),
+    ).toContainText("A practice duel with borrowed cards");
     expect(errors).toEqual([]);
   });
 }

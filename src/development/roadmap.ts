@@ -146,7 +146,7 @@ export const roadmap: RoadmapItem[] = [
     title: "Teach casting, responses and blocking",
     status: "in-progress",
     current:
-      "Four replayable borrowed-card lessons teach resource payment, counterspells, blocking and targeted protection through the same battle engine, and a free practice duel lets the keeper borrow any of the 28 recipes against any guest with no reward, record or recipe unlock. The protection lesson compares two targets, survives incoming damage and clears a temporary bonus at turn end. Checkpoints and checkmarks survive reload and JSON backup without changing rival rewards or ownership.",
+      "Four replayable borrowed-card lessons teach resource payment, counterspells, blocking and targeted protection through the same battle engine, and a free practice duel lets the keeper borrow any of the 28 recipes against any guest with no reward, record or recipe unlock. The protection lesson compares two targets, survives incoming damage and clears a temporary bonus at turn end. Checkpoints and checkmarks survive reload and JSON backup without changing rival rewards or ownership. Completing a lesson now offers the first unlearned lesson, or the borrowed recipe selector once all four are learned.",
     acceptance:
       "Delivered: deterministic lesson checkpoints, legal mana/stack/combat actions, target-dependent mistakes, temporary protection/cleanup, replay/exit, reward isolation, free borrowed-recipe practice duels and desktop/phone controls. Existing three-lesson saves retain their checkpoints and checkmarks. Still open: observed first-time players finishing without coaching.",
     evidence: [
@@ -156,6 +156,7 @@ export const roadmap: RoadmapItem[] = [
       "src/ui/PracticeTable.tsx",
       "tests/browser/practice.spec.ts",
       "tests/browser/protection-practice.spec.ts",
+      "docs/screenshots/practice-protection-complete-390.png",
       "src/ui/KeeperJourney.tsx",
       "docs/BATTLE_POLISH_PROPOSAL.md",
     ],
@@ -423,12 +424,14 @@ export const roadmap: RoadmapItem[] = [
     title: "Verify real phones and supported browsers",
     status: "in-progress",
     current:
-      "Chromium and browser-emulated touch checks cover narrow layouts: the ordinary suite runs 55 scenarios with one representative viewport per equivalent case, and the review run (npm run test:screenshots) runs every width and folio, 64 scenarios, and refreshes the reviewed images (docs/development/TESTING.md). npm run test:firefox runs the scenarios in Playwright's Firefox build one file at a time: 53 pass and 11 skip for stated reasons (2026-10-30) (headless Firefox has no WebGL, so Three.js scenes skip and the illustrated fallback shows; HTML5 drag and CDP touch are Chromium-only automation). Physical touch hardware, Safari/WebKit and real-GPU Firefox remain unverified.",
+      "Chromium and browser-emulated touch checks cover narrow layouts: the ordinary suite lists 56 scenarios with one representative viewport per equivalent case, and the review run (npm run test:screenshots) covers every width and folio, 65 scenarios, and refreshes the reviewed images (docs/development/TESTING.md). npm run test:firefox runs the scenarios in Playwright's Firefox build one file at a time: 53 pass and 11 skip for stated reasons (2026-10-30) (headless Firefox has no WebGL, so Three.js scenes skip and the illustrated fallback shows; HTML5 drag and CDP touch are Chromium-only automation). On 2026-12-04, the practice flow was also checked at 844×390 in Chromium, from the completed lesson to recipe selection and a saved practice duel. Physical touch hardware, Safari/WebKit and real-GPU Firefox remain unverified.",
     acceptance:
       "Choose supported browsers/devices and inspect real touch casting, long press, focus, scrolling, dense boards, short landscape layouts, text scaling and save recovery on them. Record actual results.",
     evidence: [
       "playwright.config.ts",
       "tests/browser/engine.ts",
+      "tests/browser/protection-practice.spec.ts",
+      "docs/screenshots/practice-duel-landscape.png",
       "tests/browser/screenshots.ts",
       "docs/development/TESTING.md",
       "docs/IMPLEMENTATION_STATUS.md",

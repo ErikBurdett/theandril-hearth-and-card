@@ -53,7 +53,7 @@ import { duelists } from "../content/tavern";
 import { rivalForBattle } from "../sim/rivals";
 import { RivalRecord } from "./RivalRecord";
 import { BattleMoments } from "./BattleMoments";
-import { PracticeLessons } from "./PracticeTable";
+import { PracticeLessons, PracticeTable } from "./PracticeTable";
 import type { PointerEvent, CSSProperties } from "react";
 export function BattleTable({
   game,
@@ -154,6 +154,17 @@ export function BattleTable({
       ...(uid ? { uid: Number(uid) } : {}),
     };
   };
+  const focusBorrowedRecipe = useRef(false);
+  if (game.practice.active)
+    return (
+      <PracticeTable
+        game={game}
+        send={send}
+        onChooseRecipe={() => {
+          focusBorrowedRecipe.current = send({ type: "practice-exit" });
+        }}
+      />
+    );
   if (!b)
     return (
       <section className="duel-welcome paper-panel">
@@ -197,6 +208,12 @@ export function BattleTable({
             Borrowed recipe{" "}
             <select
               aria-label="Borrowed recipe"
+              ref={(select) => {
+                if (select && focusBorrowedRecipe.current) {
+                  focusBorrowedRecipe.current = false;
+                  select.focus();
+                }
+              }}
               value={practiceRecipe}
               onChange={(e) => setPracticeRecipe(e.target.value)}
             >

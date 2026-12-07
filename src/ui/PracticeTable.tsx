@@ -40,11 +40,18 @@ export function PracticeLessons({ game, send }: Props) {
   );
 }
 
-export function PracticeTable({ game, send }: Props) {
+export function PracticeTable({
+  game,
+  send,
+  onChooseRecipe,
+}: Props & { onChooseRecipe: () => void }) {
   const active = game.practice.active!;
   const { battle: b } = active;
   const lesson = lessons.find((entry) => entry.id === active.lesson)!;
   const status = practiceStatus(active);
+  const nextLesson = lessons.find(
+    (entry) => !game.practice.completed.includes(entry.id),
+  );
   const heading = useRef<HTMLHeadingElement>(null);
   const inspect = useCardInspect();
   useEffect(() => {
@@ -74,18 +81,33 @@ export function PracticeTable({ game, send }: Props) {
   return (
     <section className="practice-table paper-panel" aria-label="Practice table">
       <div className="eyebrow">BORROWED CARDS · UNTIMED PRACTICE</div>
-      <h2>{lesson.title}</h2>
+      <h2 id="practice-title">{lesson.title}</h2>
       <p>{lesson.goal}</p>
       <section className="practice-instruction" aria-label="Lesson guidance">
-        <h3 ref={heading} tabIndex={-1}>
+        <h3 ref={heading} tabIndex={-1} aria-describedby="practice-title">
           {status === "complete"
-            ? "Lesson complete"
+            ? `Lesson complete · ${game.practice.completed.length} of ${lessons.length} learned`
             : status === "retry"
               ? "Try this position again"
               : `Step ${active.step + 1} of ${lesson.steps}`}
         </h3>
         <p role="status">{practiceInstruction(active)}</p>
         <div className="practice-actions">
+          {status === "complete" &&
+            (nextLesson ? (
+              <button
+                className="primary"
+                onClick={() =>
+                  send({ type: "practice-start", lesson: nextLesson.id })
+                }
+              >
+                Next lesson · {nextLesson.title}
+              </button>
+            ) : (
+              <button className="primary" onClick={onChooseRecipe}>
+                Choose a borrowed recipe for a practice duel
+              </button>
+            ))}
           {practiceChoices(active).map((choice) => (
             <button
               key={choice.id}

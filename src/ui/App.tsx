@@ -14,7 +14,6 @@ import { InventoryLedger } from "./InventoryLedger";
 import { PackTable } from "./PackTable";
 import { CardView } from "./CardView";
 import { BattleTable } from "./BattleTable";
-import { PracticeTable } from "./PracticeTable";
 import { presets, missingDeckCopies, recipeUnlocked } from "../sim/battle";
 import {
   isResource,
@@ -812,12 +811,9 @@ export function App() {
               />
             )}
             {tab === "Hospitality" && <Hospitality game={game} send={send} />}
-            {tab === "Duel table" &&
-              (game.practice.active ? (
-                <PracticeTable game={game} send={send} />
-              ) : (
-                <BattleTable game={game} send={send} onAutoplay={startAuto} />
-              ))}
+            {tab === "Duel table" && (
+              <BattleTable game={game} send={send} onAutoplay={startAuto} />
+            )}
             {tab === "Chronicle" && (
               <>
                 <Progression game={game} send={send} />
