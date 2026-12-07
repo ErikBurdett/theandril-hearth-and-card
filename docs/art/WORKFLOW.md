@@ -60,7 +60,6 @@ Six built-in image generations are retained as `assets/art/source/resource-{dawn
 
 The six original images are 1536×1024, runtime exports 384×256. Approved scene reviews note fine palette texture and dark edges; the focal objects remain readable at card size. Updated desktop/mobile evidence is in `docs/screenshots/battle-resources-*.png`.
 
-
 ## Tavern architectural upgrades
 
 Two new generated sources extend the original room in matching architectural stages: `tavern-hall-original.png` and `tavern-bar-original.png` under `assets/art/source`. Exact prompts are retained beside them. Run `node --import tsx scripts/tavern-expansions.ts prepare hall SOURCE.png` (or `bar`) to normalize at the original 1536×1024 resolution with the vendored palette. Inspect the actual candidate, then use `approve ID INPUT_HASH 'Visual findings'`. This publishes a separate room texture and manifest in `assets/art/tavern-expansions`, outside the sprite atlas. Unit tests validate both exact review hashes and published pixels. Three.js uses nearest sampling, disposes its textures and maps walkers to the expanded floor. No native editor run is claimed.
@@ -77,7 +76,7 @@ The built-in image generator produced seven retained 1536×1024 sources in `asse
 
 `node --import tsx scripts/animation-art.ts prepare` uses the vendored factory's PNG, palette, manifest and validation functions. Reviewed row boundaries, a shared scale across each character's poses, foot registration, nearest sampling and alpha threshold 220 produce 128×160 character frames and 128×128 prop frames. The corrected keeper sheet uses documented magenta keying. A changing outline is expected during walking; opening packs intentionally have a larger bounding-box allowance. Originals and all prior static assets remain retained.
 
-After visually inspecting every processed contact sheet, explicit ID/hash/findings approvals are recorded under `assets/art/animation/approved`. `node --import tsx scripts/animation-art.ts atlas` revalidates exact approvals and verifies stable packing against reversed input before producing a separate 2048×2048 runtime atlas, metadata, strip sheets and idle portraits in `public/art/animation`.
+After visually inspecting every processed contact sheet, explicit ID/hash/findings/reviewer approvals are recorded under `assets/art/animation/approved`; the reviewer names whoever inspected the frames. Later sheets come from `scripts/codex-sheet-art.ts generate GROUP` on a flat magenta ground, keep their generation record beside the original, and are keyed with a two-pixel fringe peel before cutting (`prepare GROUP` recuts only that group). `node --import tsx scripts/animation-art.ts atlas` revalidates exact approvals and verifies stable packing against reversed input before producing a separate 2048×2048 runtime atlas, metadata, strip sheets and idle portraits in `public/art/animation`.
 
 Coverage: **23 approved assets / 122 authored frames**. Erilian and fourteen visitors each have two idle poses and four walk poses (90 frames). Fire, lantern, cauldron, brewing barrel, opening book, opening pack, glinting card back and corner filigree each have four states (32 frames). Character animation is one southeast view mirrored for westward movement, not an eight-direction animation library. The 640 existing card paintings remain still illustrations; animated backs, pack reveals and foil reflections complement them. Solid walls and architectural additions remain static paintings with animated prop overlays.
 
@@ -87,20 +86,17 @@ Three.js selects clips without consuming game RNG. Reduced motion selects frame 
 
 Built-in image generation supplied two original square UI textures. Sources and exact prompts: `assets/art/source/ui/{parchment,wood}-original.png` and `-prompt.txt`. `node --import tsx scripts/ui-art.ts prepare ID SOURCE` retains the source, nearest-samples to 512 pixels and uses the factory palette/validation. Inspect the candidate before `approve ID INPUT_HASH FINDINGS`; approvals publish `public/art/materials/ID.png`. Materials stay outside the world sprite atlas, alongside separate exact-hash approval manifests `ui.parchment` and `ui.wood`. Art tests validate their hashes and runtime bytes. No native editor, new room plate or perfectly seamless texture is claimed. Runtime CSS uses a translucent writing wash to quiet the parchment fibers.
 
-
 ## Living Cultures folios (September 13)
 
 Four 24-card folios add 96 separate built-in image-generation compositions. Eight contact sheets were inspected and per-card findings retained in `assets/art/reviews/living-cultures-review.json`; every sheet cell was compared against its exact candidate before approval. A human steward's anatomy required one targeted edit, with rejected source and edit reference retained. The final source/generation metadata, candidate/review PNGs, sheets and original runtime PNGs are preserved in the checksum-pinned `art-living-cultures-v1` archive; Git retains the briefs, approval manifests, review record and 96 lossless WebP derivatives.
 
 `card-art.ts prepare` retains optional actual generation records and edit-reference hashes. Model and seed remain unexposed; no native Aseprite or Pixel Snapper run is claimed. Full coverage is 736 distinct approved card paintings. See `docs/LIVING_CULTURES.md` and `docs/development/LIVING_CULTURES_VERIFICATION.md` for adoption boundaries, visual findings, archive hashes and completed checks.
 
-
 ## Full Living Cultures sets (September 13)
 
 Collector numbers 25–80 in each of the four present-day sets add 224 individual built-in image generations. Twenty contact sheets (pages 2–6 of each set) and 224 observed findings are retained in `assets/art/reviews/living-cultures-80-review.json`. Its candidate and sheet hashes match every inspected pixel cell. One small boarfolk subject also received full-resolution source inspection. No candidate was approved from generation success alone, and no image in the original 736-card catalog was replaced.
 
 The approved catalog now contains 960 distinct paintings. Actual generation records remain beside original source PNGs; exact approved prompts are preserved when briefs rebuild, including initial mechanical wording. Lossless WebP derivatives are pixel-compared against the approved PNG exports. The full originals, generation metadata, candidates, review pixels and sheets are packaged separately from the runtime bundle. See `docs/development/LIVING_CULTURES_80_VERIFICATION.md`.
-
 
 ## The Quiet (September 19)
 

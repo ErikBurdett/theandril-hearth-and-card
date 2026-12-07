@@ -131,7 +131,7 @@ export const roadmap: RoadmapItem[] = [
     current:
       "Every guest pilots their recipe with one of six public personalities: aggressive, defensive, reactive, recursive, evasive or Hero-minded. Personalities change casting priority, removal timing, held response mana, protection tricks, counter thresholds, attack risk, blocking, gang blocks, Hero abilities and attack destinations; all of them swing when the public table shows lethal. A duel without a recognizable guest is piloted in the style its deck suggests, as the keeper's autoplay is. Rivals take the keeper's one free opening redraw, cast again in a second main phase after combat and put away their costliest cards at cleanup (2026-10-31). The duel welcome names the tactics, and the loser of the last meeting opens the next one. Reviewed 2026-11-01: no pilot sends more attackers at a Hero than its loyalty needs, since damage past loyalty is lost.",
     acceptance:
-      "Delivered: six personalities on the twenty-guest roster, scenario tests for removal timing, held counter mana, protection, lethal attacks, useful and gang blocks, evasion and Hero use, a hidden-information test that swaps the keeper's hand and library without changing any rival decision, and tests for the rival's second main phase, costliest-card discard and opening redraw. Limits: personalities use heuristics, not search, and do not bluff or evaluate every instant-speed trick.",
+      "Delivered: six personalities on the thirty-guest roster, which covers every prepared recipe, scenario tests for removal timing, held counter mana, protection, lethal attacks, useful and gang blocks, evasion and Hero use, a hidden-information test that swaps the keeper's hand and library without changing any rival decision, and tests for the rival's second main phase, costliest-card discard and opening redraw. Limits: personalities use heuristics, not search, and do not bluff or evaluate every instant-speed trick.",
     evidence: [
       "src/sim/battle.ts",
       "src/content/tavern.ts",
@@ -170,7 +170,7 @@ export const roadmap: RoadmapItem[] = [
     current:
       "Each guest keeps a saved win/loss/draw/concession record and latest meeting receipt, including up to five public combat, spell/ability or empty-library moments. The guestbook speaks in the guest's own voice with an original line chosen by the record (first meeting, after their win, after their loss, after a draw), names their tactical personality and explains how a keeper can play against it. Rematches retain the guest, and the loser of the last meeting opens the next duel.",
     acceptance:
-      "Delivered: stable guest IDs, one-time settlement, reload/JSON backup continuity, ownership-gated recipe preparation, bounded public-outcome recaps, eighty original rivalry lines, per-personality counterplay guidance and desktop/phone controls. Limits: lines are fixed per outcome rather than generated from the duel, recaps describe observed exchanges rather than a full replay, and passive upkeep and activation costs are not separately summarized.",
+      "Delivered: stable guest IDs, one-time settlement, reload/JSON backup continuity, ownership-gated recipe preparation, bounded public-outcome recaps, one hundred twenty original rivalry lines, per-personality counterplay guidance and desktop/phone controls. Limits: lines are fixed per outcome rather than generated from the duel, recaps describe observed exchanges rather than a full replay, and passive upkeep and activation costs are not separately summarized.",
     evidence: [
       "src/ui/RivalRecord.tsx",
       "tests/browser/combat-rules.spec.ts",
@@ -263,9 +263,9 @@ export const roadmap: RoadmapItem[] = [
     title: "Build decks and earn guest recipes",
     status: "completed",
     current:
-      "Construct 100-card decks, keep twelve named deck books and discover twenty-six prepared recipes. Six of twenty visitors teach a recipe on first victory; ownership still gates preparation.",
+      "Construct 100-card decks, keep twelve named deck books and discover twenty-six prepared recipes. Six of thirty visitors teach a recipe on first victory; ownership still gates preparation.",
     acceptance:
-      "Delivered: deck validation, ownership checks, saved books and once-only challenge unlocks. Twenty visitors share fourteen reviewed visual families.",
+      "Delivered: deck validation, ownership checks, saved books and once-only challenge unlocks. Thirty visitors each have their own reviewed walking sprite (2026-12-06).",
     evidence: [
       "src/ui/DeckShelf.tsx",
       "src/sim/guest-recipes.test.ts",

@@ -142,7 +142,7 @@ export const customerTypes = [
     id: "lamplighter",
     name: "Mira Wickward",
     role: "Grey Weir lamplighter",
-    art: "customer.courier",
+    art: "customer.lamplighter",
     greeting:
       "Every lamp is lit. Now let us see whose small light lasts longest.",
   },
@@ -150,14 +150,14 @@ export const customerTypes = [
     id: "potter",
     name: "Jory Claythumb",
     role: "Roadside potter",
-    art: "customer.mason",
+    art: "customer.potter",
     greeting: "Clay remembers every careless touch. So does a good opponent.",
   },
   {
     id: "mourner",
     name: "Sella Bellrest",
     role: "Traveling memorial keeper",
-    art: "customer.archivist",
+    art: "customer.mourner",
     greeting:
       "I carry names, not omens. There is room for joy beside remembrance.",
   },
@@ -165,14 +165,14 @@ export const customerTypes = [
     id: "glasswright",
     name: "Iven Shardwake",
     role: "Glass Tide glasswright",
-    art: "customer.antiquarian",
+    art: "customer.glasswright",
     greeting: "A little heat, a steady hand, and the river becomes a mirror.",
   },
   {
     id: "hedger",
     name: "Branna Briarstitch",
     role: "Sallow hedge tender",
-    art: "customer.herbalist",
+    art: "customer.hedger",
     greeting:
       "The path grows back if nobody walks it. Shall we keep a few stories alive?",
   },
@@ -180,9 +180,92 @@ export const customerTypes = [
     id: "winterguest",
     name: "Odel Rimefolio",
     role: "Northern guestbook scribe",
-    art: "customer.scholar",
+    art: "customer.winterguest",
     greeting:
       "Snow makes every road a blank page. I have come to borrow some ink.",
+  },
+  // Ten guests added 2026-12-06, one for each recipe that had no guest at the
+  // table. Hearth & Card additions in RR 2447, not characters from the lore;
+  // their cultures follow the faction bible, their names and lines are new.
+  {
+    id: "measurer",
+    name: "Tamsin Lidwater",
+    role: "Cistern Assembly measure reader",
+    art: "customer.measurer",
+    greeting:
+      "I read the water measure aloud before every share. Tonight I would rather read your shelves.",
+  },
+  {
+    id: "shorevoice",
+    name: "Ulema Tidering",
+    role: "Brine Choir shore delegate",
+    art: "customer.shorevoice",
+    greeting:
+      "My pool court sent me with three questions and one coin. The coin is for a pack.",
+  },
+  {
+    id: "quartermaster",
+    name: "Corra Paidclear",
+    role: "Unsealed Companies quartermaster",
+    art: "customer.quartermaster",
+    greeting:
+      "Pay what you owe and owe nothing you did not agree to. That goes for card prices too.",
+  },
+  {
+    id: "attendant",
+    name: "Tessaly Openward",
+    role: "Lantern Hospice attendant",
+    art: "customer.attendant",
+    greeting:
+      "My rounds are finished and someone else is minding the shutters. A warm corner would be welcome.",
+  },
+  {
+    id: "tallykeeper",
+    name: "Wemm Stillbead",
+    role: "Underhush Exchange tally keeper",
+    art: "customer.tallykeeper",
+    greeting:
+      "Your room keeps a good hush. Mind if I lay my tally beads beside the cards?",
+  },
+  {
+    id: "ringspeaker",
+    name: "Hadda Crosscord",
+    role: "Manytrack Moot ring speaker",
+    art: "customer.ringspeaker",
+    greeting:
+      "I had to duck beneath your lintel, keeper. A low door is still a kind door.",
+  },
+  {
+    id: "observer",
+    name: "Cassia Threadweight",
+    role: "Velvet Meridian night observer",
+    art: "customer.observer",
+    greeting:
+      "The sky is clouded, so I came to observe something else. Your shelves will do.",
+  },
+  {
+    id: "seedkeeper",
+    name: "Wessa Seedjar",
+    role: "Emberwake seed keeper",
+    art: "customer.seedkeeper",
+    greeting:
+      "My garden came through another burning season. I brought the harvest money.",
+  },
+  {
+    id: "granary",
+    name: "Ansel Barleyhook",
+    role: "Sallow granary steward",
+    art: "customer.granary",
+    greeting:
+      "Harvest is in and the granary is counted twice. I have earned one quiet evening.",
+  },
+  {
+    id: "signalrider",
+    name: "Kesta Flintride",
+    role: "Cinder March signal rider",
+    art: "customer.signalrider",
+    greeting:
+      "I rode in ahead of the weather. The next beacon is a day north; there is time for one game.",
   },
 ] as const;
 /** Public tactical personalities for rivals; the engine never reads hidden cards for them. */
@@ -455,6 +538,143 @@ export const duelists = (
       profile: "reactive",
       deck: "winter",
       manner: "Patient · restraint and drain",
+    },
+    {
+      customer: "measurer",
+      rivalry: {
+        first:
+          "Where I live, every allocation is read aloud. I will play the same way: openly, and in order.",
+        won: "You spent your attackers before my measure ran dry. Keep something back for the long season.",
+        lost: "You stretched my shields across too many small attacks. A fair reading; I will not challenge it.",
+        drawn:
+          "Both cisterns empty on the same day. The committee would call that a shared hardship.",
+      },
+      profile: "evasive",
+      deck: "common-works",
+      manner: "Exacting · Skyborne, binding and Spellcraft",
+    },
+    {
+      customer: "shorevoice",
+      rivalry: {
+        first:
+          "At home a proposal stands only when every settlement answers. Let us see whether your table answers mine.",
+        won: "My companions answered together and your spells found no single voice to silence. Strike before the rally.",
+        lost: "You broke my engine before the chorus finished. That was a fair reply, and I heard it.",
+        drawn:
+          "Every voice fell silent at once. The Choir would record a tie, not a verdict.",
+      },
+      profile: "reactive",
+      deck: "maintained-fellowship",
+      manner: "Harmonious · Recordwork, counters and rally",
+    },
+    {
+      customer: "quartermaster",
+      rivalry: {
+        first:
+          "My company signs short terms with clear exits. This duel is one evening long, and I mean to earn my pay.",
+        won: "My veterans came back from the discard pile because their contracts were not finished. End them for good.",
+        lost: "You outlasted my roll. Settled fairly; I will mark the account paid.",
+        drawn:
+          "Both companies broken on the same field. Nobody collects tonight.",
+      },
+      profile: "recursive",
+      deck: "freely-given",
+      manner: "Dutiful · Mourning, recall and drain",
+    },
+    {
+      customer: "attendant",
+      rivalry: {
+        first:
+          "At the hospice we weigh each admission with care. At your table I will admit every companion I can.",
+        won: "Each companion you sent away came back into my care. You will need a quicker hand, keeper.",
+        lost: "You reached the hearth before my shelter was ready. I will rest, then return to the door.",
+        drawn:
+          "Both hearths dark together. Even attendants are allowed a night off.",
+      },
+      profile: "steady",
+      deck: "open-door-service",
+      manner: "Caring · Hearthbond and recovery",
+    },
+    {
+      customer: "tallykeeper",
+      rivalry: {
+        first:
+          "In the galleries every lease says who may make noise, and when. My turns will be quiet and my guards will stay put.",
+        won: "My guard held until the gallery filled. Remove the guard first; the rest follows.",
+        lost: "You found the gap in my lease before I finished the tally. Well listened.",
+        drawn: "Both galleries sealed at once. A rare silence, even for us.",
+      },
+      profile: "steady",
+      deck: "every-threshold",
+      manner: "Unhurried · Rootfast guards and growth",
+    },
+    {
+      customer: "ringspeaker",
+      rivalry: {
+        first:
+          "At the moot we begin by asking who must be heard. Tonight I suppose it is just the two of us.",
+        won: "Every road I opened brought another traveler to the table. Close the gathering ground early.",
+        lost: "You cut my roads before the ring could fill. Fair use of the field.",
+        drawn:
+          "Both rings empty together. The moot would call that a season with no harvest.",
+      },
+      profile: "reactive",
+      deck: "many-roads-together",
+      manner: "Gathering · growth, welcome and rally",
+    },
+    {
+      customer: "observer",
+      rivalry: {
+        first:
+          "My school keeps more than one interpretation open. I keep more than one answer in hand.",
+        won: "You played your strongest card into my held answer. Ask me two questions next time; I can answer only one.",
+        lost: "You pressed before my measures settled. I will publish the error; it was mine.",
+        drawn:
+          "Two observations, equally unconfirmed. We shall have to measure again.",
+      },
+      profile: "reactive",
+      deck: "provisional-answer",
+      manner: "Provisional · held answers and Spellcraft",
+    },
+    {
+      customer: "seedkeeper",
+      rivalry: {
+        first:
+          "Where I come from, people argue about which fires are worth lighting. I only light the ones I can put out.",
+        won: "Each answer I cast grew my companions a little more. Make me spend my answers early.",
+        lost: "You pressed through before my growth took root. I will replant.",
+        drawn:
+          "Both fields burned bare together. Neither of us planned that recovery.",
+      },
+      profile: "aggressive",
+      deck: "answer-in-practice",
+      manner: "Practical · Quickstep and Spellcraft",
+    },
+    {
+      customer: "granary",
+      rivalry: {
+        first:
+          "My family says a great-grandmother of ours kept the village tallies when the far stones fell silent. I keep mine the same way: close to home.",
+        won: "Every resource grew my fields a little more. Clear the near fields before they bear.",
+        lost: "Your Skyborne companions passed right over my hedge. I will plant something taller.",
+        drawn: "Both harvests failed together. A hard year, but a fair one.",
+      },
+      profile: "aggressive",
+      deck: "near-fields",
+      manner: "Rooted · Gather growth and Overrun",
+    },
+    {
+      customer: "signalrider",
+      rivalry: {
+        first:
+          "In the passes we light one fire and the next hill answers. I will not wait for yours.",
+        won: "My riders struck before your blockers settled. Trade early, keeper, or the fire keeps burning.",
+        lost: "You put out my beacon and the line went dark. Well answered.",
+        drawn: "Both fires out on the same night. The pass will be very quiet.",
+      },
+      profile: "aggressive",
+      deck: "beacon-to-beacon",
+      manner: "Swift · Quickstep riders and beacon fire",
     },
   ] satisfies {
     customer: string;

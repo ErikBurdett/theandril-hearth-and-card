@@ -1,5 +1,28 @@
 # Hearth & Card implementation status
 
+## Ten new guests, and every guest drawn · December 6, 2026
+
+Ten recipes had no one to play them at the table: the four Living Cultures folios' prepared decks and The Quiet's two. Ten new guests now pilot them, so all twenty-eight recipes have a rival and the roster grows from twenty to thirty. They are Hearth & Card additions in RR 2447, not characters from the lore. Their cultures, colors and anatomy follow the faction bible (brinefolk walk on two legs with small neck fins; the Underhush tally keeper is a compact, furred burrowfolk, not deepfolk; the Manytrack ring speaker is a horned speaking person). Their names are new and avoid the bible's proposed seed characters. Ansel Barleyhook's family story about the Quiet is told as family belief, not fact.
+
+| Guest | Role | Recipe | Personality |
+|---|---|---|---|
+| Tamsin Lidwater | Cistern Assembly measure reader | Keep the Common Works | Evasive |
+| Ulema Tidering | Brine Choir shore delegate | A Fellowship Maintained | Reactive |
+| Corra Paidclear | Unsealed Companies quartermaster | A Service Freely Given | Recursive |
+| Tessaly Openward | Lantern Hospice attendant | A Door Freely Opened | Steady |
+| Wemm Stillbead | Underhush Exchange tally keeper | Room at Every Threshold | Steady |
+| Hadda Crosscord | Manytrack Moot ring speaker | Many Roads Together | Reactive |
+| Cassia Threadweight | Velvet Meridian night observer | Leave Room for an Answer | Reactive |
+| Wessa Seedjar | Emberwake seed keeper | An Answer in Practice | Aggressive |
+| Ansel Barleyhook | Sallow granary steward | Keep the Near Fields | Aggressive |
+| Kesta Flintride | Cinder March signal rider | Beacon to Beacon | Aggressive |
+
+Each personality is the style the deck's own composition already suggested, so the balance matrix pilots all ten recipes exactly as before. Each guest has a greeting, four rivalry lines and a manner line that names what their deck actually does. Their recipes stay collection recipes, so beating them teaches nothing new; ownership still gates preparation. The opponent list is grouped by personality so thirty names stay findable.
+
+Six built-in image generations through the signed-in Codex CLI produced sixteen walking sprites: the ten new guests and the six later guests who until now borrowed another guest's art. `scripts/codex-sheet-art.ts` keeps each original with its actual generation record and verifies that the generator received the exact prompt. Model and seed are not exposed; no native-tool run is claimed. The animation cutter now keys the flat magenta ground, peels a two-pixel magenta fringe, clears specks under sixteen pixels and cuts each row at the nearest clear column, because a stride can cross the nominal column edge. The tally keeper's sheet keeps one scale for all three rows, so the compact burrowfolk stands about three quarters of human height. Every frame was inspected at 3× and approved by exact hash with written findings. Approvals now name their actual reviewer: these say Claude, where earlier ones say Codex. The sixteen sprites fill a second 2048 atlas page, `guests.png`; the first page is byte-identical.
+
+Limits: the full-resolution originals, generation records, candidate frames and review sheets are gitignored like all earlier art. Their provenance archive is built reproducibly as `release-artifacts/art-guests-v1.tar.gz` (163 files, 15,887,140 bytes, SHA-256 `e272c5fe44cd708b669b0071231f275ee88b21fc35d9b1e44d513a21b47abaef`) and is not yet published, because publishing it creates a release tag, which waits for the owner. Until then a clean checkout lacks the sources the animation art test reads. Lossless WebP runtime files ship in Git as before.
+
 ## Battle card effects and First Keepers · December 4, 2026
 
 Anvilheights, Outer Isles and Deepfen First Keepers now spend two devotion to strengthen a companion, return a companion to hand, or recover the most recently fallen friendly companion, respectively. Both seats use the same abilities. Four companions with printed arrival damage can now choose their target when cast. A queued ability from an older save resolves its recorded effect and amount, and a previously untargeted arrival still hits the opposing hearth. The original catalogue hashes are retained beside the revised hashes. Replacing only those three Heroes' abilities and rules with their previous values reproduced both historical hashes exactly.

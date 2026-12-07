@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "customer.granary",
+  "type": "unit",
+  "status": "CANDIDATE",
+  "version": 1,
+  "nativeResolution": {
+    "width": 128,
+    "height": 160
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "customer.granary"
+  ],
+  "prompt": "Use case: stylized-concept. Production pixel-art animation sprite sheet for Theandril: Hearth & Card, a cozy dark medieval card tavern. Rich hand-placed pixel clusters, detailed cloth folds, warm amber rim light, deep umber and desaturated moss palette, realistic adult proportions, isometric three-quarter facing southeast. EXACT grid 6 columns x 3 rows. Landscape 1536x1024. The background everywhere outside the figures is one perfectly flat solid chroma-key magenta RGB(255,0,255), including every gap between arms, legs and props; no checkerboard, gradient, floor, cast shadow, text or grid lines. No magenta, pink or violet anywhere on the characters. Each row is ONE consistent character in SIX evenly spaced full-body poses, same scale and costume, feet aligned along the row baseline. Generous empty margin between cells; all heads, horns, hats, props, hands and feet fully inside each cell. Columns 1 and 2: two subtle idle breathing poses; columns 3,4,5,6: four distinct sequential walk-cycle poses (left step, passing, right step, passing), articulate legs and arms, no sliding whole image. Keep head size, face, props and light consistent across poses. No scenery or effects outside silhouettes. No weapons drawn, no crowns, no magic effects. The three rows from top to bottom depict: Row 1: Ansel: an older human granary steward with a weathered face and grey stubble, a wide straw hat, an oatmeal smock and brown trousers, a bundle of notched tally sticks in one hand and a small grain sack over his shoulder. Row 2: Mira: a young human lamplighter with dark braided hair, a charcoal coat with brass buttons, carrying a long brass-capped lamp-lighting pole upright and a small oil can. Row 3: Jory: a stocky middle-aged human potter with clay-stained forearms and rolled sleeves, a terracotta-stained leather apron, carrying a glazed earthenware jug in both hands.\n",
+  "frames": [
+    {
+      "id": "customer.granary/idle/se/0",
+      "state": "idle",
+      "index": 0,
+      "direction": "se",
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.granary-0.png"
+    },
+    {
+      "id": "customer.granary/idle/se/1",
+      "state": "idle",
+      "index": 1,
+      "direction": "se",
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.granary-1.png"
+    },
+    {
+      "id": "customer.granary/walk/se/0",
+      "state": "walk",
+      "index": 0,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.granary-2.png"
+    },
+    {
+      "id": "customer.granary/walk/se/1",
+      "state": "walk",
+      "index": 1,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.granary-3.png"
+    },
+    {
+      "id": "customer.granary/walk/se/2",
+      "state": "walk",
+      "index": 2,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.granary-4.png"
+    },
+    {
+      "id": "customer.granary/walk/se/3",
+      "state": "walk",
+      "index": 3,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.granary-5.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 2,
+        "fps": 1.5384615384615385,
+        "loop": true
+      },
+      "walk": {
+        "frames": 4,
+        "fps": 7.142857142857143,
+        "loop": true
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "c46ead634a6173979f9765aa83164dc7b1e16da238262e9a8a52adf43b2e1bdc",
+    "sourceRefs": [
+      "assets/art/source/animation/neighbors-original.png",
+      "assets/art/source/animation/neighbors-prompt.txt",
+      "assets/art/source/animation/neighbors.generation.json"
+    ],
+    "licenseNotes": [
+      "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+    ]
+  },
+  "createdAt": "2026-12-07T04:00:37.748Z",
+  "referenceHashes": [
+    "257df2b76479086493bb534041d6f31b11080a0ab89abc42223ea29df838a044"
+  ],
+  "processing": [
+    {
+      "tool": "hearth-animation-extraction",
+      "version": "1",
+      "profile": "shared-scale-foot-registration-alpha220-nearest",
+      "settingsHash": "e36c4fe98d6c4fe3a8af7841a9d889fc12ff9b70daa820e56de17ac195d06e01",
+      "inputHash": "257df2b76479086493bb534041d6f31b11080a0ab89abc42223ea29df838a044",
+      "outputHash": "7c82ceca73ce5168bb8a5e53c6e0e34914975f3267ed31b678bdf728be884368"
+    }
+  ],
+  "validation": null,
+  "review": null,
+  "constraints": {
+    "transparentPadding": 4,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 48,
+    "requireMotion": true,
+    "terrain": "none"
+  }
+}

@@ -21,5 +21,21 @@
 "ornament.book":"Four complete book states progress from gold-cornered green cover through turning parchment to open illuminated pages. Foot alignment is intentional for a desk prop, not a walk cycle.",
 "ornament.pack":"Four states progress from sealed green sleeve through untying and tearing to three exposed card backs. Increased bounding-box allowance is intentional because the wrapper opens outward.",
 "ornament.card":"Four identical ornate card-back silhouettes with a blue flame and moving corner glint; center remains dark and readable.",
-"ornament.corner":"Four L-shaped gold leaf and gem ornaments have consistent silhouettes and moving highlights, with transparent inner area for readable UI content."
+"ornament.corner":"Four L-shaped gold leaf and gem ornaments have consistent silhouettes and moving highlights, with transparent inner area for readable UI content.",
+"customer.measurer":"Limewashed tunic, turquoise sash, dark lidded jar and notched measuring rod consistent in all six poses; two idle breaths and four walk steps read clearly; edges clean after fringe peel.",
+"customer.shorevoice":"Blue-grey brinefolk delegate on two walking legs with dexterous hands and small neck fins; coral and eelgrass robe and shell-marker cord consistent; no tail, gills or fish anatomy; walk reads clearly.",
+"customer.observer":"Blue-black stitched coat with madder bands, rolled chart and brass plumb weight consistent; the plumb swings on its cord during the walk; edges clean.",
+"customer.quartermaster":"Faded vermilion patched coat, one pewter shoulder plate, document roll case and ledger consistent across poses; boots and coat hem show four distinct walk steps.",
+"customer.attendant":"Washed-blue hooded service coat with beeswax trim, shuttered caged lantern and folded cloth consistent; lantern glow stays inside the cage; walk reads clearly.",
+"customer.seedkeeper":"Ash-white and smoked-orange layers, sulfur-green scarf, perforated ceramic screen pushed up and two clay seed jars consistent; scarf and skirt swing during the walk.",
+"customer.tallykeeper":"Compact furred burrowfolk with rounded ears, broad hands and amber-marked tally beads, no deepfolk features; shared sheet scale keeps him about three quarters of human height; four walk steps read.",
+"customer.ringspeaker":"Upright clothed speaking person of a horned lineage, pale tawny hide, bark-black and moss-blue garments with crossed path cords and coiled cord; dignified traveler, not a beast; walk reads clearly.",
+"customer.signalrider":"Rust-red riding cloak, soot-dark jerkin, tall boots, signal horn and unlit beacon torch consistent; long strides read clearly in the four walk frames.",
+"customer.granary":"Older steward with grey stubble, wide straw hat, oatmeal smock, grain sack and notched tally sticks consistent across all six poses; walk reads clearly.",
+"customer.lamplighter":"Dark braided hair, charcoal coat with brass buttons, brass-capped lighting pole and small oil can consistent; pole stays upright through the walk.",
+"customer.potter":"Stocky potter with clay-stained forearms, terracotta apron and glazed jug held in both hands consistent; walk steps read clearly.",
+"customer.mourner":"Elderly memorial keeper in charcoal and cream shawls with hand bell and cloth-bound book of names consistent; a neighboring frame's boot toe no longer intrudes after clear-column cutting.",
+"customer.glasswright":"Scorched leather apron, sea-green neckerchief, iron blowpipe and blown-glass float consistent; blowpipe stays in hand through the walk; frame edges clean.",
+"customer.hedger":"Moss-green quilted jacket, thick gloves, billhook hanging as a farm tool at the belt and cut briar canes over the shoulder; no weapon drawn; walk reads clearly.",
+"customer.winterguest":"Heavy blue-grey wool coat, fur-trimmed hat, leather guestbook under one arm and ink bottle on a cord consistent; walk reads clearly."
 }

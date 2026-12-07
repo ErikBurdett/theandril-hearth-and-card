@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.tallykeeper",
+  "inputHash": "d6bf0c7d7e42c85163f84e0926dd10f1e002db902e1b1b537e7316bc1d4351fb",
+  "specificationHash": "f8837366ada84f4f74c89fa1cdb62cbd965cce0236306ffb118e463b61a4de8b",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.tallykeeper/idle/se/0",
+      "hash": "d38838fc68af76c873514a9f6960382da80d047a909a7f882194e3de99260993",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5393,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 43,
+        "w": 70,
+        "h": 109
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tallykeeper/idle/se/1",
+      "hash": "424452990ee5770524a571381543410519d34d67e2dea9820d6003475389c65b",
+      "colors": 25,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5327,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 42,
+        "w": 69,
+        "h": 110
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tallykeeper/walk/se/0",
+      "hash": "d956005b8eaa689a53a729f1bd47dc6e7ec3f3b4d9e6d8d629b70396478b0263",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4896,
+      "padding": 8,
+      "bounds": {
+        "x": 26,
+        "y": 44,
+        "w": 75,
+        "h": 108
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tallykeeper/walk/se/1",
+      "hash": "c3607a7782488eebfe58ebef478b3b38271a6e7a633faba39d82fc9da90257ec",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4508,
+      "padding": 8,
+      "bounds": {
+        "x": 32,
+        "y": 45,
+        "w": 63,
+        "h": 107
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tallykeeper/walk/se/2",
+      "hash": "9feae7ef61d17ae6a7f47bb768ac91d386e2fc87de524a85e5d2b85ad9ee53d7",
+      "colors": 25,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4855,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 47,
+        "w": 70,
+        "h": 105
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.tallykeeper/walk/se/3",
+      "hash": "d1b0ce6589926b5eeabf5568e17fb0a0c6b5b6de1a8f74db997674b27143e431",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4379,
+      "padding": 8,
+      "bounds": {
+        "x": 34,
+        "y": 45,
+        "w": 59,
+        "h": 107
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

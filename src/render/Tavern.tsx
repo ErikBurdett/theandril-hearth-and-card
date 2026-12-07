@@ -232,35 +232,42 @@ export function Tavern({
     ring.scale.y = 0.4;
     ring.renderOrder = 1;
     scene.add(ring);
-    Promise.all([
-      loader.loadAsync(assetUrl("/art/animation/sprites.png")),
-      fetch(assetUrl("/art/animation/sprites.json")).then((r) => {
-        if (!r.ok) throw Error("Missing atlas");
-        return r.json() as Promise<Atlas>;
-      }),
-    ])
-      .then(([atlas, data]) => {
+    // The second page holds the guests drawn after the first page filled.
+    Promise.all(
+      ["sprites", "guests"].map((page) =>
+        Promise.all([
+          loader.loadAsync(assetUrl(`/art/animation/${page}.png`)),
+          fetch(assetUrl(`/art/animation/${page}.json`)).then((r) => {
+            if (!r.ok) throw Error("Missing atlas");
+            return r.json() as Promise<Atlas>;
+          }),
+        ]),
+      ),
+    )
+      .then((pages) => {
         if (dead) {
-          atlas.dispose();
+          for (const [atlas] of pages) atlas.dispose();
           return;
         }
-        configure(atlas);
-        for (const [id, entry] of Object.entries(data.frames)) {
-          const f = entry.frame,
-            t = configure(atlas.clone());
-          t.repeat.set(f.w / data.meta.size.w, f.h / data.meta.size.h);
-          t.offset.set(
-            f.x / data.meta.size.w,
-            1 - (f.y + f.h) / data.meta.size.h,
-          );
-          const m = new THREE.SpriteMaterial({
-            map: t,
-            transparent: true,
-            depthTest: false,
-            alphaTest: 0.1,
-          });
-          materials.push(m);
-          materialByArt.set(id, m);
+        for (const [atlas, data] of pages) {
+          configure(atlas);
+          for (const [id, entry] of Object.entries(data.frames)) {
+            const f = entry.frame,
+              t = configure(atlas.clone());
+            t.repeat.set(f.w / data.meta.size.w, f.h / data.meta.size.h);
+            t.offset.set(
+              f.x / data.meta.size.w,
+              1 - (f.y + f.h) / data.meta.size.h,
+            );
+            const m = new THREE.SpriteMaterial({
+              map: t,
+              transparent: true,
+              depthTest: false,
+              alphaTest: 0.1,
+            });
+            materials.push(m);
+            materialByArt.set(id, m);
+          }
         }
       })
       .catch(() => {

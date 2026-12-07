@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "customer.quartermaster",
+  "type": "unit",
+  "status": "CANDIDATE",
+  "version": 1,
+  "nativeResolution": {
+    "width": 128,
+    "height": 160
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "customer.quartermaster"
+  ],
+  "prompt": "Use case: stylized-concept. Production pixel-art animation sprite sheet for Theandril: Hearth & Card, a cozy dark medieval card tavern. Rich hand-placed pixel clusters, detailed cloth folds, warm amber rim light, deep umber and desaturated moss palette, realistic adult proportions, isometric three-quarter facing southeast. EXACT grid 6 columns x 3 rows. Landscape 1536x1024. The background everywhere outside the figures is one perfectly flat solid chroma-key magenta RGB(255,0,255), including every gap between arms, legs and props; no checkerboard, gradient, floor, cast shadow, text or grid lines. No magenta, pink or violet anywhere on the characters. Each row is ONE consistent character in SIX evenly spaced full-body poses, same scale and costume, feet aligned along the row baseline. Generous empty margin between cells; all heads, horns, hats, props, hands and feet fully inside each cell. Columns 1 and 2: two subtle idle breathing poses; columns 3,4,5,6: four distinct sequential walk-cycle poses (left step, passing, right step, passing), articulate legs and arms, no sliding whole image. Keep head size, face, props and light consistent across poses. No scenery or effects outside silhouettes. No weapons drawn, no crowns, no magic effects. The three rows from top to bottom depict: Row 1: Corra: a sturdy human woman quartermaster in a faded vermilion and undyed canvas coat with patched repair panels, one dull pewter shoulder plate, a broad leather document roll case slung across her back and a ledger in her hand. Row 2: Tessaly: a human hospice attendant in a washed-blue hooded service coat over plain linen with beeswax-yellow trim, carrying a soot-black caged lantern with two small shutters and a folded clean cloth over one arm. Row 3: Wessa: a human seed keeper in ash-white and smoked-orange layered work clothes with a muted sulfur-green scarf, a pale ceramic face screen pushed up on top of her head and two small clay seed jars on a shoulder strap.\n",
+  "frames": [
+    {
+      "id": "customer.quartermaster/idle/se/0",
+      "state": "idle",
+      "index": 0,
+      "direction": "se",
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.quartermaster-0.png"
+    },
+    {
+      "id": "customer.quartermaster/idle/se/1",
+      "state": "idle",
+      "index": 1,
+      "direction": "se",
+      "durationMs": 650,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.quartermaster-1.png"
+    },
+    {
+      "id": "customer.quartermaster/walk/se/0",
+      "state": "walk",
+      "index": 0,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.quartermaster-2.png"
+    },
+    {
+      "id": "customer.quartermaster/walk/se/1",
+      "state": "walk",
+      "index": 1,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.quartermaster-3.png"
+    },
+    {
+      "id": "customer.quartermaster/walk/se/2",
+      "state": "walk",
+      "index": 2,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.quartermaster-4.png"
+    },
+    {
+      "id": "customer.quartermaster/walk/se/3",
+      "state": "walk",
+      "index": 3,
+      "direction": "se",
+      "durationMs": 140,
+      "pivot": [
+        64,
+        152
+      ],
+      "sourcePath": "assets/art/animation/frames/customer.quartermaster-5.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 2,
+        "fps": 1.5384615384615385,
+        "loop": true
+      },
+      "walk": {
+        "frames": 4,
+        "fps": 7.142857142857143,
+        "loop": true
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "d53737eeaf64c3100c1c30c3723e5b33b76daecd7112ae063a27ac4098e73eae",
+    "sourceRefs": [
+      "assets/art/source/animation/shelters-original.png",
+      "assets/art/source/animation/shelters-prompt.txt",
+      "assets/art/source/animation/shelters.generation.json"
+    ],
+    "licenseNotes": [
+      "Original generated Hearth & Card animation, not a canonical historical portrait. No native editor export claimed."
+    ]
+  },
+  "createdAt": "2026-12-07T04:00:37.018Z",
+  "referenceHashes": [
+    "890c6712d320af9cf43e8d0fc537322f14c9d1f463863194f036e26ed3c40126"
+  ],
+  "processing": [
+    {
+      "tool": "hearth-animation-extraction",
+      "version": "1",
+      "profile": "shared-scale-foot-registration-alpha220-nearest",
+      "settingsHash": "f4e013d7fd31d7a73ec29c7276f05e28d6be19e8c9a4e32ea2fee634aa56a2c5",
+      "inputHash": "890c6712d320af9cf43e8d0fc537322f14c9d1f463863194f036e26ed3c40126",
+      "outputHash": "cfe3cfba0c332df0d6dc0b19ce03c48a6794e07bd051e34c3036eb6e10c14176"
+    }
+  ],
+  "validation": null,
+  "review": null,
+  "constraints": {
+    "transparentPadding": 4,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 48,
+    "requireMotion": true,
+    "terrain": "none"
+  }
+}
