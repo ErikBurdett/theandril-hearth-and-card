@@ -84,7 +84,12 @@ export function DeckShelf({
               </button>
               <button
                 onClick={() => {
-                  if (send({ type: "delete-deck", name: d.name }))
+                  if (
+                    window.confirm(
+                      `Remove the saved recipe “${d.name}”? Your cards stay in the collection.`,
+                    ) &&
+                    send({ type: "delete-deck", name: d.name })
+                  )
                     setMessage(
                       `Removed the recipe “${d.name}”. Your cards remain in the collection.`,
                     );

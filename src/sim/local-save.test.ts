@@ -3,7 +3,9 @@ import {
   readLocalSave,
   writeLocalSave,
   BACKUP_KEY,
+  UNREADABLE_KEY,
   SaveConflict,
+  UnsavableLedger,
 } from "./local-save";
 import { createGame, SAVE_KEY } from "./game";
 function memory() {
@@ -16,7 +18,7 @@ function memory() {
   };
 }
 describe("local ledger", () => {
-  it("saves, reloads and recovers the previous valid checkpoint without replacing a bad save on read", () => {
+  it("recovers the previous valid checkpoint and keeps the unreadable ledger aside instead of overwriting it", () => {
     const storage = memory(),
       game = createGame();
     const first = writeLocalSave(storage, game, null);
@@ -28,9 +30,13 @@ describe("local ledger", () => {
     const recovered = readLocalSave(storage);
     expect(recovered.game.gold).toBe(game.gold + 32);
     expect(recovered.blocked).toBe(false);
+    expect(recovered.unreadable).toBe("broken json");
     expect(storage.getItem(SAVE_KEY)).toBe("broken json");
-    writeLocalSave(storage, recovered.game, recovered.raw);
+    // The first autosave after recovery moves the unreadable ledger aside.
+    const restored = writeLocalSave(storage, recovered.game, recovered.raw);
     expect(storage.getItem(BACKUP_KEY)).toBe(first);
+    expect(storage.getItem(UNREADABLE_KEY)).toBe("broken json");
+    expect(readLocalSave(storage).raw).toBe(restored);
   });
   it("rejects stale tabs without modifying either copy", () => {
     const storage = memory(),
@@ -41,6 +47,14 @@ describe("local ledger", () => {
     expect(() => writeLocalSave(storage, createGame(), first)).toThrow(
       SaveConflict,
     );
+    expect(storage.getItem(SAVE_KEY)).toBe(second);
+    expect(storage.getItem(BACKUP_KEY)).toBe(first);
+    // A tab that would write exactly what another tab already wrote agrees with it.
+    expect(writeLocalSave(storage, game, first)).toBe(second);
+    // A state the next load would reject is never written over a good ledger.
+    expect(() =>
+      writeLocalSave(storage, { ...game, gold: Number.NaN }, second),
+    ).toThrow(UnsavableLedger);
     expect(storage.getItem(SAVE_KEY)).toBe(second);
     expect(storage.getItem(BACKUP_KEY)).toBe(first);
   });
@@ -54,7 +68,9 @@ describe("local ledger", () => {
     ).toBe(true);
     const storage = memory();
     storage.setItem(SAVE_KEY, "invalid");
-    expect(readLocalSave(storage).blocked).toBe(true);
+    const unread = readLocalSave(storage);
+    expect(unread.blocked).toBe(true);
+    expect(unread.unreadable).toBe("invalid");
     expect(storage.getItem(SAVE_KEY)).toBe("invalid");
     expect(() =>
       writeLocalSave(
@@ -68,5 +84,23 @@ describe("local ledger", () => {
         "invalid",
       ),
     ).toThrow("quota");
+    expect(storage.getItem(SAVE_KEY)).toBe("invalid");
+    // A full store that refuses the recovery copy still takes the primary save.
+    const full = memory(),
+      game = createGame();
+    const first = writeLocalSave(full, game, null);
+    game.gold -= 5;
+    const second = writeLocalSave(
+      {
+        ...full,
+        setItem(key: string, value: string) {
+          if (key === BACKUP_KEY) throw Error("quota");
+          full.setItem(key, value);
+        },
+      },
+      game,
+      first,
+    );
+    expect(full.getItem(SAVE_KEY)).toBe(second);
   });
 });

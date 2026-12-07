@@ -59,6 +59,12 @@ const stairPaths: Record<string, { x: number; y: number }[]> = {
     { x: 890, y: 725 },
   ],
 };
+/** A stable per-actor animation offset, so walkers do not step in unison. */
+function phaseOffset(id: string) {
+  let h = 0;
+  for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) % 997;
+  return h * 47;
+}
 function actorPoint(g: Game, w: Walker) {
   if (!hasUpgrade(g, "hall")) return w;
   const a = floorPoint(g, w.node),
@@ -173,6 +179,9 @@ export function Tavern({
       ),
     );
     const wings: Record<string, THREE.Texture> = {};
+    // A wing painting that fails to load leaves the earlier stage in place;
+    // only a failed renderer or base room replaces the scene with the fallback.
+    const missingWings = new Set<string>();
     function wing(id: "hall" | "bar") {
       if (!wings[id])
         wings[id] = configure(
@@ -180,9 +189,7 @@ export function Tavern({
             assetUrl(`/art/tavern-${id}.png`),
             undefined,
             undefined,
-            () => {
-              if (!dead) setError(true);
-            },
+            () => missingWings.add(id),
           ),
         );
       return wings[id];
@@ -272,8 +279,9 @@ export function Tavern({
         count = moving ? 4 : 2;
       const frame = reduced.matches
         ? 0
-        : Math.floor((time + (player ? 0 : x * 3)) / (moving ? 140 : 650)) %
-          count;
+        : Math.floor(
+            (time + (player ? 0 : phaseOffset(id))) / (moving ? 140 : 650),
+          ) % count;
       const mat = materialByArt.get(`${art}/${state}/se/${frame}`);
       if (player) {
         node.dataset.playerAnimation = state;
@@ -284,7 +292,6 @@ export function Tavern({
       if (!sprite) {
         sprite = new THREE.Sprite(mat);
         sprite.center.set(0.5, 8 / 160);
-        sprite.scale.set(player ? 132 : 112, player ? 176 : 149, 1);
         sprite.position.set(x - 768, 512 - y, 2);
         actors.set(id, sprite);
         scene.add(sprite);
@@ -385,6 +392,7 @@ export function Tavern({
         .map((id) => ({ id, ...floorPoint(snapshot.current, id) }));
       if (hasUpgrade(snapshot.current, "hall"))
         for (const [edge, points] of Object.entries(stairPaths)) {
+          // A click anywhere on a flight climbs to the landing it leads to.
           const id = edge.split(":")[1] as RoomNode;
           if (roomUnlocked(snapshot.current, id))
             for (const point of points) candidates.push({ id, ...point });
@@ -403,6 +411,7 @@ export function Tavern({
     const pointerDown = (e: PointerEvent) => {
       if (callbacks.current.blocked || (e.button !== 0 && e.button !== 1))
         return;
+      if (e.button === 1) e.preventDefault();
       contacts.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (contacts.size === 1) {
         dragged = false;
@@ -463,12 +472,13 @@ export function Tavern({
     const keyboard = (e: KeyboardEvent) => {
       if (
         callbacks.current.blocked ||
+        e.defaultPrevented ||
         document.querySelector("dialog[open]") ||
         e.altKey ||
         e.ctrlKey ||
         e.metaKey ||
         (e.target instanceof HTMLElement &&
-          e.target.closest("input,select,textarea,button"))
+          e.target.closest("input,select,textarea,[contenteditable]"))
       )
         return;
       const key = e.key.toLowerCase(),
@@ -536,11 +546,12 @@ export function Tavern({
       const g = snapshot.current,
         p = g.room.player,
         point = actorPoint(g, p);
-      const background = hasUpgrade(g, "bar")
-        ? wing("bar")
-        : hasUpgrade(g, "hall")
-          ? wing("hall")
-          : bg;
+      const background =
+        hasUpgrade(g, "bar") && !missingWings.has("bar")
+          ? wing("bar")
+          : hasUpgrade(g, "hall") && !missingWings.has("hall")
+            ? wing("hall")
+            : bg;
       if (background.image && material.map !== background) {
         material.map = background;
         material.needsUpdate = true;
@@ -836,7 +847,7 @@ export function Tavern({
               aria-label={`Speak to ${customerTypes[c.kind].name}`}
               onClick={() => {
                 setTalk(talk === c.id ? null : c.id);
-                onMove(c.node);
+                onMove(c.route[0] ?? c.node);
               }}
             >
               {c.purchased

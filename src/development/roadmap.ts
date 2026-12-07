@@ -1,6 +1,6 @@
 export const repository =
   "https://github.com/ErikBurdett/theandril-hearth-and-card";
-export const reviewedOn = "2026-12-04";
+export const reviewedOn = "2026-12-06";
 export const baseline = "841cd943c49ea136479fa8bc9f45411322c54c62";
 export const statuses = ["completed", "in-progress", "pending"] as const;
 export type Status = (typeof statuses)[number];
@@ -338,7 +338,7 @@ export const roadmap: RoadmapItem[] = [
     title: "Protect the local ledger",
     status: "completed",
     current:
-      "Immediate transaction saves, periodic movement checkpoints, a previous-save recovery copy, stale-tab detection and JSON import/export protect browser progress.",
+      "Immediate transaction saves, periodic movement checkpoints, a previous-save recovery copy, stale-tab detection and JSON import/export protect browser progress. Since 2026-12-06 a ledger this build cannot read is kept aside under its own key and offered for export, and a session that fails the save check never replaces a loadable ledger.",
     acceptance:
       "Delivered: recovery, blocked storage/export and competing-tab scenarios. Browser saves are local to this site and device, with no cloud synchronization or adversarial inventory protection.",
     evidence: [

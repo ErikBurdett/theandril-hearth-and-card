@@ -144,8 +144,9 @@ export function BulkOpening({
         </div>
         <p className="bulk-crafting-guide">
           Bind {ILLUMINATION_COPIES} ordinary spare copies into 1 Illuminated
-          edition (4 copies consumed, no crown fee). Active deck copies and
-          existing finishes are protected. Sales take ordinary copies first.
+          edition ({ILLUMINATION_COPIES - 1} fewer copies, no crown fee). Active
+          deck copies and existing finishes are protected. Sales take ordinary
+          copies first, then foil, then Illuminated.
         </p>
         <p className="bulk-opening-notice" role="status">
           {message ||
@@ -162,7 +163,13 @@ export function BulkOpening({
                 owned = game.collection[id] ?? 0,
                 committed = game.deck.filter((x) => x === id).length;
               const spare = Math.max(0, owned - committed),
-                craft = illuminationStatus(game, id);
+                craft = illuminationStatus(game, id),
+                // With no ordinary copy left, a sale takes a foil, then an Illuminated edition.
+                finish = craft.ordinary
+                  ? ""
+                  : (game.foils[id] ?? 0) > 0
+                    ? "foil "
+                    : "Illuminated ";
               return (
                 <section
                   key={id}
@@ -192,11 +199,11 @@ export function BulkOpening({
                       onClick={() =>
                         action(
                           { type: "sell", cardId: id },
-                          `Sold one spare ${card.name} for ${buyback(card)} crowns.`,
+                          `Sold one ${finish}spare ${card.name} for ${buyback(card)} crowns.`,
                         )
                       }
                     >
-                      Sell 1 spare · {buyback(card)} crowns
+                      Sell 1 {finish}spare · {buyback(card)} crowns
                     </button>
                     <button
                       disabled={!craft.spareOrdinary}
@@ -219,13 +226,13 @@ export function BulkOpening({
                       disabled={!craft.canCraft}
                       title={
                         craft.canCraft
-                          ? "Consume five ordinary spares; receive one Illuminated edition."
-                          : `Need five ordinary spares; ${craft.spareOrdinary} available.`
+                          ? `Consume ${ILLUMINATION_COPIES} ordinary spares; receive one Illuminated edition.`
+                          : `Need ${ILLUMINATION_COPIES} ordinary spares; ${craft.spareOrdinary} available.`
                       }
                       onClick={() =>
                         action(
                           { type: "craft-illuminated", cardId: id },
-                          `Created one Illuminated ${card.name}. Five ordinary spares became one edition.`,
+                          `Created one Illuminated ${card.name}. ${ILLUMINATION_COPIES} ordinary spares became one edition.`,
                         )
                       }
                     >

@@ -1,8 +1,8 @@
 import { stockCapacity, stockUsage } from "../sim/hospitality";
-import { useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { sets, cards, cardById, buyback } from "../content/catalog";
 import { setCompletion } from "../content/lore";
-import { wholesale, type Game, type Command } from "../sim/game";
+import { MAX_ORDERS, wholesale, type Game, type Command } from "../sim/game";
 import { Art } from "./CardView";
 export function InventoryLedger({
   game,
@@ -53,7 +53,10 @@ export function InventoryLedger({
             {incoming}
             <em> {incoming === 1 ? "pack" : "packs"}</em>
           </strong>
-          <span>{game.orders.length} outstanding deliveries</span>
+          <span>
+            {game.orders.length} outstanding{" "}
+            {game.orders.length === 1 ? "delivery" : "deliveries"}
+          </span>
         </div>
         <div>
           <small>SPARE COLLECTION COPIES</small>
@@ -139,18 +142,11 @@ export function InventoryLedger({
                 <div className="product-controls">
                   <label>
                     Shelf price · crowns
-                    <input
-                      aria-label={`${set.name} price`}
-                      type="number"
-                      min="1"
-                      max="60"
-                      value={p.price}
-                      onChange={(e) =>
-                        send({
-                          type: "price",
-                          setId: set.id,
-                          price: Number(e.target.value),
-                        })
+                    <PriceInput
+                      label={`${set.name} price`}
+                      price={p.price}
+                      onCommit={(price) =>
+                        send({ type: "price", setId: set.id, price })
                       }
                     />
                   </label>
@@ -158,7 +154,8 @@ export function InventoryLedger({
                     className="primary"
                     disabled={
                       game.gold < wholesale(set.id) * quantity ||
-                      stockUsage(game) + quantity > stockCapacity(game)
+                      stockUsage(game) + quantity > stockCapacity(game) ||
+                      game.orders.length >= MAX_ORDERS
                     }
                     onClick={() =>
                       send({ type: "order", setId: set.id, quantity })
@@ -186,7 +183,9 @@ export function InventoryLedger({
           game.orders.map((o, i) => (
             <div key={`${o.setId}-${i}`}>
               <strong>{sets.find((s) => s.id === o.setId)!.name}</strong>
-              <span>{o.quantity} packs</span>
+              <span>
+                {o.quantity} {o.quantity === 1 ? "pack" : "packs"}
+              </span>
               <small>
                 {Math.max(0, o.due - game.tick)} open-shop bells away
               </small>
@@ -201,5 +200,40 @@ export function InventoryLedger({
         </small>
       </section>
     </>
+  );
+}
+/** A draft the keeper can clear and retype; only a whole price from 1 to 60 is sent, on Enter or leaving the field. */
+function PriceInput({
+  label,
+  price,
+  onCommit,
+}: {
+  label: string;
+  price: number;
+  onCommit: (price: number) => void;
+}) {
+  const [draft, setDraft] = useState(String(price));
+  useEffect(() => setDraft(String(price)), [price]);
+  const commit = () => {
+    const next = Number(draft);
+    if (Number.isInteger(next) && next >= 1 && next <= 60 && next !== price)
+      onCommit(next);
+    else setDraft(String(price));
+  };
+  return (
+    <input
+      aria-label={label}
+      type="number"
+      min="1"
+      max="60"
+      step="1"
+      value={draft}
+      onChange={(e) => setDraft(e.target.value)}
+      onBlur={commit}
+      onKeyDown={(e) => {
+        if (e.key === "Enter") commit();
+        if (e.key === "Escape") setDraft(String(price));
+      }}
+    />
   );
 }

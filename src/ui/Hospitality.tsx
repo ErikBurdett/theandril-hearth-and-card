@@ -303,7 +303,7 @@ export function Hospitality({
                   <section className="paper-panel recipe" key={r.id}>
                     <div className="eyebrow">
                       {r.type === "meal" ? "KITCHEN" : "FERMENTATION"} ·{" "}
-                      {r.requires}
+                      {upgradeName(r.requires)}
                     </div>
                     <h3>{r.name}</h3>
                     <p>
@@ -347,7 +347,7 @@ export function Hospitality({
                       onClick={() => send({ type: "craft-recipe", id: r.id })}
                     >
                       {locked
-                        ? `Requires ${r.requires}`
+                        ? `Requires ${upgradeName(r.requires)}`
                         : `${r.bells ? "Brew" : "Cook"} ${r.name}`}
                     </button>
                   </section>
@@ -362,3 +362,5 @@ export function Hospitality({
     </div>
   );
 }
+const upgradeName = (id: string) =>
+  upgrades.find((u) => u.id === id)?.name ?? id;

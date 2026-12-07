@@ -37,7 +37,7 @@ export function SetLibrary({
           <h2>The keeper’s collected histories</h2>
         </div>
         <span>
-          {Object.values(collection).filter((n) => n > 0).length} /{" "}
+          {cards.filter((c) => (collection[c.id] ?? 0) > 0).length} /{" "}
           {cards.length} stories found
         </span>
       </div>
@@ -51,7 +51,9 @@ export function SetLibrary({
               style={
                 {
                   "--accent": s.color,
-                  "--volume-art": `url(${cardIllustration(setCoverId(s))})`,
+                  "--volume-art": cardIllustration(setCoverId(s))
+                    ? `url(${cardIllustration(setCoverId(s))})`
+                    : "none",
                 } as CSSProperties
               }
               aria-pressed={active === s.id}

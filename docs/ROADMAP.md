@@ -2,7 +2,7 @@
 
 [Open the interactive roadmap](https://erikburdett.github.io/theandril-hearth-and-card/updates/roadmap/) · [Development helper](https://erikburdett.github.io/theandril-hearth-and-card/updates/)
 
-Reviewed 2026-12-04; gameplay baseline [841cd94](https://github.com/ErikBurdett/theandril-hearth-and-card/commit/841cd943c49ea136479fa8bc9f45411322c54c62). Pre-1.0, single player.
+Reviewed 2026-12-06; gameplay baseline [841cd94](https://github.com/ErikBurdett/theandril-hearth-and-card/commit/841cd943c49ea136479fa8bc9f45411322c54c62). Pre-1.0, single player.
 
 Generated from `src/development/roadmap.ts` with `npm run roadmap:build`. Edit that source, not this document.
 
@@ -97,7 +97,7 @@ Checked items describe specific behavior available in the demo. They do not cert
   - Evidence: [src/content/milestones.ts](https://github.com/ErikBurdett/theandril-hearth-and-card/blob/841cd943c49ea136479fa8bc9f45411322c54c62/src/content/milestones.ts), [src/sim/progression.test.ts](https://github.com/ErikBurdett/theandril-hearth-and-card/blob/841cd943c49ea136479fa8bc9f45411322c54c62/src/sim/progression.test.ts), [tests/browser/progression.spec.ts](https://github.com/ErikBurdett/theandril-hearth-and-card/blob/841cd943c49ea136479fa8bc9f45411322c54c62/tests/browser/progression.spec.ts)
 
 - [x] **Completed — Protect the local ledger** (local-saves)
-  - Current: Immediate transaction saves, periodic movement checkpoints, a previous-save recovery copy, stale-tab detection and JSON import/export protect browser progress.
+  - Current: Immediate transaction saves, periodic movement checkpoints, a previous-save recovery copy, stale-tab detection and JSON import/export protect browser progress. Since 2026-12-06 a ledger this build cannot read is kept aside under its own key and offered for export, and a session that fails the save check never replaces a loadable ledger.
   - Completion boundary: Delivered: recovery, blocked storage/export and competing-tab scenarios. Browser saves are local to this site and device, with no cloud synchronization or adversarial inventory protection.
   - Evidence: [src/sim/local-save.test.ts](https://github.com/ErikBurdett/theandril-hearth-and-card/blob/841cd943c49ea136479fa8bc9f45411322c54c62/src/sim/local-save.test.ts), [tests/browser/release-demo.spec.ts](https://github.com/ErikBurdett/theandril-hearth-and-card/blob/841cd943c49ea136479fa8bc9f45411322c54c62/tests/browser/release-demo.spec.ts), [src/ui/App.tsx](https://github.com/ErikBurdett/theandril-hearth-and-card/blob/841cd943c49ea136479fa8bc9f45411322c54c62/src/ui/App.tsx)
 

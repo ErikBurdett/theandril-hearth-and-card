@@ -84,6 +84,14 @@ for (const [width, height] of reviewCases(
     const destination = page.getByLabel(`Destination for ${plain.name}`);
     await expect(destination).toHaveCount(2);
     await destination.nth(1).selectOption("405");
+    // Each planned arrow ends at its own attacker's destination.
+    const ends = () =>
+      page
+        .locator(".battle-connections path.planned")
+        .evaluateAll((paths) =>
+          paths.map((p) => p.getAttribute("d")!.split(" ").slice(-2).join()),
+        );
+    await expect.poll(async () => new Set(await ends()).size).toBe(2);
     await page.getByRole("button", { name: /Declare 2 attackers/ }).click();
     const combat = (await saved(page)).battle.combat as {
       uid: number;

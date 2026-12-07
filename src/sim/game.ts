@@ -266,6 +266,8 @@ export type Command =
   | { type: "claim-mission"; branch: Branch }
   | BattleCommand
   | { type: "leave-duel" };
+/** Outstanding wholesale deliveries the caravan book can hold. */
+export const MAX_ORDERS = 100;
 export const wholesale = (setId: string) =>
   setById[setId].release === 8 ? 34 : 32;
 /** The guest who lost the previous meeting opens the next one; otherwise the keeper opens. */
@@ -671,7 +673,8 @@ function executeCommand(state: Game, cmd: Command): Game {
       cmd.quantity > 20
     )
       throw Error("Order 1–20 boosters.");
-    if (s.orders.length >= 100) throw Error("The delivery ledger is full.");
+    if (s.orders.length >= MAX_ORDERS)
+      throw Error("The delivery ledger is full.");
     if (stockUsage(s) + cmd.quantity > stockCapacity(s))
       throw Error(
         "Sealed stock and incoming deliveries fill your shelves. Learn storage skills or expand the hall.",

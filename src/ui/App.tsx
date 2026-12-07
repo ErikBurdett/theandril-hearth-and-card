@@ -1,4 +1,9 @@
-import { readLocalSave, writeLocalSave, SaveConflict } from "../sim/local-save";
+import {
+  readLocalSave,
+  writeLocalSave,
+  SaveConflict,
+  UnsavableLedger,
+} from "../sim/local-save";
 import { Notifications } from "./Notifications";
 import { Progression } from "./Progression";
 import { AutoBattle } from "./AutoBattle";
@@ -98,7 +103,7 @@ export function App() {
     } catch (e) {
       setSaved(false);
       const message =
-        e instanceof SaveConflict
+        e instanceof SaveConflict || e instanceof UnsavableLedger
           ? e.message
           : "Browser storage is unavailable or full. Export your ledger now to keep your progress.";
       setSaveError(message);
@@ -301,7 +306,7 @@ export function App() {
     const blob = new Blob(
         [
           original
-            ? (initial.raw ?? JSON.stringify(game))
+            ? (initial.unreadable ?? JSON.stringify(game))
             : JSON.stringify(game, null, 2),
         ],
         {
@@ -366,7 +371,7 @@ export function App() {
             onAutoplay={startAuto}
             onVisit={visit}
             onMove={(destination) => send({ type: "walk", destination })}
-            blocked={tab !== "Tavern"}
+            blocked={tab !== "Tavern" || inspected !== null}
           />
           {game.battle &&
             tab === "Tavern" &&
@@ -527,7 +532,10 @@ export function App() {
                     Set histories
                   </button>
                   <span>
-                    {Object.values(game.collection).filter((n) => n > 0).length}{" "}
+                    {
+                      cards.filter((c) => (game.collection[c.id] ?? 0) > 0)
+                        .length
+                    }{" "}
                     stories ·{" "}
                     {Object.values(game.foils).reduce((n, v) => n + v, 0)} foils
                   </span>
@@ -876,7 +884,7 @@ export function App() {
                     <button onClick={() => exportSave()}>
                       <Download size={16} /> Export ledger
                     </button>
-                    {initial.blocked && initial.raw && (
+                    {initial.unreadable && (
                       <button onClick={() => exportSave(true)}>
                         Export unreadable original
                       </button>
