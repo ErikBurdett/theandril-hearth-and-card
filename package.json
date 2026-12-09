@@ -16,6 +16,7 @@
     "test:gameplay": "playwright test",
     "test:smoke": "playwright test --grep @smoke",
     "test:firefox": "scripts/test-firefox.sh",
+    "test:webkit": "scripts/test-webkit.sh",
     "test:screenshots": "UPDATE_DOC_SCREENSHOTS=1 playwright test",
     "deploy:pages": "scripts/deploy-pages.sh",
     "art:prepare": "tsx scripts/art.ts prepare",

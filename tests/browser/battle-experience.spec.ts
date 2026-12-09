@@ -31,7 +31,12 @@ async function restore(page: Page, g: Game) {
     .getByRole("button", { name: "Card table, duel table", exact: true })
     .click();
   const dismiss = page.getByRole("button", { name: "Dismiss notification" });
-  if (await dismiss.isVisible()) await dismiss.click();
+  // The import toast can close itself before the click lands; either way it
+  // must be gone, so a missed click falls back to asserting exactly that.
+  if (await dismiss.isVisible())
+    await dismiss
+      .click({ timeout: 2_000 })
+      .catch(() => expect(dismiss).toBeHidden());
 }
 const saved = (page: Page) =>
   page.evaluate(() => JSON.parse(localStorage.getItem("hearth-hollow-v1")!));
