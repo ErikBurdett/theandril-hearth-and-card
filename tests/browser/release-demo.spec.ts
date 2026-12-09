@@ -1,5 +1,6 @@
 import { docScreenshot, reviewCases } from "./screenshots";
 import { test, expect } from "@playwright/test";
+import { stationButtonName } from "../../src/ui/stations";
 import { createGame, applyCommand, SAVE_KEY } from "../../src/sim/game";
 import { presetDeck } from "../../src/sim/battle";
 
@@ -18,7 +19,9 @@ for (const width of reviewCases([360, 390, 1366], [360, 1366])) {
       "Duel table",
       "Chronicle",
     ]) {
-      await page.getByRole("button", { name: station, exact: true }).click();
+      await page
+        .getByRole("button", { name: stationButtonName(station), exact: true })
+        .click();
       const panel = page.getByRole("dialog", { name: station, exact: true });
       const close = panel.getByRole("button", { name: "Return to tavern" });
       await expect(panel.locator("h1")).toBeVisible();
@@ -95,10 +98,12 @@ test(
     await expect(notices.getByText(/The sign is turned/)).toBeVisible();
     await notices.getByRole("button", { name: "Mark all as read" }).click();
     await expect(notices.locator(".unread")).toHaveCount(0);
-    await docScreenshot(page, "mobile-notices.png");
+    await docScreenshot(page, "mobile-notices.png", { animations: "disabled" });
     await notices.getByRole("button", { name: "Close Tavern notices" }).click();
     await page.getByRole("button", { name: "Open tavern menu" }).click();
-    await docScreenshot(page, "mobile-station-menu.png");
+    await docScreenshot(page, "mobile-station-menu.png", {
+      animations: "disabled",
+    });
     await page.keyboard.press("Escape");
     await expect(
       page.getByRole("button", { name: "Open tavern menu" }),
@@ -111,7 +116,9 @@ test(
       "Duel table",
       "Chronicle",
     ]) {
-      await page.getByRole("button", { name: station, exact: true }).click();
+      await page
+        .getByRole("button", { name: stationButtonName(station), exact: true })
+        .click();
       const panel = page.locator(".game-panel");
       await expect(panel).toBeVisible();
       expect(
@@ -198,7 +205,9 @@ test("winning at the table teaches a new recipe and enables it after collection"
     { key: SAVE_KEY, game },
   );
   await page.goto("/");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await page.getByRole("button", { name: "End turn", exact: true }).click();
   await expect
     .poll(() =>
@@ -217,7 +226,7 @@ test("winning at the table teaches a new recipe and enables it after collection"
   ).toBeVisible();
   await page.getByRole("button", { name: "Close Tavern notices" }).click();
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("button", { name: /Build deck/ }).click();
   await expect(

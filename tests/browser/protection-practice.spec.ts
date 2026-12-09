@@ -22,7 +22,9 @@ for (const width of reviewCases([1366, 390], [390])) {
     );
     await page.goto("/");
     const openTable = () =>
-      page.getByRole("button", { name: "Duel table", exact: true }).click();
+      page
+        .getByRole("button", { name: "Card table, duel table", exact: true })
+        .click();
     await openTable();
     await expect(
       page.getByRole("button", {
@@ -77,7 +79,9 @@ for (const width of reviewCases([1366, 390], [390])) {
     );
     await expect(other).toContainText("2/3 · 0 damage");
 
-    await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Ledger, chronicle", exact: true })
+      .click();
     const downloading = page.waitForEvent("download");
     await page
       .getByRole("button", { name: "Export ledger", exact: true })

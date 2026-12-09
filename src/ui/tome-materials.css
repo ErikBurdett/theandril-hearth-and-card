@@ -465,3 +465,23 @@
     padding: 20px;
   }
 }
+/* Stock rows are parchment pages: their nested text takes the ink, not the
+   walnut theme's cream, which left set names and shelf prices unreadable. */
+.game-panel .product.paper-panel :is(h2, p, small, label) {
+  color: var(--tome-ink);
+}
+.game-panel .product.paper-panel :is(.eyebrow, small, .product-info > p) {
+  color: #5b4630;
+}
+.game-panel .product.paper-panel .product-controls input {
+  color: var(--tome-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+.game-panel .product.paper-panel p.stock-low {
+  color: #8a3418 !important;
+}
+/* The battle log's toggle keeps a 24px tap height at every width (WCAG 2.5.8). */
+.battle-log > summary {
+  line-height: 24px;
+}

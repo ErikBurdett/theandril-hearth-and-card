@@ -11,10 +11,13 @@ test("production project-path deployment loads the tavern, card art and material
   await page.goto("./");
   expect(failures).toEqual([]);
   await expect(
-    page.getByRole("button", { name: "Card collection", exact: true }),
+    page.getByRole("button", {
+      name: "Grimoire, card collection",
+      exact: true,
+    }),
   ).toBeVisible();
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   const art = page.locator(".card-grid img.full-card-art").first();
   await expect(art).toBeVisible();
@@ -70,6 +73,11 @@ test("production project-path deployment loads the tavern, card art and material
     expect(r.ok()).toBe(true);
     expect(r.headers()["content-type"]).toContain("image/webp");
   }
+  // Minified bundles drop license comments; the notices ship beside them.
+  const notices = await page.request.get("legal/THIRD_PARTY_LICENSES.txt");
+  expect(notices.ok()).toBe(true);
+  expect(notices.headers()["content-type"]).toContain("text/plain");
+  expect(await notices.text()).toContain("three.js authors");
   await docScreenshot(page, "pages-project-path.png");
   await page.getByRole("button", { name: "Return to tavern" }).click();
   await page.getByRole("button", { name: /Open the shop/ }).click();

@@ -14,7 +14,7 @@ test("all four folios expose their three cultures, source boundaries and reviewe
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: "Set histories", exact: true })
@@ -94,7 +94,7 @@ test("an old ledger can order a new folio, open it and retain its cards on a pho
   );
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await page
     .locator(".pack-set-row > button:first-child")
@@ -103,7 +103,9 @@ test("an old ledger can order a new folio, open it and retain its cards on a pho
   await expect(
     page.getByRole("button", { name: "Break the seal" }),
   ).toBeDisabled();
-  await page.getByRole("button", { name: "Stockroom", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Counter, stockroom", exact: true })
+    .click();
   await page.getByLabel("Restock quantity").selectOption("1");
   const product = page.locator(".product").filter({
     has: page.getByRole("heading", {
@@ -117,7 +119,7 @@ test("an old ledger can order a new folio, open it and retain its cards on a pho
   await expect(product).toContainText("1 in stock", { timeout: 16000 });
   await page.getByRole("button", { name: "Close shop", exact: true }).click();
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await page
     .locator(".pack-set-row > button:first-child")
@@ -136,7 +138,7 @@ test("an old ledger can order a new folio, open it and retain its cards on a pho
   });
   await page.reload();
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await expect(page.locator(".reveal-grid .full-art-card")).toHaveCount(14);
   const saved = await page.evaluate(
@@ -167,11 +169,13 @@ test("a collected folio recipe prepares through the grimoire and survives a duel
   );
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("button", { name: /Build deck/ }).click();
   await page.getByRole("button", { name: /^Leave Room for an Answer/ }).click();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await page
     .getByRole("button", { name: "Sit down & shuffle", exact: true })
     .click();
@@ -212,13 +216,15 @@ for (const recipe of reviewCases(
     );
     await page.goto("/");
     await page
-      .getByRole("button", { name: "Card collection", exact: true })
+      .getByRole("button", { name: "Grimoire, card collection", exact: true })
       .click();
     await page.getByRole("button", { name: /Build deck/ }).click();
     await page
       .getByRole("button", { name: new RegExp(`^${recipe.name}`) })
       .click();
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await page
       .getByRole("button", { name: "Sit down & shuffle", exact: true })
       .click();

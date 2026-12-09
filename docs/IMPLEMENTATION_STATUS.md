@@ -6,15 +6,41 @@ Published: `feat/the-unwritten-world` at `07b72a7` (pull request #94) to `gh-pag
 
 The publish gate ran the ordinary suite (57/57, 2.2 min at two workers). The Pages build completed. The deployment-path smoke passed 4/4 before publishing and the live smoke 4/4 after. The live index and two new paintings (cards 39 and 64) are byte-identical to the local build. Its save fixture is `published-07b72a7-save.json`. The provenance archives `art-unwritten-world-v1`, `art-tellings-guests-v1`, `art-faction-guests-v1`, `art-guests-v1` and `art-culture-guests-v1` are built but not published; that release step waits for the owner.
 
+## The 1.0 scope made measurable, and its gaps closed · December 9, 2026
+
+**Not published.** This branch (pull request #96) passed the whole publish gate: the deployment-path build and its smoke (4/4) and the ordinary suite. But the deploy to `gh-pages` was refused by the auto-mode classifier on December 9, so the live site still serves `07b72a7`, without these fixes and without the third-party license notices. Merging #96 and publishing wait for the owner.
+
+No card, recipe, rule or save format changed. [`docs/RELEASE_SCOPE.md`](RELEASE_SCOPE.md) is rewritten and stays **proposed** until the owner accepts it. The content is frozen at fourteen volumes, 30 recipes and 43 guests, so later volumes become expansions rather than moving the target. Every required system now has a measurable acceptance line and names the instrument that measures it. Four rows are new: balance, accessibility, compatibility and "about this build". English only and no telemetry are recorded as decisions. The eight actions only the owner can take are listed together. Checking the build against the revision found gaps, all now closed ([gap review](RELEASE_ACCEPTANCE.md#december-9-gap-review)):
+
+- **Unreadable stockroom.** On the stockroom's parchment rows, set names, prices, stock counts and labels inherited the dark theme's pale ink, at about 1.04:1 contrast. The committed `inventory-ledger.png` shows it. They now use the tome ink.
+- **Accessibility audit.** The new `scripts/accessibility.ts` runs axe-core's WCAG 2.2 A/AA rules on thirteen screens at 1366 px and 390 px. axe judges contrast only for text in view and skips text a scrolling panel clips, so the audit also walks every scrolling panel a screenful at a time (349 stops). Beyond the stockroom it found:
+  - Accessible names that did not begin with the visible label. The dock's "Grimoire" button was named "Card collection"; it is now "Grimoire, card collection". The save and level chips, customer labels and the battle window had the same fault.
+  - Phone customer labels under 24 px.
+  - Below the fold, which axe alone had skipped: the Chronicle's four milestone titles in dark ink on dark cards (1.02:1; the committed `keeper-journal.png` showed blank bands where the titles belong), and the materials note in all twenty-four faction folios (1.6:1).
+
+  It now reports 0 violations (`docs/reports/accessibility.json`). The station names live in `src/ui/stations.ts`, and the browser specs use them.
+
+- **About this build.**
+  - The Chronicle names the build's commit and date and links to problem reports.
+  - It also carries a privacy note (no accounts, purchases or tracking) and discloses that the paintings were generated with AI tools and reviewed.
+  - The build emits the code, artwork and third-party license texts under `legal/`. The site had shipped React's and three.js's code without their notices.
+  - The page description now gives the real card count, and a test checks it.
+- **First play back under budget.** With fourteen volumes, first play had grown to 1.56 MiB, over the proposed 1.5 MiB budget. The cause was the second sprite atlas page (480 KB, 29 guests), which loaded at startup. It now loads when one of its guests walks in. First play is 1.10 MiB, 2.5 s on fast 3G and 9.1 s on slow 3G, with 60 fps and no long frame over a 60 s duel (`docs/reports/performance.json`).
+- **WebKit.** `npm run test:webkit` runs the scenarios in Playwright's WebKit build inside Playwright's Ubuntu container, since the Arch host lacks WebKit's libraries. Its first run found a toast race in three specs, now fixed. The full run on this branch: 52 pass and 5 skip (Chromium-only drag and touch automation). WebGL runs there, so the tavern scene is covered too. Firefox: 46 pass, 11 skip.
+- **The crown sink.** `scripts/economy.ts` gains a collecting keeper, who buys packs with anything above a 300-crown reserve. Through 120 in-game days (about 6.4 hours of open shop) it spends 99.7% of revenue and ends with 1,064 of 1,120 playsets and no complete set. The October known issue holds only for a keeper who never buys packs. Daily restockers lose under 1% of sales to empty shelves, and the largest ledger is 47 KiB.
+- **Balance.** The two-seed round robin had two recipes outside the proposed 30–70% band: The Last Lantern at 71.6% as the keeper's and A Door Freely Opened at 26.7% as a rival. It was re-run at ten seeds per ordered pairing: 17,400 duels, 580 games per recipe on each side, about ±4 points. Those read 65.0% and 30.9%. Every recipe now sits between 30.9% and 69.8% from both seats, the keeper wins 50.8%, the opening seat wins 52.1%, and there are no draws or unfinished duels. No recipe was tuned. `docs/reports/balance-round-robin.json` now holds the ten-seed run, which took 19 minutes.
+
+Validation: 194 unit/content/art tests across 31 files, formatting, roadmap and type checks, the production build, the smoke tests (6/6), the ordinary Chromium suite (57/57, 2.3 min at two workers), the review run (67/67, every refreshed screenshot inspected; two were captured mid-animation and now disable animations), WebKit (52 pass, 5 skip) and Firefox (46 pass, 11 skip), the accessibility audit (`--check`, 0 findings), the performance budget (`--check`, met) and the ten-seed round robin. The public development overview's next-chapter list and dispatches were also stale: they named October's completed duel work as upcoming and stopped at September 13. They now lead with the open release checks and the December changes.
+
 ## The Unwritten World, release 14 · December 9, 2026
 
-A fourteenth 80-card volume goes back before RR 1, to Book chapter I, *The Unwritten World*, the only chapter no set had used. Its Ember/Grave cards follow the three tellings of the beginning (the mountain Kiln, the river-plain First Bargain and the coasts' Drowned Star) and the things Ilthen calls attested: raw standing stones, the bone terraces, the deep-folk and fen-courts, giants far off and the dead. The tellings stay tellings, so cards show people telling, singing and carving them and never the world being made. Every card has its own reviewed painting. The set adds no rule, keyword, trigger or save schema; it uses the existing Doommarked, Mourning, Daunt, Overrun and hill-fire tools, with an executable test of the line they form. The catalogue is now **14 sets × 80 = 1,120 cards**, with **30 prepared recipes** and **forty-three guests**. Design, lore boundaries and the TypeSafe gate are recorded in [THE_UNWRITTEN_WORLD.md](THE_UNWRITTEN_WORLD.md).
+A fourteenth 80-card volume goes back before RR 1, to Book chapter I, _The Unwritten World_, the only chapter no set had used. Its Ember/Grave cards follow the three tellings of the beginning (the mountain Kiln, the river-plain First Bargain and the coasts' Drowned Star) and the things Ilthen calls attested: raw standing stones, the bone terraces, the deep-folk and fen-courts, giants far off and the dead. The tellings stay tellings, so cards show people telling, singing and carving them and never the world being made. Every card has its own reviewed painting. The set adds no rule, keyword, trigger or save schema; it uses the existing Doommarked, Mourning, Daunt, Overrun and hill-fire tools, with an executable test of the line they form. The catalogue is now **14 sets × 80 = 1,120 cards**, with **30 prepared recipes** and **forty-three guests**. Design, lore boundaries and the TypeSafe gate are recorded in [THE_UNWRITTEN_WORLD.md](THE_UNWRITTEN_WORLD.md).
 
 Two ordinary-card recipes, **Owed to the Dead** and **Where the Giants Walk**, are collectable with owned copies. Two new guests pilot them: Rhosa Turfwright, an Ashen Compact barrow-turf cutter (recursive), and Ulla Seamfast, an Iron Covenant valley kiln-firer (aggressive). Both are Hearth & Card additions in RR 2447, not characters from the lore, and each has a reviewed walking sprite. In the re-run 30-recipe round robin (3,480 duels, no draws or unfinished games), Owed to the Dead reads 55.2% as the keeper's and 56.9% as a rival, and Where the Giants Walk 43.1% and 50.9%. The field runs 33.6–71.6% and 26.7–68.1%. Both new recipes lose every game to the evasive Skyborne pilots of Paper & Flame and Reedwater Revel, the counterplay the set expects. Owed to the Dead was tuned down from 64% and 61% before its guest was seated. The set diagnostic gives 29 and 18 wins of 72, against The Quiet's 27 and 20.
 
 Adding recipes changes every pairing's seed, and the matrix moved with it. Over the unchanged pairings the keeper reads 49.9% (52.2% before), and single recipes moved by up to 21 points. No rule changed. 180 fixed-seed duels replay identically, action for action, on this branch and the previous commit. Leave Room for an Answer, the widest move, reads 46.6% with six seeds per pairing on the previous commit and 39.2% on this branch, so a single recipe's two-seed figure carries about ten points of noise. Earlier passes compared before and after on the same seeds and still stand. The next-three matrix reads keeper 51.8%. Full figures are in [THE_UNWRITTEN_WORLD.md](THE_UNWRITTEN_WORLD.md#balance-diagnostic).
 
-All 80 card texts passed TypeSafe with no blocking flag before any art was commissioned. Adding the set changed some existing names' similarity shortlists, so nine Quiet cards were judged again under `jev-1.14.0`. One, *For the Habit of the Thing* (the-quiet.21), now carries a `review:not-concrete` flag (paintability 1.47, just under the 1.5 line; 1.54 before). That flag asks for a person's look, not a block. Its painting is approved and unchanged. Three non-authored cards' judgments (iron-covenant.70, saltwind.70, deepfen.70) still report stale in `check`; that predates this set and no test reads them.
+All 80 card texts passed TypeSafe with no blocking flag before any art was commissioned. Adding the set changed some existing names' similarity shortlists, so nine Quiet cards were judged again under `jev-1.14.0`. One, _For the Habit of the Thing_ (the-quiet.21), now carries a `review:not-concrete` flag (paintability 1.47, just under the 1.5 line; 1.54 before). That flag asks for a person's look, not a block. Its painting is approved and unchanged. Three non-authored cards' judgments (iron-covenant.70, saltwind.70, deepfen.70) still report stale in `check`; that predates this set and no test reads them.
 
 Art coverage is **1,120/1,120 approved**. The 80 paintings come from the Codex CLI's built-in image generator, one exact brief per card. They were reviewed on seven contact sheets, with doubtful figures at 2×, and approved by exact hash. Two first generations were rejected and kept: card 39 painted an open book and a drawn family tree into a set where nothing is written yet, and card 58 painted a raider dissolving under a spell. Both were replaced from override prompts that match their card text ([art record](art/WORKFLOW.md#the-unwritten-world-december-9)). The provenance archives `art-unwritten-world-v1` (413 files, SHA-256 `de8cb00f…44d8`) and `art-tellings-guests-v1` (22 files, `826b775b…a231`) are built reproducibly but not published; like the earlier guest archives, that step waits for the owner.
 
@@ -28,13 +54,13 @@ Five factions in the faction bible had cards in the folios but no guest at the t
 
 Each new guest is a second pilot for a recipe carrying their faction's cards, with a personality that recipe's first pilot does not use. Each was measured from the rival's seat against all twenty-seven other recipes in the keeper's autoplay, two seeds per ordered pairing from both seats, on the round robin's seeds, with balance pass 6 in place:
 
-| Guest | Role | Recipe | Personality | Rival wins | First pilot |
-|---|---|---|---|---|---|
-| Marit Drywell | Sepulchral Synod caravan carter | Witnesses at Dusk | Recursive | 47.2% (51 of 108) | Mara, reactive 61.1% |
-| Ilvanne Rainholt | Mire Court season herald | The Returning Grove | Defensive | 51.9% (56 of 108) | Lethiel, recursive 55.6% |
-| Ellet Underleaf | Morrow Spore seed-shelf keeper | Root & Cinder | Recursive | 49.1% (53 of 108) | Adra, aggressive 39.8% |
-| Wenna Leadline | Saltwind Remnant sounding hand | Paper & Flame | Defensive | 62.0% (67 of 108) | Daven, evasive 50.9% |
-| Stellan Plumbline | Wardhall Remnant brace-wright | Letters of Restraint | Defensive | 55.6% (60 of 108) | Ysra, reactive 33.3% |
+| Guest             | Role                            | Recipe               | Personality | Rival wins        | First pilot              |
+| ----------------- | ------------------------------- | -------------------- | ----------- | ----------------- | ------------------------ |
+| Marit Drywell     | Sepulchral Synod caravan carter | Witnesses at Dusk    | Recursive   | 47.2% (51 of 108) | Mara, reactive 61.1%     |
+| Ilvanne Rainholt  | Mire Court season herald        | The Returning Grove  | Defensive   | 51.9% (56 of 108) | Lethiel, recursive 55.6% |
+| Ellet Underleaf   | Morrow Spore seed-shelf keeper  | Root & Cinder        | Recursive   | 49.1% (53 of 108) | Adra, aggressive 39.8%   |
+| Wenna Leadline    | Saltwind Remnant sounding hand  | Paper & Flame        | Defensive   | 62.0% (67 of 108) | Daven, evasive 50.9%     |
+| Stellan Plumbline | Wardhall Remnant brace-wright   | Letters of Restraint | Defensive   | 55.6% (60 of 108) | Ysra, reactive 33.3%     |
 
 Stellan Plumbline was drafted as a steady pilot and read 29.6%, below every recipe's rival figure; as a defensive pilot, which suits the Wardhall's defensive engineering as well, he reads 55.6%. Like Hollis Lockeleven before pass 6, that gap suggests Letters of Restraint's low rival figure comes partly from its reactive first pilot. The defensive Paper & Flame and recursive Root & Cinder pilots are stronger than the originals, and the recursive Witnesses at Dusk pilot is weaker. These are fixed-seed autoplay diagnostics, not human balance.
 
@@ -56,14 +82,14 @@ Six present-day cultures in the faction bible had cards in the folios but no gue
 
 Every recipe already had a guest, so each new guest is a second pilot for a recipe their culture's cards appear in (Rimehorn's three cards are in no recipe, so its steward plays Rekindled Fellowship), with a personality that recipe's first pilot does not use. The balance matrix still reads each recipe through its first pilot, so its figures do not change. `scripts/balance.ts` gains `BALANCE_PILOT` to seat a second pilot and `BALANCE_OPENINGS=0` to skip the opening-hand sample. Each new pilot was measured from the rival's seat against all twenty-seven other recipes in the keeper's autoplay, two seeds per ordered pairing from both seats, on the same seeds as the round robin's column for that recipe, with balance passes 4 and 5 in place:
 
-| Guest | Role | Recipe | Personality | Rival wins | First pilot |
-|---|---|---|---|---|---|
-| Hollis Lockeleven | Red Sluice gate-crew foreman | Keep the Common Works | Defensive | 48.1% (52 of 108) | Tamsin, evasive 32.4% |
-| Renna Vinewell | Vesper Court provision clerk | A Service Freely Given | Hero-minded | 42.6% (46 of 108) | Corra, recursive 41.7% |
-| Ione Gapwright | Margin Observance copyist | Leave Room for an Answer | Recursive | 45.4% (49 of 108) | Cassia, reactive 41.7% |
-| Tavi Coldledge | Cairnwing Concord lift-port loader | Many Roads Together | Aggressive | 38.0% (41 of 108) | Hadda, reactive 46.3% |
-| Neva Longhalter | Sable Steppe tack mender | Candles Against the Rain | Aggressive | 49.1% (53 of 108) | Mira, evasive 63.9% |
-| Eska Drifthold | Rimehorn shelter steward | Rekindled Fellowship | Steady | 56.5% (61 of 108) | Tora, defensive 46.3% |
+| Guest             | Role                               | Recipe                   | Personality | Rival wins        | First pilot            |
+| ----------------- | ---------------------------------- | ------------------------ | ----------- | ----------------- | ---------------------- |
+| Hollis Lockeleven | Red Sluice gate-crew foreman       | Keep the Common Works    | Defensive   | 48.1% (52 of 108) | Tamsin, evasive 32.4%  |
+| Renna Vinewell    | Vesper Court provision clerk       | A Service Freely Given   | Hero-minded | 42.6% (46 of 108) | Corra, recursive 41.7% |
+| Ione Gapwright    | Margin Observance copyist          | Leave Room for an Answer | Recursive   | 45.4% (49 of 108) | Cassia, reactive 41.7% |
+| Tavi Coldledge    | Cairnwing Concord lift-port loader | Many Roads Together      | Aggressive  | 38.0% (41 of 108) | Hadda, reactive 46.3%  |
+| Neva Longhalter   | Sable Steppe tack mender           | Candles Against the Rain | Aggressive  | 49.1% (53 of 108) | Mira, evasive 63.9%    |
+| Eska Drifthold    | Rimehorn shelter steward           | Rekindled Fellowship     | Steady      | 56.5% (61 of 108) | Tora, defensive 46.3%  |
 
 Same cards, different habits. The defensive pilot gets far more from Keep the Common Works than the evasive style its own composition suggests, so that recipe's low matrix figures reflect its pilot's style as well as its list. The aggressive pilots of Many Roads Together and Candles Against the Rain are weaker than the originals, and the steady Fellowship steward is stronger. All six fall inside the range the first thirty guests already span. These are fixed-seed autoplay diagnostics, not human balance.
 
@@ -81,18 +107,18 @@ Cinder March Vanguard and The Kiln Wakes, the two weakest recipes in the round r
 
 Ten recipes had no one to play them at the table: the four Living Cultures folios' prepared decks and The Quiet's two. Ten new guests now pilot them, so all twenty-eight recipes have a rival and the roster grows from twenty to thirty. They are Hearth & Card additions in RR 2447, not characters from the lore. Their cultures, colors and anatomy follow the faction bible (brinefolk walk on two legs with small neck fins; the Underhush tally keeper is a compact, furred burrowfolk, not deepfolk; the Manytrack ring speaker is a horned speaking person). Their names are new and avoid the bible's proposed seed characters. Ansel Barleyhook's family story about the Quiet is told as family belief, not fact.
 
-| Guest | Role | Recipe | Personality |
-|---|---|---|---|
-| Tamsin Lidwater | Cistern Assembly measure reader | Keep the Common Works | Evasive |
-| Ulema Tidering | Brine Choir shore delegate | A Fellowship Maintained | Reactive |
-| Corra Paidclear | Unsealed Companies quartermaster | A Service Freely Given | Recursive |
-| Tessaly Openward | Lantern Hospice attendant | A Door Freely Opened | Steady |
-| Wemm Stillbead | Underhush Exchange tally keeper | Room at Every Threshold | Steady |
-| Hadda Crosscord | Manytrack Moot ring speaker | Many Roads Together | Reactive |
-| Cassia Threadweight | Velvet Meridian night observer | Leave Room for an Answer | Reactive |
-| Wessa Seedjar | Emberwake seed keeper | An Answer in Practice | Aggressive |
-| Ansel Barleyhook | Sallow granary steward | Keep the Near Fields | Aggressive |
-| Kesta Flintride | Cinder March signal rider | Beacon to Beacon | Aggressive |
+| Guest               | Role                             | Recipe                   | Personality |
+| ------------------- | -------------------------------- | ------------------------ | ----------- |
+| Tamsin Lidwater     | Cistern Assembly measure reader  | Keep the Common Works    | Evasive     |
+| Ulema Tidering      | Brine Choir shore delegate       | A Fellowship Maintained  | Reactive    |
+| Corra Paidclear     | Unsealed Companies quartermaster | A Service Freely Given   | Recursive   |
+| Tessaly Openward    | Lantern Hospice attendant        | A Door Freely Opened     | Steady      |
+| Wemm Stillbead      | Underhush Exchange tally keeper  | Room at Every Threshold  | Steady      |
+| Hadda Crosscord     | Manytrack Moot ring speaker      | Many Roads Together      | Reactive    |
+| Cassia Threadweight | Velvet Meridian night observer   | Leave Room for an Answer | Reactive    |
+| Wessa Seedjar       | Emberwake seed keeper            | An Answer in Practice    | Aggressive  |
+| Ansel Barleyhook    | Sallow granary steward           | Keep the Near Fields     | Aggressive  |
+| Kesta Flintride     | Cinder March signal rider        | Beacon to Beacon         | Aggressive  |
 
 Each personality is the style the deck's own composition already suggested, so the balance matrix pilots all ten recipes exactly as before. Each guest has a greeting, four rivalry lines and a manner line that names what their deck actually does. Their recipes stay collection recipes, so beating them teaches nothing new; ownership still gates preparation. The opponent list is grouped by personality so thirty names stay findable.
 

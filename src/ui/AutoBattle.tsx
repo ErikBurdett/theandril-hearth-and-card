@@ -77,6 +77,16 @@ export function AutoBattle({
       </span>
     );
   }
+  const status =
+    b.result !== "playing"
+      ? b.result === "won"
+        ? "Victory"
+        : b.result === "drawn"
+          ? "Draw"
+          : "Defeat"
+      : b.autoplay
+        ? "Autoplay"
+        : "Paused";
   return (
     <aside
       ref={box}
@@ -87,7 +97,7 @@ export function AutoBattle({
       <header>
         <button
           className="mini-drag"
-          aria-label="Move battle window"
+          aria-label={`Erilian’s table ${status}, move battle window`}
           title="Drag to move; arrow keys also move the window"
           onKeyDown={(e) => {
             const delta: Record<string, [number, number]> = {
@@ -122,80 +132,74 @@ export function AutoBattle({
           onPointerUp={() => (drag.current = null)}
           onPointerCancel={() => (drag.current = null)}
         >
-          ⠿ Erilian’s table{" "}
-          <small>
-            {b.result !== "playing"
-              ? b.result === "won"
-                ? "Victory"
-                : b.result === "drawn"
-                  ? "Draw"
-                  : "Defeat"
-              : b.autoplay
-                ? "Autoplay"
-                : "Paused"}
-          </small>
+          ⠿ Erilian’s table <small>{status}</small>
         </button>
         <button onClick={onClose} aria-label="Close battle watch window">
           ×
         </button>
       </header>
-      <button
-        className="mini-battlefield"
-        onClick={onOpen}
-        aria-label="Open battle and take control"
-      >
-        <div className="mini-side">
-          <strong>
-            {b.opponent.split(" · ")[0]} · ♥ {b.enemy.hp}
-          </strong>
-          <div
-            className="mini-hidden-hand"
-            aria-label={`Opponent hand: ${b.enemy.hand.length} hidden cards`}
-          >
-            {Array.from({ length: b.enemy.hand.length }, (_, i) => (
-              <i key={i}>✦</i>
-            ))}
+      {/* The board is ordinary content; a transparent button laid over it
+          opens the table, so the button's name need not list every card. */}
+      <div className="mini-battlefield">
+        <div className="mini-board">
+          <button
+            className="mini-open"
+            onClick={onOpen}
+            aria-label="Open battle and take control"
+          />
+          <div className="mini-side">
+            <strong>
+              {b.opponent.split(" · ")[0]} · ♥ {b.enemy.hp}
+            </strong>
+            <div
+              className="mini-hidden-hand"
+              aria-label={`Opponent hand: ${b.enemy.hand.length} hidden cards`}
+            >
+              {Array.from({ length: b.enemy.hand.length }, (_, i) => (
+                <i key={i}>✦</i>
+              ))}
+            </div>
+            <div className="mini-row">
+              {b.enemy.board
+                .filter((p) => !isResource(cardById[p.cardId]))
+                .map((p) => face(p.cardId, String(p.uid), p, "enemy"))}
+            </div>
+            <div className="mini-row mini-resources">
+              {b.enemy.board
+                .filter((p) => isResource(cardById[p.cardId]))
+                .map((p) => face(p.cardId, String(p.uid), p, "enemy"))}
+            </div>
           </div>
-          <div className="mini-row">
-            {b.enemy.board
-              .filter((p) => !isResource(cardById[p.cardId]))
-              .map((p) => face(p.cardId, String(p.uid), p, "enemy"))}
+          <div className="mini-stack">
+            Turn {b.turn} · {b.active === "player" ? "Erilian" : "Guest"}
+            {b.stack.map((s) =>
+              s.trigger ? (
+                <span className="mini-card" key={s.uid} title={triggerLabel(s)}>
+                  {triggerLabel(s)} · trigger
+                </span>
+              ) : (
+                face(s.cardId, String(s.uid))
+              ),
+            )}
           </div>
-          <div className="mini-row mini-resources">
-            {b.enemy.board
-              .filter((p) => isResource(cardById[p.cardId]))
-              .map((p) => face(p.cardId, String(p.uid), p, "enemy"))}
+          <div className="mini-side">
+            <strong>Erilian · ♥ {b.player.hp}</strong>
+            <div className="mini-row">
+              {b.player.board
+                .filter((p) => !isResource(cardById[p.cardId]))
+                .map((p) => face(p.cardId, String(p.uid), p))}
+            </div>
+            <div className="mini-row mini-resources">
+              {b.player.board
+                .filter((p) => isResource(cardById[p.cardId]))
+                .map((p) => face(p.cardId, String(p.uid), p))}
+            </div>
+            <div className="mini-row mini-hand">
+              {b.player.hand.map((id, i) => face(id, String(i)))}
+            </div>
           </div>
         </div>
-        <div className="mini-stack">
-          Turn {b.turn} · {b.active === "player" ? "Erilian" : "Guest"}
-          {b.stack.map((s) =>
-            s.trigger ? (
-              <span className="mini-card" key={s.uid} title={triggerLabel(s)}>
-                {triggerLabel(s)} · trigger
-              </span>
-            ) : (
-              face(s.cardId, String(s.uid))
-            ),
-          )}
-        </div>
-        <div className="mini-side">
-          <strong>Erilian · ♥ {b.player.hp}</strong>
-          <div className="mini-row">
-            {b.player.board
-              .filter((p) => !isResource(cardById[p.cardId]))
-              .map((p) => face(p.cardId, String(p.uid), p))}
-          </div>
-          <div className="mini-row mini-resources">
-            {b.player.board
-              .filter((p) => isResource(cardById[p.cardId]))
-              .map((p) => face(p.cardId, String(p.uid), p))}
-          </div>
-          <div className="mini-row mini-hand">
-            {b.player.hand.map((id, i) => face(id, String(i)))}
-          </div>
-        </div>
-      </button>
+      </div>
       <p className="mini-log" aria-live="polite">
         {tableWords(b.log[0] ?? "Shuffling by the hearth…")}
       </p>

@@ -1,8 +1,9 @@
-import { spawn } from "node:child_process";
+import { startPreview } from "./preview-server";
 import { readFileSync } from "node:fs";
 import { writeFile, mkdir } from "node:fs/promises";
 import { chromium, type Page, type CDPSession } from "@playwright/test";
 import { sets } from "../src/content/catalog";
+import { stationButtonName } from "../src/ui/stations";
 
 // Browser-emulated delivery and session measurements against the production
 // build. Chromium runs headless with SwiftShader software GL, so frame numbers
@@ -27,20 +28,7 @@ const networks = {
   "slow-3g": { latency: 400, downloadKbps: 400, uploadKbps: 400 },
 } as const;
 
-const server = spawn(
-  "npx",
-  [
-    "vite",
-    "preview",
-    "--host",
-    "127.0.0.1",
-    "--port",
-    String(PORT),
-    "--base",
-    BASE,
-  ],
-  { stdio: "ignore" },
-);
+const server = startPreview(PORT, BASE);
 async function ready() {
   for (let i = 0; i < 100; i++) {
     try {
@@ -128,11 +116,17 @@ try {
       const started = Date.now();
       await s.page.goto(URL);
       await s.page
-        .getByRole("button", { name: "Duel table", exact: true })
+        .getByRole("button", {
+          name: stationButtonName("Duel table"),
+          exact: true,
+        })
         .waitFor({ state: "visible" });
       const interactive = Date.now() - started;
       await s.page
-        .getByRole("button", { name: "Duel table", exact: true })
+        .getByRole("button", {
+          name: stationButtonName("Duel table"),
+          exact: true,
+        })
         .click();
       await s.page.getByRole("dialog", { name: "Duel table" }).waitFor();
       const tableOpen = Date.now() - started;
@@ -164,7 +158,10 @@ try {
     const s = await session(network);
     await s.page.goto(URL);
     await s.page
-      .getByRole("button", { name: "Card collection", exact: true })
+      .getByRole("button", {
+        name: stationButtonName("Card collection"),
+        exact: true,
+      })
       .click();
     await s.page
       .getByRole("button", { name: "Set histories", exact: true })
@@ -203,7 +200,10 @@ try {
     const s = await session("unthrottled");
     await s.page.goto(URL);
     await s.page
-      .getByRole("button", { name: "Card collection", exact: true })
+      .getByRole("button", {
+        name: stationButtonName("Card collection"),
+        exact: true,
+      })
       .click();
     // Show the whole catalogue, owned or not: thirteen pages of eighty paintings.
     await s.page.getByLabel("Owned only").uncheck();
@@ -236,7 +236,9 @@ try {
   const SECONDS = Number(process.env.PERF_DUEL_SECONDS ?? 60);
   const s = await session("unthrottled");
   await s.page.goto(URL);
-  await s.page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await s.page
+    .getByRole("button", { name: stationButtonName("Duel table"), exact: true })
+    .click();
   const start = await memory(s.page);
   await s.page.getByRole("button", { name: "Shuffle & autoplay" }).click();
   // Passed as source text: tsx's keepNames helper is not defined inside the page.
@@ -329,5 +331,5 @@ try {
   } else console.log("Performance budget met.");
 } finally {
   await browser.close().catch(() => undefined);
-  server.kill();
+  server.stop();
 }

@@ -129,6 +129,11 @@
 .faction-folio .uncertain-record {
   color: #665039 !important;
 }
+/* The materials note sits on parchment, not the dark panel its bare <small> inherits from. */
+.faction-folio .faction-entry > small {
+  display: block;
+  color: #5b4630;
+}
 .faction-card-links {
   display: flex;
   gap: 6px;

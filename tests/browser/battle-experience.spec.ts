@@ -19,15 +19,24 @@ const perm = (cardId: string, uid: number): Permanent => ({
 });
 async function restore(page: Page, g: Game) {
   await page.goto("/");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "interaction.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(g)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const dismiss = page.getByRole("button", { name: "Dismiss notification" });
-  if (await dismiss.isVisible()) await dismiss.click();
+  // The import toast can close itself before the click lands; either way it
+  // must be gone, so a missed click falls back to asserting exactly that.
+  if (await dismiss.isVisible())
+    await dismiss
+      .click({ timeout: 2_000 })
+      .catch(() => expect(dismiss).toBeHidden());
 }
 const saved = (page: Page) =>
   page.evaluate(() => JSON.parse(localStorage.getItem("hearth-hollow-v1")!));
@@ -219,7 +228,9 @@ test("compact battle keeps the hand separate from actions and persists full cont
     "Full control",
   );
   await page.reload();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(page.locator(".battle-status-strip")).toContainText(
     "Full control",
   );

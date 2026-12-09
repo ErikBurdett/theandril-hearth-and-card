@@ -14,7 +14,7 @@ test("The Quiet reads as a Book chapter VII volume with its cover painting and a
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: "Set histories", exact: true })
@@ -103,7 +103,7 @@ for (const volume of reviewCases([quietSet, unwrittenSet], [unwrittenSet]))
   }) => {
     await page.goto("/");
     await page
-      .getByRole("button", { name: "Card collection", exact: true })
+      .getByRole("button", { name: "Grimoire, card collection", exact: true })
       .click();
     await page.getByLabel("Filter expansion").selectOption(volume.id);
     // A new ledger owns none of the set; show the whole catalog page.
@@ -147,7 +147,7 @@ test("The Unwritten World reads as a Book chapter I volume whose tellings stay b
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: "Set histories", exact: true })
@@ -191,7 +191,9 @@ test("an older ledger gains an empty Quiet shelf, orders a pack and keeps its ca
     { key: SAVE_KEY, save: oldSave },
   );
   await page.goto("/");
-  await page.getByRole("button", { name: "Stockroom", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Counter, stockroom", exact: true })
+    .click();
   await page.getByLabel("Restock quantity").selectOption("1");
   const product = page.locator(".product").filter({
     has: page.getByRole("heading", { name: quietSet.name, exact: true }),
@@ -209,7 +211,7 @@ test("an older ledger gains an empty Quiet shelf, orders a pack and keeps its ca
   await expect(product).toContainText("1 in stock", { timeout: 16000 });
   await page.getByRole("button", { name: "Close shop", exact: true }).click();
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await page
     .locator(".pack-set-row > button:first-child")

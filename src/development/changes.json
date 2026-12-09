@@ -1,5 +1,117 @@
 [
   {
+    "sha": "2c7b2bf9e9a05d2267eb7879488ef93c58cb53b2",
+    "date": "2026-12-09T15:28:58-06:00",
+    "subject": "Make the proposed 1.0 scope measurable, and record the gap review it prompted",
+    "body": "docs/RELEASE_SCOPE.md (still proposed; acceptance is the owner's):\n- freezes the content at fourteen volumes, 30 recipes and 43 guests,\n  so later volumes become expansions instead of moving the target;\n- gives every required system a measurable acceptance line and the\n  instrument that measures it: a 30-70% balance band from both seats at\n  ten seeds per pairing, an empty-shelf miss rate and a collector who\n  still spends through 120 days, a 100 KiB save ceiling, the delivery\n  budget, a zero-violation accessibility audit;\n- adds four rows (balance, accessibility, compatibility with named\n  supported browsers, about this build), records English only and no\n  telemetry, and lists the eight actions only the owner can take.\n\ndocs/RELEASE_ACCEPTANCE.md gains a dated December 9 gap review (each gap,\nhow it was found and how it was resolved), Accessibility and About rows,\n2026-12-09 evidence on the balance, shop, compatibility, performance,\nsaves, content and delivery rows, and restated known issues (no phones,\nreal Safari, screen reader or listening review; the archives).\n\nThe roadmap adds an `accessibility` item and updates balance,\ndevice-coverage, delivery-performance, release-scope and\nrelease-acceptance; README, TESTING, PERFORMANCE, RELEASE_READINESS and\nIMPLEMENTATION_STATUS follow, with the suite counts corrected (57\nordinary, 67 review) and `test:webkit` documented.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 10,
+    "areas": [
+      "README.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/PERFORMANCE.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/RELEASE_SCOPE.md"
+    ]
+  },
+  {
+    "sha": "297439f1d5b968e6bc35a7edb52634ab9a257f55",
+    "date": "2026-12-09T15:28:21-06:00",
+    "subject": "Refresh the review screenshots, and capture dialogs after they open",
+    "body": "The review run (67/67, 2.7 min at two workers) refreshed 97 of the\nreviewed images; several had not been retaken since September, so most\nchanges are accumulated layout work. The refresh shows the stockroom\nrows, Chronicle milestone titles and folio notes readable again, and the\nnew dock names.\n\nTwo images were captured mid-animation: the phone menu and notices\nright after their 160 ms tome-unfold fade began, and the phone faction\nfolio while the panel replayed its opening after the viewport change.\nThose three captures now disable animations.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 99,
+    "areas": ["docs/screenshots", "tests/browser"]
+  },
+  {
+    "sha": "ab46f482359da470839f4aac44a63ea5abc2d6a5",
+    "date": "2026-12-09T15:28:17-06:00",
+    "subject": "Lead the development overview with the open 1.0 checks and December's changes",
+    "body": "The public overview's \"next chapter\" still named deeper combat rules and\nrival strategies as upcoming, both completed in October, and listed the\nfirst three \"next\" items whatever their status; its dispatches stopped\nat September 13 and said twenty-six recipes. It now leads with the open\nrelease checks (scope, acceptance, devices first), says what proof is\nleft, and carries four December dispatches: the measurable scope, The\nUnwritten World, the faction guests and the balance passes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 1,
+    "areas": ["src/development"]
+  },
+  {
+    "sha": "e3aa859a21b9e18f6d37f34618217a6c0ec68361",
+    "date": "2026-12-09T15:28:17-06:00",
+    "subject": "Re-measure the round robin at ten seeds per pairing: every recipe sits within 30-70%",
+    "body": "The two-seed round robin (116 games per recipe on each side) put The\nLast Lantern at 71.6% as the keeper's and A Door Freely Opened at 26.7%\nas a rival, outside the 30-70% band the revised scope proposes. At ten\nseeds per ordered pairing (17,400 duels, 580 games a side, about +-4\npoints, 19 minutes) they read 65.0% and 30.9%, and every recipe sits\nbetween 30.9% and 69.8% from both seats. The keeper's autoplay wins\n50.8%, the opening seat wins 52.1%, and no duel is drawn or unfinished.\nTen seeds moved single recipes 4.1 points on average and 12.8 at most\nfrom their two-seed figures. No recipe was tuned.\n\ndocs/reports/balance-round-robin.json now holds the ten-seed run, and\ndocs/CARD_RULES.md says why.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 2,
+    "areas": ["docs/CARD_RULES.md", "docs/reports"]
+  },
+  {
+    "sha": "16548091adeb7afe770b95c62c9296ccabc9c6c3",
+    "date": "2026-12-09T15:28:17-06:00",
+    "subject": "Read below the fold in the accessibility audit, and fix the two unreadable texts it found",
+    "body": "The review run's refreshed faction-folio screenshot showed the folio's\nmaterials note in pale grey on parchment, yet the audit had passed it.\nA negative control (the fix removed, axe run on the folio) still passed:\naxe judges contrast only for text in view and skips text a scrolling\npanel clips, so the audit had read only the first screenful of every\nstation panel. It now walks every scrolling container a screenful at a\ntime with the contrast rule (349 stops over 26 audits) and merges the\nnodes it finds; with the fix removed the control fails as it should.\n\nThe sweep found two faults, both fixed:\n- The Chronicle's four milestone titles inherited the parchment's dark\n  tome ink on their dark cards, 1.02:1. The committed keeper-journal.png\n  shows blank bands where the titles belong. They now carry light ink.\n- All twenty-four faction folios' materials notes inherited the dark\n  theme's pale ink on parchment, 1.6:1. They now carry dark ink.\n\nThe audit also gains the set histories screen (every folio entry open),\nkeeps up to four examples per screen so one long screen cannot hide the\nothers, and its notes say text over images is left out as incomplete.\ndocs/reports/accessibility.json: thirteen screens at 1366px and 390px,\n0 findings.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 4,
+    "areas": ["docs/reports", "scripts/accessibility.ts", "src/ui"]
+  },
+  {
+    "sha": "985d1c08ccc9b03e0587fa7bba5d9c428e8f1781",
+    "date": "2026-12-09T14:46:20-06:00",
+    "subject": "Fetch the guests' sprite page when a guest walks in, bringing first play back under budget",
+    "body": "Re-measured on the fourteen-volume build, first play transferred 1.56 MiB\nagainst the proposed 1.5 MiB budget (1.08 MiB on November 1): the second\natlas page, guests.webp (480 KB), held the 29 guests drawn after the\nfirst page filled and loaded at startup although only customers in the\nroom use it, and it grows with every guest added. The tavern now loads\nthe first page at startup and the guests page the first time an actor\nmisses on the first page; actors already wait for their frames, so a\nguest draws as soon as the page arrives. data-atlas-pages records what\nloaded, and the tavern scenario checks both paths: a new keeper with the\nshop shut never requests the page, and a seeded room with a second-page\nguest loads it.\n\ndocs/reports/performance.json: first play 1.10 MiB, interactive in 2.5 s\non fast 3G and 9.1 s on slow 3G, fourteen volumes browsed, 60 fps with\nno long frame over a 60 s duel; budget met. scripts/performance.ts uses\nthe dock's new accessible names.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 5,
+    "areas": [
+      "docs/reports",
+      "scripts/performance.ts",
+      "src/development",
+      "src/render",
+      "tests/browser"
+    ]
+  },
+  {
+    "sha": "5ea980f32713b033707b120d66362f6af88b8150",
+    "date": "2026-12-09T14:37:56-06:00",
+    "subject": "Run the browser scenarios in WebKit through a container, and stop a toast race",
+    "body": "- PW_BROWSER=webkit selects Playwright's WebKit build. WebKit needs Ubuntu\n  24.04 libraries the Arch host lacks, so scripts/test-webkit.sh (npm run\n  test:webkit) runs the suite in Playwright's Ubuntu image with this\n  checkout and the host browser cache mounted read-only; the container is\n  foreground and removed on exit. WebKit 27.2, full run: 51 passed, 5 skipped\n  (Chromium-only drag/CDP), 1 failed, which passes after the fix below; WebGL is available.\n- The first WebKit run failed in a setup helper, not the game: three specs\n  dismissed an optional import toast that could close itself between the\n  visibility check and the click, leaving the click waiting for a toast\n  that never returned. A missed click now asserts the toast is hidden.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 6,
+    "areas": [
+      "package.json",
+      "playwright.config.ts",
+      "scripts/test-webkit.sh",
+      "tests/browser"
+    ]
+  },
+  {
+    "sha": "93220b751fca0e2486b228c626f86bb6157bc5ea",
+    "date": "2026-12-09T14:27:58-06:00",
+    "subject": "Audit accessibility with axe-core and fix every finding, including unreadable stockroom rows",
+    "body": "scripts/accessibility.ts runs axe-core's WCAG 2.2 A/AA rules on twelve\nscreens at 1366 and 390 px against the production build (docs/reports/\naccessibility.json). The first run found 143 elements on 16 screens; the\nfixes leave none at any impact.\n\n- Stockroom rows sit on parchment but kept the walnut theme's cream text,\n  so set names, eras, labels and the shelf price itself were near\n  invisible (contrast 1.04; visible in docs/screenshots/inventory-\n  ledger.png). Nested row text now takes the parchment ink, and the price\n  reads at 15px.\n- Label in name (2.5.3): dock buttons showed \"Grimoire\" but were named\n  \"Card collection\"; each is now \"<label>, <station>\" from one table in\n  src/ui/stations.ts, which the specs import. Key hints (dock numbers,\n  ESC) are drawn from data-key with aria-keyshortcuts. The save and level\n  chips, customer labels, the autobattle drag bar and hand-card drag\n  handles name what they show first. The autobattle board is now content\n  with a transparent \"Open battle and take control\" button over it.\n- Target size (2.5.8): phone customer labels were 14px tall with 6px\n  text; they are 24px with 8px text. The battle log toggle is 24px tall.\n\nSpecs: 100 exact dock-button locators move to the new names; dialogs keep\ntheir station names.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 33,
+    "areas": [
+      "docs/development",
+      "docs/reports",
+      "package.json",
+      "pnpm-lock.yaml",
+      "scripts/accessibility.ts",
+      "src/development"
+    ]
+  },
+  {
+    "sha": "672529087bea29fba747b03a4a0be824c7dc6044",
+    "date": "2026-12-09T14:07:40-06:00",
+    "subject": "Ship license notices with the site, name the build in the Chronicle, and measure the crown sink",
+    "body": "- The published site bundled React, Three.js and Lucide with their license\n  comments stripped and no notice beside them. The build now emits\n  legal/LICENSE.txt, ASSET_LICENSE.txt, THIRD_PARTY_NOTICES.txt and\n  THIRD_PARTY_LICENSES.txt; the dev server serves the same files.\n- The Chronicle gains \"About this build\": the commit and its date, a\n  report-a-problem link, a privacy note (no accounts, purchases or\n  tracking; the page makes no third-party requests), AI-generated art\n  disclosure, and links to the three license texts.\n- The page description said \"collect 640 pixel-art cards\"; it now says\n  1,120 illustrated cards, and the catalog-count test guards it.\n- scripts/economy.ts: the shelf target adapts to storage (eight packs of\n  fourteen sets no longer fit 100 slots, which had doubled empty-shelf\n  misses to 2.0 a day); a collector keeper spends every crown above a\n  300 reserve on packs for its own binder; each day records binder\n  progress and the serialized ledger's size. Thirty days: the collector\n  spends about 286 of 308 crowns a day and owns 1,029 of 1,120 cards and\n  577 playsets; the largest ledger is 36 KiB.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 11,
+    "areas": [
+      "docs/reports",
+      "index.html",
+      "scripts/economy.ts",
+      "src/development",
+      "src/ui",
+      "tests/browser"
+    ]
+  },
+  {
+    "sha": "f9b8df76d5cb8890f506cd587ff511ede87b6ddb",
+    "date": "2026-12-09T13:47:00-06:00",
+    "subject": "Rebuild the change ledger from main after the release-14 merges (#95)",
+    "body": "The squash merges of #90, #91 and #94 replaced the branch commits the\nledger named, so roadmap.test.ts failed on main: its newest entry,\n07b72a7, is not in main's history. The ledger now starts at 6aa0d00 and\nmatches main's first-parent history.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 1,
+    "areas": ["src/development"]
+  },
+  {
     "sha": "6aa0d00266ebec6c26f1954973a35fda26bf4bbb",
     "date": "2026-12-09T13:00:03-06:00",
     "subject": "Bump actions/setup-node from 7.1.0 to 7.2.0 (#92)",

@@ -4,7 +4,9 @@ test("tavern sounds are a device preference that never touches the save", async 
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await page.getByLabel("Borrowed recipe").selectOption("binding");
   await page
     .getByRole("button", { name: "Practice with borrowed cards" })
@@ -35,7 +37,9 @@ test("tavern sounds are a device preference that never touches the save", async 
     before,
   );
   await page.reload();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await page.getByText("Table options").click();
   await expect(
     page.getByRole("button", { name: "Tavern sounds: On" }).first(),

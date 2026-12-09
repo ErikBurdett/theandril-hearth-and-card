@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-01T04:46:37.014Z",
+  "generated": "2026-12-09T20:43:52.844Z",
   "notes": "Browser-emulated diagnostics on the production build: headless Chromium with SwiftShader software rendering and CDP network throttling. Not a physical-device or non-Chromium signoff.",
   "environment": {
-    "chromium": "155.0.8059.84",
+    "chromium": "158.0.8127.107",
     "base": "/theandril-hearth-and-card/",
     "networks": {
       "unthrottled": null,
@@ -22,161 +22,161 @@
     {
       "network": "unthrottled",
       "viewport": "1366x768",
-      "msUntilTavernInteractive": 255,
-      "msUntilDuelTableOpen": 403,
+      "msUntilTavernInteractive": 225,
+      "msUntilDuelTableOpen": 355,
       "requestsAtIdle": 19,
-      "transferredMiBAtIdle": 1.08,
+      "transferredMiBAtIdle": 1.1,
       "byTypeKiB": {
         "Document": 1,
-        "Stylesheet": 31,
-        "Script": 357,
+        "Stylesheet": 32,
+        "Script": 373,
         "Image": 714,
         "Other": 0,
         "Fetch": 2
       },
-      "usedJSHeapMiB": 9.6,
-      "domNodes": 252
+      "usedJSHeapMiB": 10.2,
+      "domNodes": 286
     },
     {
       "network": "unthrottled",
       "viewport": "390x844",
-      "msUntilTavernInteractive": 213,
-      "msUntilDuelTableOpen": 381,
+      "msUntilTavernInteractive": 187,
+      "msUntilDuelTableOpen": 287,
       "requestsAtIdle": 19,
-      "transferredMiBAtIdle": 1.08,
+      "transferredMiBAtIdle": 1.1,
       "byTypeKiB": {
         "Document": 1,
-        "Stylesheet": 31,
-        "Script": 357,
+        "Stylesheet": 32,
+        "Script": 373,
         "Image": 714,
         "Other": 0,
         "Fetch": 2
       },
-      "usedJSHeapMiB": 11.4,
-      "domNodes": 252
+      "usedJSHeapMiB": 11.9,
+      "domNodes": 286
     },
     {
       "network": "fast-3g",
       "viewport": "1366x768",
-      "msUntilTavernInteractive": 2433,
-      "msUntilDuelTableOpen": 2518,
+      "msUntilTavernInteractive": 2501,
+      "msUntilDuelTableOpen": 2567,
       "requestsAtIdle": 19,
-      "transferredMiBAtIdle": 1.08,
+      "transferredMiBAtIdle": 1.1,
       "byTypeKiB": {
         "Document": 1,
-        "Stylesheet": 31,
-        "Script": 357,
+        "Stylesheet": 32,
+        "Script": 373,
         "Image": 714,
         "Fetch": 2,
         "Other": 0
       },
-      "usedJSHeapMiB": 12.8,
-      "domNodes": 252
+      "usedJSHeapMiB": 13.7,
+      "domNodes": 286
     },
     {
       "network": "fast-3g",
       "viewport": "390x844",
-      "msUntilTavernInteractive": 2422,
-      "msUntilDuelTableOpen": 2486,
+      "msUntilTavernInteractive": 2485,
+      "msUntilDuelTableOpen": 2535,
       "requestsAtIdle": 19,
-      "transferredMiBAtIdle": 1.08,
+      "transferredMiBAtIdle": 1.1,
       "byTypeKiB": {
         "Document": 1,
-        "Stylesheet": 31,
-        "Script": 357,
+        "Stylesheet": 32,
+        "Script": 373,
         "Image": 714,
         "Fetch": 2,
         "Other": 0
       },
-      "usedJSHeapMiB": 12.8,
-      "domNodes": 252
+      "usedJSHeapMiB": 13.4,
+      "domNodes": 286
     },
     {
       "network": "slow-3g",
       "viewport": "1366x768",
-      "msUntilTavernInteractive": 8787,
-      "msUntilDuelTableOpen": 8861,
+      "msUntilTavernInteractive": 9084,
+      "msUntilDuelTableOpen": 9154,
       "requestsAtIdle": 19,
-      "transferredMiBAtIdle": 1.08,
+      "transferredMiBAtIdle": 1.1,
       "byTypeKiB": {
         "Document": 1,
-        "Stylesheet": 31,
-        "Script": 357,
+        "Stylesheet": 32,
+        "Script": 373,
         "Fetch": 2,
         "Image": 714,
         "Other": 0
       },
-      "usedJSHeapMiB": 11.1,
-      "domNodes": 252
+      "usedJSHeapMiB": 13.5,
+      "domNodes": 286
     },
     {
       "network": "slow-3g",
       "viewport": "390x844",
-      "msUntilTavernInteractive": 8764,
-      "msUntilDuelTableOpen": 8846,
+      "msUntilTavernInteractive": 9073,
+      "msUntilDuelTableOpen": 9150,
       "requestsAtIdle": 19,
-      "transferredMiBAtIdle": 1.08,
+      "transferredMiBAtIdle": 1.1,
       "byTypeKiB": {
         "Document": 1,
-        "Stylesheet": 31,
-        "Script": 357,
+        "Stylesheet": 32,
+        "Script": 373,
         "Image": 714,
-        "Other": 0,
-        "Fetch": 2
+        "Fetch": 2,
+        "Other": 0
       },
-      "usedJSHeapMiB": 11.8,
-      "domNodes": 252
+      "usedJSHeapMiB": 12.5,
+      "domNodes": 286
     }
   ],
   "allSetBrowsing": [
     {
       "network": "unthrottled",
-      "volumes": 13,
-      "msTotal": 2240,
-      "msPerVolumeMax": 494,
-      "msPerVolumeMedian": 145,
-      "requests": 11,
-      "transferredMiB": 0.4,
-      "usedJSHeapMiB": 16.9,
-      "domNodes": 302
+      "volumes": 14,
+      "msTotal": 1360,
+      "msPerVolumeMax": 506,
+      "msPerVolumeMedian": 66,
+      "requests": 12,
+      "transferredMiB": 0.43,
+      "usedJSHeapMiB": 15.6,
+      "domNodes": 292
     },
     {
       "network": "fast-3g",
-      "volumes": 13,
-      "msTotal": 6848,
-      "msPerVolumeMax": 5958,
-      "msPerVolumeMedian": 71,
+      "volumes": 14,
+      "msTotal": 6789,
+      "msPerVolumeMax": 5955,
+      "msPerVolumeMedian": 67,
       "requests": 19,
       "transferredMiB": 1.16,
-      "usedJSHeapMiB": 15.4,
-      "domNodes": 302
+      "usedJSHeapMiB": 18.1,
+      "domNodes": 292
     }
   ],
   "binderBrowsing": {
-    "pages": 13,
-    "msTotal": 2324,
-    "msPerPageMax": 721,
-    "requests": 160,
-    "transferredMiB": 5.52,
-    "usedJSHeapMiB": 12.6,
-    "domNodes": 1527
+    "pages": 14,
+    "msTotal": 1245,
+    "msPerPageMax": 120,
+    "requests": 151,
+    "transferredMiB": 5.29,
+    "usedJSHeapMiB": 22.3,
+    "domNodes": 1528
   },
   "sustainedDuel": {
     "seconds": 60,
     "frames": {
-      "count": 3431,
-      "longFrames": 3,
-      "worstMs": 50,
+      "count": 3601,
+      "longFrames": 0,
+      "worstMs": 33,
       "p95Ms": 17,
-      "meanFps": 57
+      "meanFps": 60
     },
     "memoryStart": {
-      "usedJSHeapMiB": 11.7,
-      "domNodes": 252
+      "usedJSHeapMiB": 9.6,
+      "domNodes": 286
     },
     "memoryEnd": {
-      "usedJSHeapMiB": 11.2,
-      "domNodes": 294
+      "usedJSHeapMiB": 11.3,
+      "domNodes": 296
     },
     "duel": {
       "turn": 13,

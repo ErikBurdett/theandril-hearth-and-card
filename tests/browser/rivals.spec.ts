@@ -28,7 +28,9 @@ for (const width of reviewCases([1366, 390], [390])) {
       { key: SAVE_KEY, game },
     );
     await page.goto("/");
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await page.getByRole("button", { name: "End turn", exact: true }).click();
     const record = page.getByRole("region", {
       name: "Table history with Jory Claythumb",
@@ -54,7 +56,9 @@ for (const width of reviewCases([1366, 390], [390])) {
       animations: "disabled",
     });
     await page.reload();
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await expect(record).toContainText("Wins 1 · Losses 0");
     await page
       .getByRole("button", { name: "Choose a rematch", exact: true })
@@ -97,7 +101,9 @@ for (const width of reviewCases([1366, 390], [390])) {
       page.getByRole("region", { name: "Table history with Bera Kilnhand" }),
     ).toContainText("No meetings recorded");
 
-    await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Ledger, chronicle", exact: true })
+      .click();
     const downloadReady = page.waitForEvent("download");
     await page
       .getByRole("button", { name: "Export ledger", exact: true })
@@ -113,7 +119,9 @@ for (const width of reviewCases([1366, 390], [390])) {
     });
     await expect(page.locator(".toast")).toContainText("Ledger restored");
     await page.reload();
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await page.getByLabel("Opponent strategy").selectOption("potter");
     await expect(record).toContainText(
       "Wins 1 · Losses 0 · Draws 0 · Conceded 1",
@@ -126,7 +134,9 @@ for (const width of reviewCases([1366, 390], [390])) {
         collected.collection[id] ?? 0,
         presetDeck("kiln").filter((card) => card === id).length,
       );
-    await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Ledger, chronicle", exact: true })
+      .click();
     page.once("dialog", (dialog) => dialog.accept());
     await page.locator("input[type=file]").setInputFiles({
       name: "collected-guestbook.json",
@@ -134,7 +144,9 @@ for (const width of reviewCases([1366, 390], [390])) {
       buffer: Buffer.from(JSON.stringify(collected)),
     });
     await expect(page.locator(".toast")).toContainText("Ledger restored");
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await page.getByLabel("Opponent strategy").selectOption("potter");
     await expect(record).toContainText("You own every required copy");
     await record

@@ -1541,7 +1541,7 @@ export function BattleTable({
                 <button
                   className="drag-handle"
                   disabled={!canPlay(cardById[id])}
-                  aria-label={`Drag ${cardById[id].name} to the table`}
+                  aria-label={`Drag to table: ${cardById[id].name}`}
                   onClick={() =>
                     setFeedback(
                       "Drag this card onto the felt or a spell target. You can also use Play below.",

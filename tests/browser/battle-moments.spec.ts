@@ -53,7 +53,9 @@ for (const width of reviewCases([1366, 390], [390])) {
       { key: SAVE_KEY, game },
     );
     await page.goto("/");
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await page
       .getByRole("button", { name: "Deal combat damage", exact: true })
       .click();
@@ -93,7 +95,9 @@ for (const width of reviewCases([1366, 390], [390])) {
     await docScreenshot(page, `battle-moments-${width}.png`, {
       animations: "disabled",
     });
-    await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Ledger, chronicle", exact: true })
+      .click();
     const downloading = page.waitForEvent("download");
     await page
       .getByRole("button", { name: "Export ledger", exact: true })
@@ -110,7 +114,9 @@ for (const width of reviewCases([1366, 390], [390])) {
     });
     await expect(page.locator(".toast")).toContainText("Ledger restored");
     await page.reload();
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
     await page.getByLabel("Opponent strategy").selectOption("potter");
     await moments.locator("summary").click();
     await expect(moments).toContainText("Your victory ended the duel.");

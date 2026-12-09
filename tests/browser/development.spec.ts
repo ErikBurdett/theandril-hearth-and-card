@@ -122,11 +122,31 @@ test("roadmap supports direct links, keyboard, narrow screens and enlarged text"
   await noOverflow(page);
 });
 
-test("the game ledger exposes the development helper at the deployment base", async ({
+test("the game ledger names its build, links its licenses and exposes the development helper at the deployment base", async ({
   page,
 }) => {
   await page.goto("./");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
+  const about = page.getByRole("region", { name: "About this build" });
+  await expect(about).toContainText(/Build [0-9a-f]{7} · \w+ \d{1,2}, \d{4}\./);
+  await expect(
+    about.getByRole("link", { name: "Report a problem ↗" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/ErikBurdett/theandril-hearth-and-card/issues",
+  );
+  for (const [name, text] of [
+    ["Code license (MIT)", "MIT License"],
+    ["Artwork & world terms", "does **not** license the artwork"],
+    ["Third-party licenses", "three.js authors"],
+  ]) {
+    const href = await about.getByRole("link", { name }).getAttribute("href");
+    const r = await page.request.get(href!);
+    expect(r.ok(), name).toBe(true);
+    expect(await r.text()).toContain(text);
+  }
   await page
     .getByRole("link", { name: "Development journal & roadmap" })
     .click();
@@ -135,6 +155,9 @@ test("the game ledger exposes the development helper at the deployment base", as
   ).toBeVisible();
   await page.getByRole("link", { name: "Play the demo" }).click();
   await expect(
-    page.getByRole("button", { name: "Card collection", exact: true }),
+    page.getByRole("button", {
+      name: "Grimoire, card collection",
+      exact: true,
+    }),
   ).toBeVisible();
 });

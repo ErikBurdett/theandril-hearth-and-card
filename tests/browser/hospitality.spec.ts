@@ -10,7 +10,9 @@ test("tavern progression, market, recipes, skills and expanded architecture work
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
   await page.setViewportSize({ width: 1366, height: 768 });
-  await page.getByRole("button", { name: "Hospitality", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Tavern, hospitality", exact: true })
+    .click();
   await expect(
     page.getByRole("heading", { name: "A home for hungry travelers" }),
   ).toBeVisible();
@@ -22,7 +24,7 @@ test("tavern progression, market, recipes, skills and expanded architecture work
   await page.keyboard.press("Escape");
   await docScreenshot(page, "hospitality-hall.png");
   await expect(
-    page.getByRole("button", { name: "Hospitality", exact: true }),
+    page.getByRole("button", { name: "Tavern, hospitality", exact: true }),
   ).toBeVisible();
   await page.keyboard.press("5");
   await page.getByRole("button", { name: "Build Hearth kitchen" }).click();
@@ -55,7 +57,7 @@ test("tavern progression, market, recipes, skills and expanded architecture work
   await docScreenshot(page, "hospitality-kitchen.png");
   await page.reload();
   await expect(
-    page.getByRole("button", { name: "Hospitality", exact: true }),
+    page.getByRole("button", { name: "Tavern, hospitality", exact: true }),
   ).toBeVisible();
   await page.keyboard.press("5");
   await page
@@ -80,7 +82,9 @@ test("tavern progression, market, recipes, skills and expanded architecture work
   }
   await docScreenshot(page, "hospitality-expanded.png");
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.getByRole("button", { name: "Hospitality", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Tavern, hospitality", exact: true })
+    .click();
   await page.getByRole("button", { name: "Marketplace", exact: true }).click();
   await page
     .getByRole("button", { name: "Buy 5 Hedgerow berries" })
@@ -105,7 +109,9 @@ test("automatic dusk/dawn and overnight brewing persist; meal guests pay at thei
   g = applyCommand(g, { type: "auto-shop", enabled: true });
   const install = async (g: Game) => {
     await page.goto("/");
-    await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Ledger, chronicle", exact: true })
+      .click();
     await page.locator("input[type=file]").setInputFiles({
       name: "tavern-test.json",
       mimeType: "application/json",
@@ -137,7 +143,7 @@ test("automatic dusk/dawn and overnight brewing persist; meal guests pay at thei
   ).toBeVisible({ timeout: 6500 });
   await page.reload();
   await expect(
-    page.getByRole("button", { name: "Hospitality", exact: true }),
+    page.getByRole("button", { name: "Tavern, hospitality", exact: true }),
   ).toBeVisible();
   await page.keyboard.press("5");
   await page
@@ -190,7 +196,9 @@ test("parchment workshop supports equipment, recipe shopping, filters and artisa
   );
   await page.goto("/");
   await page.setViewportSize({ width: 1366, height: 768 });
-  await page.getByRole("button", { name: "Hospitality", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Tavern, hospitality", exact: true })
+    .click();
   for (const name of [
     "Oak pantry cabinets",
     "Stone baking oven",
@@ -251,7 +259,9 @@ test("parchment workshop supports equipment, recipe shopping, filters and artisa
   expect(saved.hospitality.upgrades).toContain("oven");
   expect(saved.hospitality.pantry["honey-tart"]).toBe(4);
   await page.keyboard.press("Escape");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   const artisan = page.getByRole("article", { name: "craft mission branch" });
   await artisan
     .getByRole("button", { name: /The well-used recipe book/ })

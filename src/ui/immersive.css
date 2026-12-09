@@ -476,6 +476,12 @@ body,
 .close-game-panel > span {
   font-size: 6px;
 }
+/* Keyboard hints are drawn from data-key, so they stay out of the control's
+   name; aria-keyshortcuts carries the key for assistive technology. */
+.game-dock button kbd[data-key]::after,
+.close-game-panel > span[data-key]::after {
+  content: attr(data-key);
+}
 .panel-dismiss-zone {
   position: absolute;
   inset: 0;
@@ -814,9 +820,11 @@ body,
   .player-name > span {
     font-size: 5px;
   }
+  /* Readable on a phone and at least 24px tall to tap (WCAG 2.5.8). */
   .customer-label {
-    font-size: 6px;
-    padding: 3px;
+    font-size: 8px;
+    min-height: 24px;
+    padding: 3px 6px;
     gap: 3px;
   }
   .customer-label svg {
