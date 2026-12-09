@@ -18,6 +18,10 @@ Four 80-card sets bring all twelve previously missing registered factions into t
 
 The thirteenth set covers **RR 2311–2313**, when the Witness stones fell silent and every bargain became local (Book chapter VII). Its 80 Ember/Grove cards follow keepers, farmers, riders and beacon watches, and each has its own reviewed painting. Gather companions grow with every resource, Quickstep riders strike early and beacon fires tax the opposing hearth. Two new recipes, **Keep the Near Fields** and **Beacon to Beacon**, bring the total to 28. Card text passed a TypeSafe gate for lore boundaries, paintability and confusable names before any art was commissioned. Older saves gain an empty shelf for the new set. [Design, lore boundaries and verification](docs/THE_QUIET.md).
 
+## The Unwritten World · release 14
+
+The fourteenth set goes back before RR 1, to the only Book chapter no set had used: _The Unwritten World_. Its 80 Ember/Grave cards follow mountain kiln-workers, river-plain barrow-keepers and the coasts that told of a drowned star, among stones that were already old. Each card has its own reviewed painting. Doommarked guardians make every block a trade, Mourning companions make each trade cost the opposing hearth, and Daunt giants and hill-fires carry the pressure. Two new recipes, **Owed to the Dead** and **Where the Giants Walk**, bring the total to 30, and two new guests, Rhosa Turfwright and Ulla Seamfast, play them. The three tellings of the beginning stay tellings: cards show people telling them, never the world being made. Older saves gain an empty shelf. [Design, lore boundaries and verification](docs/THE_UNWRITTEN_WORLD.md).
+
 ## Play locally
 
 ```sh
@@ -33,39 +37,39 @@ Use **Tavern** in the dock (5) to build the dining wing, equip its kitchen, and 
 
 ## Working
 
-- Four saved practice lessons teach resource payment, counterspell responses, blocking and targeted protection with borrowed cards, and a free practice duel borrows any of the 28 recipes against any guest with no reward or record. **Save a companion** lets you choose which companion to strengthen, resolve the incoming damage and clear the temporary bonus at turn end. Open **Card table → Learn at the practice table** before starting a rival duel. Try a mistake, replay, inspect cards or leave and resume later; completion checkmarks survive JSON backups and grant no duel rewards.
+- Four saved practice lessons teach resource payment, counterspell responses, blocking and targeted protection with borrowed cards, and a free practice duel borrows any of the 30 recipes against any guest with no reward or record. **Save a companion** lets you choose which companion to strengthen, resolve the incoming damage and clear the temporary bonus at turn end. Open **Card table → Learn at the practice table** before starting a rival duel. Try a mistake, replay, inspect cards or leave and resume later; completion checkmarks survive JSON backups and grant no duel rewards.
 
-- A saved guestbook tracks wins, losses, draws and concessions against each of forty-one rivals, speaks in the guest's own voice after each meeting, and explains their tactics and your counterplay. Review the latest duel reward, learned recipe and exact missing copies together; prepare an owned recipe or choose the same guest for a rematch. Autoplay records each completed meeting, and JSON backups preserve the guestbook.
+- A saved guestbook tracks wins, losses, draws and concessions against each of forty-three rivals, speaks in the guest's own voice after each meeting, and explains their tactics and your counterplay. Review the latest duel reward, learned recipe and exact missing copies together; prepare an owned recipe or choose the same guest for a rematch. Autoplay records each completed meeting, and JSON backups preserve the guestbook.
 - Expand **Key moments** in a result or guestbook entry to review up to five recent public exchanges: hearth/shield changes, cards leaving the table, Hero devotion, counters, failed targets and empty-library draws. These saved observations survive rematches and backups.
 
 - Open all sealed packs for any set, then review every pull in a scrolling haul window. Duplicate counts, rarity search, spare sales, deck edits and five-ordinary-to-one-Illuminated crafting are available there. Review last haul survives reload.
 
 - Floating battle actions at the lower right, direct click-to-attack/block, highlighted spell-drop targets and per-aspect available resource counters. Hover reads cards; double-click a battlefield card for its story.
 - Animated panels, card deals, pack flips, gilded/foil treatments, combat/health feedback and subtle tavern motion, respecting reduced-motion preference.
-- Equal rarity policy across all thirteen sets; one guaranteed foil and a 5% Illuminated rare-slot frame upgrade per pack. Edition holdings persist and can be filtered in the grimoire.
+- Equal rarity policy across all fourteen sets; one guaranteed foil and a 5% Illuminated rare-slot frame upgrade per pack. Edition holdings persist and can be filtered in the grimoire.
 
 - Complete paintings fit each art area without cropping. The laptop table fits both players and the hand on screen, with resources below companions, density-based card widths and larger hover previews.
-- Twenty-six prepared recipes show missing-copy counts; six starter recipes are supplied, six challenge recipes are earned from guests, and fourteen further recipes can be collected. Bard, beekeeper, ferryman, mason and archivist guests bring additional dialogue and deck plans.
+- Thirty prepared recipes show missing-copy counts; six starter recipes are supplied, six challenge recipes are earned from guests, and eighteen further recipes can be collected. Bard, beekeeper, ferryman, mason and archivist guests bring additional dialogue and deck plans.
 
-- Full-art card faces throughout the binder, packs, reader, battle cards and hands, face-down opponent cards, drag-to-play with button alternatives, thirty named opponents and twenty-eight 100-card deck plans, each played by a guest.
+- Full-art card faces throughout the binder, packs, reader, battle cards and hands, face-down opponent cards, drag-to-play with button alternatives, forty-three named opponents and thirty 100-card deck plans, each played by a guest.
 - A pausable 60-second decision clock and automatic pause while reading or away from the table. Basic and Special Resources produce mana.
 - A twelve-book deck shelf: save, update, prepare and remove named 100-card recipes. Loading checks current ownership; recipes survive reload and JSON backups.
 - The keeper’s First Chapters journal guides opening a pack, saving a deck, making a sale and winning a duel, with one-time crown rewards.
 
 - Tavern-styled menus throughout: timber and brass panels, walnut gaming tables, inked card faces, matching controls and a keeper’s chronicle.
-- The grimoire opens to **Card binder**. Switch to **Set histories** for eight historical volumes and four contemporary folios, their eras, completion and uncertain records. Click a card name or picture to read its story; Escape closes the reader and returns to the book.
+- The grimoire opens to **Card binder**. Switch to **Set histories** for ten historical volumes and four contemporary folios, their eras, completion and uncertain records. Click a card name or picture to read its story; Escape closes the reader and returns to the book.
 - The stock ledger distinguishes sealed inventory, deliveries and spare collection cards, with low-stock filtering and selectable order quantities. Packs open as face-down stories: turn them over one by one or reveal the whole pack. Cards are saved when the seal breaks.
 
-- Persistent Three.js illustrated tavern, moving lich and thirty named medieval guests, each with their own reviewed walking sprite, greetings and browsing/checkout/departure behavior.
+- Persistent Three.js illustrated tavern, moving lich and forty-three named medieval guests, each with their own reviewed walking sprite, greetings and browsing/checkout/departure behavior.
 - Wholesale orders, shelves, pricing, customer demand, daily closing, crowns and renown.
-- **13 sets × 80 = 1,040 card definitions**, with basic/special resources, creatures, instants, sorceries, artifacts, enchantments and **Heroes**. All fourteen lore traditions represented; five mana aspects.
+- **14 sets × 80 = 1,120 card definitions**, with basic/special resources, creatures, instants, sorceries, artifacts, enchantments and **Heroes**. All fourteen lore traditions represented; five mana aspects.
 - **14-card packs**, four rarities, explicit slot probabilities, guaranteed rare-or-mythic and foil slots. Foils persist independently of rarity. [Exact pack rules](docs/CARD_RULES.md).
 - **100-card constructed decks**, four copies except unlimited basic resources; six included starter recipes with 40 resources each. Search, rarity/set filters, mana curves, colored sources, ownership and spare sales.
 - 20-health new duels, resource-produced colored mana, exhaustion, arrival fatigue, instant responses, LIFO spell stack, per-attacker destinations, any number of blockers per attacker with attacker-ordered damage, nine combat keywords, recursion, permanent synergies, and Hero devotion abilities. Friendly AI uses the same rules. [Simplifications](docs/CARD_RULES.md#battle-format).
-- Forty-one guests pilot their recipes with six public tactical personalities: aggressive, defensive, reactive, recursive, evasive and Hero-minded. They time removal, hold counter mana, protect companions, gang-block, aim at Heroes and swing for lethal from the public table only. The guest who lost your last meeting opens the next duel. [Rival tactics](docs/CARD_RULES.md#rival-tactics-and-seating).
+- Forty-three guests pilot their recipes with six public tactical personalities: aggressive, defensive, reactive, recursive, evasive and Hero-minded. They time removal, hold counter mana, protect companions, gang-block, aim at Heroes and swing for lethal from the public table only. The guest who lost your last meeting opens the next duel. [Rival tactics](docs/CARD_RULES.md#rival-tactics-and-seating).
 - Opt-in tavern soundscape synthesized in the browser: card cues for payment, casts, responses, combat, damage, healing and the outcome, a crackling hearth and a murmuring room with separate volumes, kept as a device preference and never part of the rules. Reduced-motion is honored for table motion.
 - Save schema 3, local storage, JSON import/export, deterministic RNG, live battle-stack and customer-route persistence. Versions 1/2 migrate collections and economy; old-format duels are archived in `legacyBattle` and restarted at the table without an entry fee.
-- Theandril's actual pixel art factory, exact-hash approval gates and deterministic atlas. 25 sprite assets / 31 frames plus a separate room illustration. 1,040 individual full-art card illustrations use separate 256×384 reviewed exports.
+- Theandril's actual pixel art factory, exact-hash approval gates and deterministic atlas. 52 animated sprite assets / 296 frames plus a separate room illustration. 1,120 individual full-art card illustrations use separate 256×384 reviewed exports.
 
 ## Development
 
@@ -134,7 +138,7 @@ The walnut workshop expands hospitality to 15 recipes, six upgrades and four end
 
 ## Hosting and production
 
-The production build contains approximately 41 MiB including all 1,040 card illustrations, using pixel-identical lossless WebP. Unused tavern wings load only when unlocked. Full-resolution originals and review images are optional versioned release archives, not part of the deployed site. See [contribution setup](CONTRIBUTING.md), [hosting options](docs/HOSTING.md), and [optimization evidence](docs/PERFORMANCE.md).
+The production build contains approximately 46 MiB including all 1,120 card illustrations, using pixel-identical lossless WebP. Unused tavern wings load only when unlocked. Full-resolution originals and review images are optional versioned release archives, not part of the deployed site. See [contribution setup](CONTRIBUTING.md), [hosting options](docs/HOSTING.md), and [optimization evidence](docs/PERFORMANCE.md).
 
 GitHub Actions runs rules, format, browser and project-path production checks before publishing main to Pages. Paid inventory, accounts, cloud saves and monetization are not implemented.
 
@@ -144,4 +148,4 @@ The demo automatically saves to this browser after actions and periodically whil
 
 On phones, **Menu** opens large station and shop-hours controls; the bottom dock remains available. The bell opens saved notifications for deliveries, sales, upgrades and learned recipes.
 
-Forty-one guests now play all twenty-eight deck lists. Defeat Mira, Jory, Sella, Iven, Branna or Odel to learn their challenge recipe, then collect its missing copies and prepare it in the grimoire. Autoplay victories count. The original twelve recipes retain their previous ownership requirements. Ten guests added in December 2026 bring the Living Cultures and The Quiet recipes to the table; they are Hearth & Card additions, not characters from the lore. Six more, from present-day cultures that had no guest, play six of those recipes as second pilots with a different personality, and five from the factions still unrepresented do the same for five others. Every guest now has their own reviewed walking sprite.
+Forty-three guests now play all thirty deck lists. Defeat Mira, Jory, Sella, Iven, Branna or Odel to learn their challenge recipe, then collect its missing copies and prepare it in the grimoire. Autoplay victories count. The original twelve recipes retain their previous ownership requirements. Ten guests added in December 2026 bring the Living Cultures and The Quiet recipes to the table; they are Hearth & Card additions, not characters from the lore. Six more, from present-day cultures that had no guest, play six of those recipes as second pilots with a different personality, and five from the factions still unrepresented do the same for five others. Two more, added for The Unwritten World, are the first pilots of its two recipes. Every guest now has their own reviewed walking sprite.

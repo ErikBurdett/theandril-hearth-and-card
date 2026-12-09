@@ -1,0 +1,167 @@
+{
+  "generated": "2026-12-09T09:14:32.596Z",
+  "limitation": "Diagnostic only. The public-information autoplay pilot plays the player seat; the in-game AI plays the opposing seat. Both seating orders, twelve seeds and three established archetypes per new recipe. This is not human balance certification or individual rival AI.",
+  "openings": [
+    {
+      "recipe": "owed-to-the-dead",
+      "seeds": 2000,
+      "averageResources": 2.815,
+      "twoToFiveResources": 0.8445,
+      "bothAspects": 0.6315,
+      "earlySpellWithSource": 0.7255
+    },
+    {
+      "recipe": "where-giants-walk",
+      "seeds": 2000,
+      "averageResources": 2.815,
+      "twoToFiveResources": 0.8445,
+      "bothAspects": 0.6315,
+      "earlySpellWithSource": 0.6585
+    }
+  ],
+  "matchups": [
+    {
+      "recipe": "owed-to-the-dead",
+      "rival": "fellowship",
+      "seat": "player",
+      "games": 12,
+      "wins": 4,
+      "losses": 8,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 35.166666666666664
+    },
+    {
+      "recipe": "owed-to-the-dead",
+      "rival": "fellowship",
+      "seat": "enemy",
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 34.666666666666664
+    },
+    {
+      "recipe": "owed-to-the-dead",
+      "rival": "tempo",
+      "seat": "player",
+      "games": 12,
+      "wins": 4,
+      "losses": 8,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 20
+    },
+    {
+      "recipe": "owed-to-the-dead",
+      "rival": "tempo",
+      "seat": "enemy",
+      "games": 12,
+      "wins": 5,
+      "losses": 7,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 19.916666666666668
+    },
+    {
+      "recipe": "owed-to-the-dead",
+      "rival": "recursion",
+      "seat": "player",
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 17.916666666666668
+    },
+    {
+      "recipe": "owed-to-the-dead",
+      "rival": "recursion",
+      "seat": "enemy",
+      "games": 12,
+      "wins": 5,
+      "losses": 7,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 19.916666666666668
+    },
+    {
+      "recipe": "where-giants-walk",
+      "rival": "fellowship",
+      "seat": "player",
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 16.75
+    },
+    {
+      "recipe": "where-giants-walk",
+      "rival": "fellowship",
+      "seat": "enemy",
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 18.416666666666668
+    },
+    {
+      "recipe": "where-giants-walk",
+      "rival": "tempo",
+      "seat": "player",
+      "games": 12,
+      "wins": 1,
+      "losses": 11,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 18.083333333333332
+    },
+    {
+      "recipe": "where-giants-walk",
+      "rival": "tempo",
+      "seat": "enemy",
+      "games": 12,
+      "wins": 5,
+      "losses": 7,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 15.25
+    },
+    {
+      "recipe": "where-giants-walk",
+      "rival": "recursion",
+      "seat": "player",
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 15.25
+    },
+    {
+      "recipe": "where-giants-walk",
+      "rival": "recursion",
+      "seat": "enemy",
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "unfinished": 0,
+      "averageTurns": 15.083333333333334
+    }
+  ],
+  "packs": [
+    {
+      "set": "unwritten-world",
+      "samples": 10000,
+      "rareSlotMythic": 0.1236,
+      "illuminatedSlot": 0.0488,
+      "meanOrdinaryBuyback": 24.7773,
+      "uniqueSeen": 80,
+      "total": 80
+    }
+  ]
+}

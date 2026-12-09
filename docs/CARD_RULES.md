@@ -35,11 +35,11 @@ The chance of at least one mythic is **1 − 0.875 × 0.99 × 0.99 = 14.24125%**
 
 ### First Keeper abilities
 
-| Hero | Spend 2 devotion during your main phase |
-| --- | --- |
-| Anvilheights First Keeper | Give a target companion +3/+3 through the end of the turn. Its marked damage and the bonus clear together. |
-| Outer Isles First Keeper | Return a target companion to its owner's hand. Rootfast companions resist this ability. |
-| Deepfen First Keeper | Return the most recently fallen companion from your graveyard to your hand. Cards of other types stay in place. |
+| Hero                      | Spend 2 devotion during your main phase                                                                         |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Anvilheights First Keeper | Give a target companion +3/+3 through the end of the turn. Its marked damage and the bonus clear together.      |
+| Outer Isles First Keeper  | Return a target companion to its owner's hand. Rootfast companions resist this ability.                         |
+| Deepfen First Keeper      | Return the most recently fallen companion from your graveyard to your hand. Cards of other types stay in place. |
 
 The keeper chooses a destination when casting Signal-screen Attendant, Margin Stop-cord Warden, Stubble-field Burner or Beacon Stoker. Their printed arrival damage can hit either hearth, a companion or a Hero. Countering the companion spell stops its arrival. Removing the target in response lets the companion enter with its damage effect spent. Older saved casts with no recorded target still hit the opposing hearth.
 
@@ -190,7 +190,7 @@ The tavern cycle remains 48 four-second bells: 38 daylight bells (2m 32s, includ
 
 Moments are copied into the latest guest receipt at the same one-time settlement as rewards, including before autoplay advances; concessions retain the unfinished duel's observations. Reload and JSON backups preserve them. Older schema-three battles and guest receipts default to empty moments; no past exchanges are invented. This is a bounded factual recap, not a complete replay or ranking of optimal decisions. Passive upkeep and Hero activation costs are not separately summarized, and only the first three departing card names or surviving Hero changes per side are named in a single exchange.
 
-Each of the forty-one guests keeps separate win, loss, draw and concession counts and one latest-meeting receipt. A completed duel is recorded once at the same settlement that pays its reward; autoplay records it before selecting the next guest. Conceding records a separate concession, with no currency, XP or recipe reward, and leaves the existing lifetime progression counters unchanged. Exiting an already-finished duel does not add another result.
+Each of the forty-three guests keeps separate win, loss, draw and concession counts and one latest-meeting receipt. A completed duel is recorded once at the same settlement that pays its reward; autoplay records it before selecting the next guest. Conceding records a separate concession, with no currency, XP or recipe reward, and leaves the existing lifetime progression counters unchanged. Exiting an already-finished duel does not add another result.
 
 The latest receipt lists the in-game day, alternating turn count, outcome, duel crowns/renown/XP, and any recipe first learned in that meeting. Keeper-level rewards are separate from the duel receipt. Only the latest meeting is retained per guest, not an unbounded match log. No hidden opponent hand or library contents are stored.
 
