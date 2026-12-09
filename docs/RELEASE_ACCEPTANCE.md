@@ -47,6 +47,7 @@ The [scope](RELEASE_SCOPE.md) was revised so that every required system has a me
 - No physical phone or tablet session has been recorded. WebKit is verified only in Playwright's build inside a container; Safari on macOS and iOS is untested.
 - No screen-reader session has been recorded. The automated audit covers names, roles, contrast and target size, not reading order or how announcements sound, and axe cannot measure text set over images or gradients (it reports those as incomplete, which the audit does not count).
 - The synthesized soundscape has had no listening review on real speakers or phone speakers.
+- The live site (`07b72a7`, December 9) predates the gap review. It serves no third-party license notices or "About this build" panel, and still has the unreadable stockroom rows, Chronicle milestone titles and folio notes, until pull request #96 is published.
 - Five art provenance archives (`art-unwritten-world-v1`, `art-tellings-guests-v1`, `art-faction-guests-v1`, `art-guests-v1`, `art-culture-guests-v1`) are built but not published as releases.
 
 ## Sign-off

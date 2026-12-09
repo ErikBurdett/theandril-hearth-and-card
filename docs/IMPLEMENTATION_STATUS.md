@@ -8,6 +8,8 @@ The publish gate ran the ordinary suite (57/57, 2.2 min at two workers). The Pag
 
 ## The 1.0 scope made measurable, and its gaps closed · December 9, 2026
 
+**Not published.** This branch (pull request #96) passed the whole publish gate: the deployment-path build and its smoke (4/4) and the ordinary suite. But the deploy to `gh-pages` was refused by the auto-mode classifier on December 9, so the live site still serves `07b72a7`, without these fixes and without the third-party license notices. Merging #96 and publishing wait for the owner.
+
 No card, recipe, rule or save format changed. [`docs/RELEASE_SCOPE.md`](RELEASE_SCOPE.md) is rewritten and stays **proposed** until the owner accepts it. The content is frozen at fourteen volumes, 30 recipes and 43 guests, so later volumes become expansions rather than moving the target. Every required system now has a measurable acceptance line and names the instrument that measures it. Four rows are new: balance, accessibility, compatibility and "about this build". English only and no telemetry are recorded as decisions. The eight actions only the owner can take are listed together. Checking the build against the revision found gaps, all now closed ([gap review](RELEASE_ACCEPTANCE.md#december-9-gap-review)):
 
 - **Unreadable stockroom.** On the stockroom's parchment rows, set names, prices, stock counts and labels inherited the dark theme's pale ink, at about 1.04:1 contrast. The committed `inventory-ledger.png` shows it. They now use the tome ink.

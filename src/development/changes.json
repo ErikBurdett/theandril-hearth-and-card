@@ -1,5 +1,52 @@
 [
   {
+    "sha": "2c7b2bf9e9a05d2267eb7879488ef93c58cb53b2",
+    "date": "2026-12-09T15:28:58-06:00",
+    "subject": "Make the proposed 1.0 scope measurable, and record the gap review it prompted",
+    "body": "docs/RELEASE_SCOPE.md (still proposed; acceptance is the owner's):\n- freezes the content at fourteen volumes, 30 recipes and 43 guests,\n  so later volumes become expansions instead of moving the target;\n- gives every required system a measurable acceptance line and the\n  instrument that measures it: a 30-70% balance band from both seats at\n  ten seeds per pairing, an empty-shelf miss rate and a collector who\n  still spends through 120 days, a 100 KiB save ceiling, the delivery\n  budget, a zero-violation accessibility audit;\n- adds four rows (balance, accessibility, compatibility with named\n  supported browsers, about this build), records English only and no\n  telemetry, and lists the eight actions only the owner can take.\n\ndocs/RELEASE_ACCEPTANCE.md gains a dated December 9 gap review (each gap,\nhow it was found and how it was resolved), Accessibility and About rows,\n2026-12-09 evidence on the balance, shop, compatibility, performance,\nsaves, content and delivery rows, and restated known issues (no phones,\nreal Safari, screen reader or listening review; the archives).\n\nThe roadmap adds an `accessibility` item and updates balance,\ndevice-coverage, delivery-performance, release-scope and\nrelease-acceptance; README, TESTING, PERFORMANCE, RELEASE_READINESS and\nIMPLEMENTATION_STATUS follow, with the suite counts corrected (57\nordinary, 67 review) and `test:webkit` documented.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 10,
+    "areas": [
+      "README.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/PERFORMANCE.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/RELEASE_SCOPE.md"
+    ]
+  },
+  {
+    "sha": "297439f1d5b968e6bc35a7edb52634ab9a257f55",
+    "date": "2026-12-09T15:28:21-06:00",
+    "subject": "Refresh the review screenshots, and capture dialogs after they open",
+    "body": "The review run (67/67, 2.7 min at two workers) refreshed 97 of the\nreviewed images; several had not been retaken since September, so most\nchanges are accumulated layout work. The refresh shows the stockroom\nrows, Chronicle milestone titles and folio notes readable again, and the\nnew dock names.\n\nTwo images were captured mid-animation: the phone menu and notices\nright after their 160 ms tome-unfold fade began, and the phone faction\nfolio while the panel replayed its opening after the viewport change.\nThose three captures now disable animations.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 99,
+    "areas": ["docs/screenshots", "tests/browser"]
+  },
+  {
+    "sha": "ab46f482359da470839f4aac44a63ea5abc2d6a5",
+    "date": "2026-12-09T15:28:17-06:00",
+    "subject": "Lead the development overview with the open 1.0 checks and December's changes",
+    "body": "The public overview's \"next chapter\" still named deeper combat rules and\nrival strategies as upcoming, both completed in October, and listed the\nfirst three \"next\" items whatever their status; its dispatches stopped\nat September 13 and said twenty-six recipes. It now leads with the open\nrelease checks (scope, acceptance, devices first), says what proof is\nleft, and carries four December dispatches: the measurable scope, The\nUnwritten World, the faction guests and the balance passes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 1,
+    "areas": ["src/development"]
+  },
+  {
+    "sha": "e3aa859a21b9e18f6d37f34618217a6c0ec68361",
+    "date": "2026-12-09T15:28:17-06:00",
+    "subject": "Re-measure the round robin at ten seeds per pairing: every recipe sits within 30-70%",
+    "body": "The two-seed round robin (116 games per recipe on each side) put The\nLast Lantern at 71.6% as the keeper's and A Door Freely Opened at 26.7%\nas a rival, outside the 30-70% band the revised scope proposes. At ten\nseeds per ordered pairing (17,400 duels, 580 games a side, about +-4\npoints, 19 minutes) they read 65.0% and 30.9%, and every recipe sits\nbetween 30.9% and 69.8% from both seats. The keeper's autoplay wins\n50.8%, the opening seat wins 52.1%, and no duel is drawn or unfinished.\nTen seeds moved single recipes 4.1 points on average and 12.8 at most\nfrom their two-seed figures. No recipe was tuned.\n\ndocs/reports/balance-round-robin.json now holds the ten-seed run, and\ndocs/CARD_RULES.md says why.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 2,
+    "areas": ["docs/CARD_RULES.md", "docs/reports"]
+  },
+  {
+    "sha": "16548091adeb7afe770b95c62c9296ccabc9c6c3",
+    "date": "2026-12-09T15:28:17-06:00",
+    "subject": "Read below the fold in the accessibility audit, and fix the two unreadable texts it found",
+    "body": "The review run's refreshed faction-folio screenshot showed the folio's\nmaterials note in pale grey on parchment, yet the audit had passed it.\nA negative control (the fix removed, axe run on the folio) still passed:\naxe judges contrast only for text in view and skips text a scrolling\npanel clips, so the audit had read only the first screenful of every\nstation panel. It now walks every scrolling container a screenful at a\ntime with the contrast rule (349 stops over 26 audits) and merges the\nnodes it finds; with the fix removed the control fails as it should.\n\nThe sweep found two faults, both fixed:\n- The Chronicle's four milestone titles inherited the parchment's dark\n  tome ink on their dark cards, 1.02:1. The committed keeper-journal.png\n  shows blank bands where the titles belong. They now carry light ink.\n- All twenty-four faction folios' materials notes inherited the dark\n  theme's pale ink on parchment, 1.6:1. They now carry dark ink.\n\nThe audit also gains the set histories screen (every folio entry open),\nkeeps up to four examples per screen so one long screen cannot hide the\nothers, and its notes say text over images is left out as incomplete.\ndocs/reports/accessibility.json: thirteen screens at 1366px and 390px,\n0 findings.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 4,
+    "areas": ["docs/reports", "scripts/accessibility.ts", "src/ui"]
+  },
+  {
     "sha": "985d1c08ccc9b03e0587fa7bba5d9c428e8f1781",
     "date": "2026-12-09T14:46:20-06:00",
     "subject": "Fetch the guests' sprite page when a guest walks in, bringing first play back under budget",
