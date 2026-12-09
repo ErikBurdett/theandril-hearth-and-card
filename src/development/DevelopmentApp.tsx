@@ -17,6 +17,10 @@ import {
 
 type Page = "overview" | "roadmap" | "changes";
 const base = import.meta.env.BASE_URL;
+// The open release checks the overview leads with; any other open one follows.
+const nextUp = ["release-scope", "release-acceptance", "device-coverage"];
+const nextRank = (id: string) =>
+  nextUp.includes(id) ? nextUp.indexOf(id) : nextUp.length;
 const numberWords =
   "Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen Twenty".split(
     " ",
@@ -164,14 +168,18 @@ function Overview() {
         <div>
           <p className="dev-eyebrow">The next chapter</p>
           <h2 id="next-chapter">
-            Working foundations.
+            The tables are set.
             <br />
-            Unfinished depth.
+            The proof is open.
           </h2>
           <p>
-            Deeper combat rules, distinct rival strategies and tactical
-            tutorials are the next proposed priorities. Human balance,
-            real-device testing and final release scope still need acceptance.
+            The proposed 1.0 scope keeps the content the demo has now:{" "}
+            {count(summary.sets).toLowerCase()} volumes,{" "}
+            {summary.cards.toLocaleString("en-US")} cards and{" "}
+            {count(summary.recipes).toLowerCase()} prepared recipes. What
+            remains is proof that it holds up: real phones and browsers, a
+            screen-reader pass, a newcomer at the practice table, a long shop
+            session, and the scope's acceptance.
           </p>
           <p>
             This is a development demo. No release date or completion percentage
@@ -181,7 +189,10 @@ function Overview() {
         </div>
         <ol className="dev-priorities">
           {roadmap
-            .filter((item) => item.phase === "next")
+            .filter(
+              (item) => item.phase === "release" && item.status !== "completed",
+            )
+            .sort((a, b) => nextRank(a.id) - nextRank(b.id))
             .slice(0, 3)
             .map((item) => (
               <li key={item.id}>
@@ -199,55 +210,53 @@ function Overview() {
         <h2 id="dispatches">Changes you can feel at the table</h2>
         <div className="dev-columns">
           <article>
-            <p className="dev-fine">September 13, 2026 · Living Cultures</p>
-            <h3>Four complete 80-card sets</h3>
+            <p className="dev-fine">December 9, 2026 · Toward 1.0</p>
+            <h3>A scope you can measure</h3>
             <p>
-              The Living Cultures now span 320 individually illustrated cards.
-              The full catalog has twenty-four adopted cultures and twenty-six
-              prepared recipes. Existing cards and ledgers keep their progress;
-              the expanded packs use the same rarity policy as older sets.
+              Every system in the proposed 1.0 scope now has a measured
+              acceptance line. Checking the game against it made the stockroom
+              readable, gave every control a name that matches its label,
+              brought the first load back under budget and put the license
+              notices on the site.
             </p>
-            <a href={`${site("roadmap")}#living-cultures-full-sets`}>
-              Follow the culture expansion →
+            <a href={`${site("roadmap")}#release-scope`}>
+              Read the scope checkpoints →
             </a>
           </article>
           <article>
-            <p className="dev-fine">September 12, 2026 · Development helper</p>
-            <h3>A public keeper's record</h3>
+            <p className="dev-fine">December 9, 2026 · Release 14</p>
+            <h3>The Unwritten World</h3>
             <p>
-              The current-state guide, checked roadmap and automatic Git change
-              ledger now have a home of their own. Use item permalinks and
-              evidence links to follow a feature from working behavior to
-              remaining acceptance.
+              A fourteenth 80-card volume goes back before RR 1 to the three
+              tellings of the beginning. The tellings stay tellings: its cards
+              show people telling, singing and carving them. Two new guests
+              pilot its recipes.
             </p>
-            <a href={sourceUrl("docs/development/README.md", "main")}>
-              Contributor handoff →
+            <a href={`${site("roadmap")}#the-unwritten-world`}>
+              Open the volume's checkpoints →
             </a>
           </article>
           <article>
-            <p className="dev-fine">September 8, 2026</p>
-            <h3>More deliberate duels</h3>
+            <p className="dev-fine">December 7, 2026 · Guests</p>
+            <h3>Every faction at the table</h3>
             <p>
-              Saved response control, resource-payment previews, touch casting,
-              combat tethers and a quieter action layout make existing decisions
-              easier to follow. Broader combat rules and strategic personalities
-              remain open.
+              Five guests from the factions that still had none mean all
+              twenty-four now have a face at the tavern. Like every guest, they
+              are Hearth &amp; Card additions, not characters from the lore.
             </p>
-            <a href={`${repository}/commit/78cbea0`}>
-              Read the battle-polish change →
+            <a href={`${site("roadmap")}#living-cultures`}>
+              Meet the cultures' checkpoints →
             </a>
           </article>
           <article>
-            <p className="dev-fine">September 7, 2026</p>
-            <h3>A safer ledger, familiar rivals</h3>
+            <p className="dev-fine">December 6–7, 2026 · Balance</p>
+            <h3>Closer contests</h3>
             <p>
-              Recoverable saves, six earned guest recipes, notices and a phone
-              station menu make it easier to return to your tavern. Progress
-              remains local; twenty named visitors use fourteen visual families.
+              Three measured passes rebuilt the fast Ember lists, Room at Every
+              Threshold and Keep the Common Works. Over 17,400 duels, every
+              prepared recipe now wins between 30% and 70% from either seat.
             </p>
-            <a href={`${repository}/commit/b81d1a1`}>
-              Read the save and guest change →
-            </a>
+            <a href={`${site("roadmap")}#balance`}>Follow the balance work →</a>
           </article>
         </div>
         <p>
