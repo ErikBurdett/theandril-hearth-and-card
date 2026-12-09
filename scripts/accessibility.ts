@@ -77,6 +77,19 @@ const screens: Screen[] = [
     },
   },
   {
+    id: "set-histories",
+    open: async (p) => {
+      await visit(p, "Card collection");
+      await p.getByRole("button", { name: "Set histories" }).click();
+      const entries = p.locator(".faction-entry");
+      await entries.first().waitFor();
+      // Open every folio entry so the audit reads all of their text.
+      await entries.evaluateAll((all) =>
+        all.forEach((entry) => ((entry as HTMLDetailsElement).open = true)),
+      );
+    },
+  },
+  {
     id: "pack-opened",
     open: async (p) => {
       await visit(p, "Booster packs");
@@ -137,10 +150,15 @@ type Finding = {
   helpUrl: string;
   screens: string[];
   nodes: number;
-  examples: { target: string; html: string; summary: string }[];
+  examples: { screen: string; target: string; html: string; summary: string }[];
 };
 const findings = new Map<string, Finding>(),
-  audited: { screen: string; viewport: string; violations: number }[] = [],
+  audited: {
+    screen: string;
+    viewport: string;
+    violations: number;
+    scrollStops: number;
+  }[] = [],
   skipped: { screen: string; viewport: string; reason: string }[] = [];
 try {
   for (let i = 0; ; i++) {
@@ -182,17 +200,74 @@ try {
             resultTypes: ["violations"],
           }),
         );
-        const violations = result.violations as {
+        type Violation = {
           id: string;
           impact: string;
           help: string;
           helpUrl: string;
           nodes: { target: string[]; html: string; failureSummary: string }[];
-        }[];
+        };
+        // axe judges contrast only for text in view, and skips text a scrolling
+        // panel clips, so walk every scrolling container a screenful at a time.
+        const sweep = await page.evaluate(async () => {
+          const axe = (
+            window as unknown as {
+              axe: {
+                run: (o: object) => Promise<{ violations: unknown[] }>;
+              };
+            }
+          ).axe;
+          const page = document.scrollingElement ?? document.documentElement;
+          const scrollers = [page, ...document.querySelectorAll("*")].filter(
+            (el, i, all) =>
+              all.indexOf(el) === i &&
+              el.scrollHeight > el.clientHeight + 8 &&
+              (el === page ||
+                /auto|scroll/.test(getComputedStyle(el).overflowY)),
+          );
+          const found: unknown[] = [];
+          let stops = 0;
+          for (const el of scrollers) {
+            const step = Math.max(200, el.clientHeight * 0.8);
+            for (
+              let top = step, n = 0;
+              top < el.scrollHeight && n < 80;
+              top += step, n++
+            ) {
+              el.scrollTo({ top, behavior: "instant" as ScrollBehavior });
+              await new Promise((r) => requestAnimationFrame(() => r(null)));
+              stops++;
+              const r = await axe.run({
+                runOnly: ["color-contrast"],
+                resultTypes: ["violations"],
+              });
+              found.push(...r.violations);
+            }
+            el.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+          }
+          return { stops, violations: found };
+        });
+        const violations: Violation[] = [];
+        for (const v of [
+          ...result.violations,
+          ...sweep.violations,
+        ] as Violation[]) {
+          const known = violations.find((k) => k.id === v.id);
+          if (!known) violations.push({ ...v, nodes: [...v.nodes] });
+          else
+            for (const n of v.nodes)
+              if (
+                !known.nodes.some(
+                  (k) => k.target.join(" ") === n.target.join(" "),
+                )
+              )
+                known.nodes.push(n);
+        }
         audited.push({
           screen: screen.id,
           viewport: label,
           violations: violations.length,
+          scrollStops: sweep.stops,
         });
         for (const v of violations) {
           const f = findings.get(v.id) ?? {
@@ -206,12 +281,17 @@ try {
           };
           f.screens.push(`${screen.id}@${label}`);
           f.nodes += v.nodes.length;
+          // A few examples from every screen, so one long screen cannot hide the rest.
+          const where = `${screen.id}@${label}`;
           for (const n of v.nodes)
             if (
-              f.examples.length < 16 &&
-              !f.examples.some((e) => e.target === n.target.join(" "))
+              f.examples.filter((e) => e.screen === where).length < 4 &&
+              !f.examples.some(
+                (e) => e.screen === where && e.target === n.target.join(" "),
+              )
             )
               f.examples.push({
+                screen: where,
                 target: n.target.join(" "),
                 html: n.html.slice(0, 240),
                 summary: n.failureSummary.split("\n").slice(0, 3).join(" "),
@@ -236,7 +316,7 @@ const order = ["critical", "serious", "moderate", "minor"];
 const report = {
   generated: new Date().toISOString(),
   notes:
-    "axe-core WCAG 2.2 A/AA rules on the production build in headless Chromium, reduced motion, at 1366x768 and 390x844; the new-keeper screens start from an empty ledger and the rest from the newest published save fixture. Automated rules only: not a keyboard-only, screen-reader or low-vision review.",
+    "axe-core WCAG 2.2 A/AA rules on the production build in headless Chromium, reduced motion, at 1366x768 and 390x844; the new-keeper screens start from an empty ledger and the rest from the newest published save fixture. axe judges contrast only for text in view, so every scrolling container is also walked a screenful at a time (scrollStops) with the contrast rule at each stop. Text over images or gradients that axe cannot measure is left out (axe reports it as incomplete, not as a violation). Automated rules only: not a keyboard-only, screen-reader or low-vision review.",
   axe: JSON.parse(
     readFileSync(
       createRequire(import.meta.url).resolve("axe-core/package.json"),

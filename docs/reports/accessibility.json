@@ -1,128 +1,164 @@
 {
-  "generated": "2026-12-09T20:24:00.392Z",
-  "notes": "axe-core WCAG 2.2 A/AA rules on the production build in headless Chromium, reduced motion, at 1366x768 and 390x844; the new-keeper screens start from an empty ledger and the rest from the newest published save fixture. Automated rules only: not a keyboard-only, screen-reader or low-vision review.",
+  "generated": "2026-12-09T21:22:26.706Z",
+  "notes": "axe-core WCAG 2.2 A/AA rules on the production build in headless Chromium, reduced motion, at 1366x768 and 390x844; the new-keeper screens start from an empty ledger and the rest from the newest published save fixture. axe judges contrast only for text in view, so every scrolling container is also walked a screenful at a time (scrollStops) with the contrast rule at each stop. Text over images or gradients that axe cannot measure is left out (axe reports it as incomplete, not as a violation). Automated rules only: not a keyboard-only, screen-reader or low-vision review.",
   "axe": "4.14.1",
   "save": "published-07b72a7-save.json",
   "audited": [
     {
       "screen": "tavern",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 0
     },
     {
       "screen": "tavern-notices",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 1
     },
     {
       "screen": "collection",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 26
     },
     {
       "screen": "card-inspection",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 27
+    },
+    {
+      "screen": "set-histories",
+      "viewport": "1366px",
+      "violations": 0,
+      "scrollStops": 23
     },
     {
       "screen": "pack-opened",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 8
     },
     {
       "screen": "stockroom",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 7
     },
     {
       "screen": "practice",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 4
     },
     {
       "screen": "duel",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 0
     },
     {
       "screen": "kitchen",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 5
     },
     {
       "screen": "chronicle",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 7
     },
     {
       "screen": "development-helper",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 5
     },
     {
       "screen": "roadmap",
       "viewport": "1366px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 22
     },
     {
       "screen": "tavern",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 0
     },
     {
       "screen": "tavern-notices",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 1
     },
     {
       "screen": "collection",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 35
     },
     {
       "screen": "card-inspection",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 37
+    },
+    {
+      "screen": "set-histories",
+      "viewport": "390px",
+      "violations": 0,
+      "scrollStops": 55
     },
     {
       "screen": "pack-opened",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 10
     },
     {
       "screen": "stockroom",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 8
     },
     {
       "screen": "practice",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 4
     },
     {
       "screen": "duel",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 0
     },
     {
       "screen": "kitchen",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 9
     },
     {
       "screen": "chronicle",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 8
     },
     {
       "screen": "development-helper",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 9
     },
     {
       "screen": "roadmap",
       "viewport": "390px",
-      "violations": 0
+      "violations": 0,
+      "scrollStops": 38
     }
   ],
   "skipped": [],
