@@ -98,10 +98,12 @@ test(
     await expect(notices.getByText(/The sign is turned/)).toBeVisible();
     await notices.getByRole("button", { name: "Mark all as read" }).click();
     await expect(notices.locator(".unread")).toHaveCount(0);
-    await docScreenshot(page, "mobile-notices.png");
+    await docScreenshot(page, "mobile-notices.png", { animations: "disabled" });
     await notices.getByRole("button", { name: "Close Tavern notices" }).click();
     await page.getByRole("button", { name: "Open tavern menu" }).click();
-    await docScreenshot(page, "mobile-station-menu.png");
+    await docScreenshot(page, "mobile-station-menu.png", {
+      animations: "disabled",
+    });
     await page.keyboard.press("Escape");
     await expect(
       page.getByRole("button", { name: "Open tavern menu" }),

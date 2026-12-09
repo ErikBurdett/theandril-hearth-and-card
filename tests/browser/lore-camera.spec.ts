@@ -55,7 +55,9 @@ test("faction folios retain chronology and open their connected full-art cards",
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
-  await docScreenshot(page, "faction-folio-mobile.png");
+  await docScreenshot(page, "faction-folio-mobile.png", {
+    animations: "disabled",
+  });
 });
 test("tavern camera pans and zooms without moving the keeper; reset and transformed walking work", async ({
   page,
