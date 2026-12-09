@@ -9,6 +9,10 @@ import { duelists, type RivalProfile } from "../content/tavern";
 import { livingRecipes, livingRecipeDeck } from "../content/living-cards";
 import { quietRecipes, quietRecipeDeck } from "../content/the-quiet";
 import {
+  unwrittenRecipes,
+  unwrittenRecipeDeck,
+} from "../content/unwritten-world";
+import {
   cards,
   cardById,
   isResource,
@@ -420,7 +424,7 @@ export const challengeRecipes = [
   },
 ];
 presets.push(...challengeRecipes);
-presets.push(...livingRecipes, ...quietRecipes);
+presets.push(...livingRecipes, ...quietRecipes, ...unwrittenRecipes);
 export function recipeUnlocked(
   game: { unlockedRecipes?: string[] },
   id: string,
@@ -431,7 +435,10 @@ export function recipeUnlocked(
   );
 }
 export function presetDeck(preset = "fellowship"): string[] {
-  const authored = livingRecipeDeck(preset) ?? quietRecipeDeck(preset);
+  const authored =
+    livingRecipeDeck(preset) ??
+    quietRecipeDeck(preset) ??
+    unwrittenRecipeDeck(preset);
   if (authored) return authored;
   const p = presets.find((p) => p.id === preset) ?? presets[0],
     pool = cards.filter(

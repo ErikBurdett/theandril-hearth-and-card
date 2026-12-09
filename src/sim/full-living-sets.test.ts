@@ -23,12 +23,10 @@ it("pins all 736 released definitions after three Keeper revisions and twenty-tw
 it("preserves a saved folio pack receipt and all eight historical seeded boosters", () => {
   // Catalog and guestbook migration add empty fields; saved holdings stay exact.
   const decoded = decodeSave(JSON.stringify(existingSave));
-  expect(decoded.products["the-quiet"]).toEqual({
-    stock: 0,
-    price: 48,
-    sold: 0,
-  });
-  delete decoded.products["the-quiet"];
+  for (const id of ["the-quiet", "unwritten-world"]) {
+    expect(decoded.products[id], id).toEqual({ stock: 0, price: 48, sold: 0 });
+    delete decoded.products[id];
+  }
   expect(decoded).toEqual({
     ...existingSave,
     rivals: {},

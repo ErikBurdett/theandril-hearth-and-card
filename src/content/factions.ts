@@ -1,4 +1,5 @@
 import { quietContinuity, quietFactions } from "./the-quiet";
+import { unwrittenContinuity, unwrittenFactions } from "./unwritten-world";
 import {
   livingFactions,
   livingSetFactions,
@@ -238,10 +239,12 @@ export const setFactions: Record<string, readonly string[]> = {
   ],
   rekindled: factions.map((f) => f.id),
   "the-quiet": quietFactions,
+  "unwritten-world": unwrittenFactions,
 };
 export const setContinuities: Record<string, string> = {
   ...livingContinuities,
   "the-quiet": quietContinuity,
+  "unwritten-world": unwrittenContinuity,
   "first-oaths":
     "These cards remain in RR 1–800. Modern shelter duties, camp passage and public maker obligations are comparisons across time, not claims that today’s factions attended Cold Ford.",
   "witness-roads":

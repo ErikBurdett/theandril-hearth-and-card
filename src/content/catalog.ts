@@ -3,6 +3,11 @@ import { tableWords } from "./wording";
 import { livingSets, livingSetIdentities } from "./living-cultures";
 import { livingCards } from "./living-cards";
 import { quietCards, quietIdentity, quietSet } from "./the-quiet";
+import {
+  unwrittenCards,
+  unwrittenIdentity,
+  unwrittenSet,
+} from "./unwritten-world";
 export const traditions = [
   "Flame",
   "Storm",
@@ -296,7 +301,12 @@ const foundationSets: CardSet[] = [
     ],
   },
 ];
-export const sets: CardSet[] = [...foundationSets, ...livingSets, quietSet];
+export const sets: CardSet[] = [
+  ...foundationSets,
+  ...livingSets,
+  quietSet,
+  unwrittenSet,
+];
 export const setSourcePath = (set: CardSet) =>
   `docs/lore/theandril/${set.source ?? `The Book of Broken Roads/${set.chapter}`}`;
 export const setCoverId = (set: CardSet) =>
@@ -405,6 +415,7 @@ export const setIdentities: Record<
 > = {
   ...livingSetIdentities,
   "the-quiet": quietIdentity,
+  "unwritten-world": unwrittenIdentity,
   "first-oaths": {
     colors: ["dawn", "grove"],
     archetype: "Oathbound fellowship",
@@ -782,7 +793,7 @@ export const cards: Card[] = foundationSets
     for (const c of list) c.rules = tableWords(c.rules);
     return list;
   })
-  .concat(livingCards, quietCards);
+  .concat(livingCards, quietCards, unwrittenCards);
 export const cardById = Object.fromEntries(
   cards.map((c) => [c.id, c]),
 ) as Record<string, Card>;

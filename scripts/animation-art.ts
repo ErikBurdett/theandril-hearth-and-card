@@ -159,6 +159,12 @@ const groups: Record<
     cols: 6,
     magenta: true,
   },
+  tellings: {
+    ids: ["customer.turfcutter", "customer.kilnfirer"],
+    rows: [0, 498, 1024],
+    cols: 6,
+    magenta: true,
+  },
 };
 const blank = (width: number, height: number): RgbaImage => ({
   width,

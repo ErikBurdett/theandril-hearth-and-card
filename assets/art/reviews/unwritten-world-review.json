@@ -1,0 +1,821 @@
+{
+  "scope": "80 of 80 The Unwritten World paintings visually reviewed at 256x384 on seven contact sheets, with figures and doubtful subjects rechecked at 2x. Every written observation passed the TypeSafe review guard before exact-hash approval. Approval is never inferred from generation or technical validation success.",
+  "reviewer": "Claude Code visual review (Claude Opus 5.5)",
+  "reviewedOn": "2026-12-09",
+  "cards": [
+    {
+      "cardId": "unwritten-world.1",
+      "inputHash": "9b1d013d754c78c4b0ed7f66c7ba4a597d0b2f1131bb3ff306aaf82b7ec95eca",
+      "candidateSha256": "16adeee489f37ec38228bff21c56363467cd0003f7c168f29134cb46241e6846",
+      "sourceSha256": "76d96389dfa73c54502acd3b242c820405538cf88d807ea7f6ef550ab9266a04",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Muscular miner in hide and wool braced with both arms around a timber prop in a lamp-lit gallery, an oil lamp at her feet and mountain valley beyond the adit; subject and action read at card size.",
+      "reviewGuardDefectProbability": 0.06
+    },
+    {
+      "cardId": "unwritten-world.2",
+      "inputHash": "1fc9f2b14a01aa5e591c762040eaa1763a4beffbaa1a61ab7f0d2664ffd719b6",
+      "candidateSha256": "7edc60f2c104ca5694a4695bba5cc2b1fbbac60393b9b28c047d1ca90bfd534e",
+      "sourceSha256": "b46161347b0ee802777881bb944854d0c4cdb08b76e60e7faa80a81feaee737e",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Crouching child in fur on a scree slope pinning a grey adder with a forked hazel stick beside an ore seam, valley and kilns behind; snake and stick read clearly at card size.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.3",
+      "inputHash": "07891e3868cfd762aee000cba13db16f23ab9ab8fcef3b5c0b86e995765bc1d3",
+      "candidateSha256": "be2e9df3c4184eea3006ab0dfae029a9c704aac826f844fa9732bf58f803aded",
+      "sourceSha256": "98768675a401fbcf362f8eac542e7727878a5706d644969b7dd9fa1f0f0ae9d8",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Potter in hide and wool singing with raised arms beside a glowing domed pit kiln while children feed it and listen, clay pots in the foreground and a valley of longhouses beyond.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.4",
+      "inputHash": "cdd7f4a6c5d5460efd9406d5fbe741b4ff9b834db4a5bb6fb02de18e3fcac69f",
+      "candidateSha256": "bb209d5c66d9405524823e727d53236ebe14c7af9587007db86c761cae06aa40",
+      "sourceSha256": "a407239b0505198750082f37ef93559f41ffb2d556d4d831fbec62a7ae3f3086",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Herder in a fur cloak standing on a grassy ridge with an upright spear and a grey dog, smoking beehive kilns in the valley below at dusk; vigilant stance reads clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.5",
+      "inputHash": "13af6c6c0bc5f980accaecbe05643ecce00a537fe1280d49b87a80046a5fa9dd",
+      "candidateSha256": "145b43bd207263abcaa5d425aaada8c712a43419ca50c8032c4297f8f0c59391",
+      "sourceSha256": "c592b2bcc444f5de3e3523332795f91be752e7d35f9aabd6187af4f498a6e17d",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Slinger braced on grey scree whirling her sling at a flight of crows above a kiln yard, valley and chalk terraces behind; reach action reads at card size.",
+      "reviewGuardDefectProbability": 0.15
+    },
+    {
+      "cardId": "unwritten-world.6",
+      "inputHash": "4eb463e45b16fee5ae727e85123c8bf5500f31b4878deb4f2c76be76170241fb",
+      "candidateSha256": "1b22273a5822c0cc96de3d28a89182021644a711aa43d5f03a00315cbe0e32ff",
+      "sourceSha256": "c2822ae78eeaafe62cced30b6c9d68f3a9acf5846e52a77b01ae2241e2a72ee4",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "White-bearded elder holding up a fired bowl to show its crack to crowding apprentices, more bowls on a stone table and a slab painted with pictures of bowls (no lettering); kiln and valley behind.",
+      "reviewGuardDefectProbability": 0.25
+    },
+    {
+      "cardId": "unwritten-world.7",
+      "inputHash": "ca22b62f4ef8c1d4568bad4e67df05436a9604b1bae6cbe3779f111ec7651b1d",
+      "candidateSha256": "862dbf4c34d008eadc96e21844b237e9d6645359d7338ffa69b38bb0f1636cd6",
+      "sourceSha256": "634edb228b0cc323928839f74d8ac5ee820e7afacc58f420cbaff03a676bce60",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Runner with a basket of ore on her back bounding down a snowy pass through a storm, valley kilns smoking far below; haste reads clearly.",
+      "reviewGuardDefectProbability": 0.11
+    },
+    {
+      "cardId": "unwritten-world.8",
+      "inputHash": "98e569c031358df4d41877fc2bfd2f37f2f119c253eb08ef60e8dea4eb9fc562",
+      "candidateSha256": "45b25dc31e41a0522006bc854ce60d2b247d1a14ea0c8c07a281fed68f4aa137",
+      "sourceSha256": "95f3ea0e35f685865ae4604d57a926ab3fd529289b0a325a88e5847266b3df58",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Potter fitting a copper band around a cracked clay jar while water pours into a bowl and the household gathers to drink; healing and mending read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.9",
+      "inputHash": "5592dd78eadaf001d4d5807a143e745751d412c71acf41a8dd899fc85d5b5747",
+      "candidateSha256": "45440a8696b95f3fcd654027db29e2669294b01597d6a95fd56e26e14414dc1c",
+      "sourceSha256": "443dd05022d3b00d6cbaff3230ac1b608f772d2243fe5dd42ee3ec343cbcd07c",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Broad warden in a deep hood with the face fully in shadow, heavy fur and iron plates, an iron maul across a basalt doorway cut into the mountain; small villagers at the foot of the steps give scale.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.10",
+      "inputHash": "128ba6a9d312acbd0f82710d36a5efde7fa6a004e6ff5058b306bf593d593158",
+      "candidateSha256": "af8acd4acd31bcf4db94c255489691df03084ea9745da0f30a80c0b8bf743f04",
+      "sourceSha256": "d456f1dcd14abd7cd7f7bb911ebfc38c212bfc18cb5421df52b29aa251009eab",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Bearded forge-keeper in a scorched leather apron hammering at an anvil in a basalt hall while apprentices work the bellows and watch; forge glow and steadfast stance read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.11",
+      "inputHash": "a4a790800151090ddac60b2423b3787d9ae4a7cebf40a08284ae26f3f37d793c",
+      "candidateSha256": "7e25399b0191e90d2aac7e3ee404923b5e53854dc2fd0552510cad8044cc6566",
+      "sourceSha256": "578dcb7ff1ac3cd04203f5da5725b8181cdfa8aa0a2a956ea111ec7d8518e711",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Two miners push a stout timber prop into place under a gallery roof while dust drifts down, and a translucent amber glow arches over their lamps as protection; the action reads at card size.",
+      "reviewGuardDefectProbability": 0.09
+    },
+    {
+      "cardId": "unwritten-world.12",
+      "inputHash": "f09c8f06aecf695706a9f3d6c470bed8126a07034e870116951aea6815221a5e",
+      "candidateSha256": "f6cf97576ceac84b0dfd9e0944e1809d51e571749ffd6ff49fece6950f4e6f50",
+      "sourceSha256": "fe3ef6ce589f985410a1a09e40a21e6f0e6be71569603788b0b57f8369da615c",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-0.png",
+      "reviewSheetSha256": "8aad00f99b417e10f8571e8a1f1e58cd3c888ae3f42bd0e2619451395114a46c",
+      "observation": "Potter knocking the door from a roaring kiln with a long pole; a blast of white heat drives a grey wolf, unhurt and fleeing, out of the yard; fire reads as damage.",
+      "reviewGuardDefectProbability": 0.3
+    },
+    {
+      "cardId": "unwritten-world.13",
+      "inputHash": "54ff62600f4b9cd82a6002da29fa12c610ac55baf85fe4e8662331b8b612251c",
+      "candidateSha256": "d111baf813566b61788523dc14f7846466ba7883bd5453c480da9ea701c518b8",
+      "sourceSha256": "6b024f2182ff370471c294ddfb9a198a82e8ce62c2725f7b8470eb5a4c1e9212",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "A miner tips a wooden bucket of snowmelt over a dozing kiln watcher, who rouses with his spear in hand inside a warm golden glow; kiln and valley behind, readying reads clearly.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.14",
+      "inputHash": "3d0014007a4ab2f1b5c4df3337e292486c3eb1f561a97ae695afea41aef98971",
+      "candidateSha256": "348ed6aa181c16218ecd08f5f8d95d5ef890f3fc9d7320c0c0b8891c1b4a2abd",
+      "sourceSha256": "b70cb60ca787f7650346bdf0dea136e912ec91e6273a297ea69e029d4bbb0bd7",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Smith plunging a white-hot blade into a stone quench trough in a burst of steam, onlookers cheering beside her; a strong, bright focal action.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.15",
+      "inputHash": "0744c99753696cbeb6dc0ee40dfce4b846d29831ae931f14aac6fc4b83fd7ca5",
+      "candidateSha256": "c581511885ada8ac227e71dd60cd9717789da6747307d5e3e26f3900588e2e86",
+      "sourceSha256": "5952d4c54d7d2413d47c3c8525855ad996129a9f39b1f7b25be918159f88cc5a",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Elders seated behind a row of fired pots naming their cracks to apprentices, one elder gesturing, a hide panel painted with a pot pattern and no lettering; kilns and valley behind.",
+      "reviewGuardDefectProbability": 0.16
+    },
+    {
+      "cardId": "unwritten-world.16",
+      "inputHash": "1e8b6772ee5c5e78605cbf5807e561e5271f6e1020e3a8a673c5549b7fc2279d",
+      "candidateSha256": "ecc115401717e9d8d1477399e18f666b9a5980cdd8d6ac910c358e8d72ddecd4",
+      "sourceSha256": "a24d5757ac01e961aba82ffae9943a148bbe92641c284b18b7ef6c6eda19059f",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Mountain households crowded around a great clay stove in a stone hall while flatbread bakes on its shoulders; warmth and food read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.17",
+      "inputHash": "65e690c0f1048aadd3a90c8a21e3ccb3518d6ca14a5096914451bd8aad27b358",
+      "candidateSha256": "3e2bee4c6a96091b59a72c21e5f7f47a35a8ebfa23ee02059778b373ab31985a",
+      "sourceSha256": "e22a01cd68e8cbe59206dd8d9353ae82301540d762ea3d52dababb82da6cf496",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Miners in a lamp-lit cave mouth while a pale stream of cold light flows from a distant smoking forge across the valley into their bright lantern; reads as drawing strength from a rival fire.",
+      "reviewGuardDefectProbability": 0.07
+    },
+    {
+      "cardId": "unwritten-world.18",
+      "inputHash": "43f76304f35859ccd405ddee24436d9330fb21c199eb5036a64cec743338821b",
+      "candidateSha256": "a2a683efc53507a904f1cafe77b2b682fdff30f02562946a1c56da061e6382b5",
+      "sourceSha256": "27097d9e1cc721135726162fbc1a0f114eae1d7cd026d6969a62c1fc2ce48ec0",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Worker pumping a large pair of goat-hide bellows into the mouth of a clay furnace, copper bowls and a basket of ore nearby; the object and its use read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.19",
+      "inputHash": "3cdb72614717ce052afdeb9d755befe46a230848c7f3673a64a81d1f4a0a2a06",
+      "candidateSha256": "f9c455bcb32456fc9079251bf54e797273ffff962f6f6707a58e50f415ff28fc",
+      "sourceSha256": "59e2e0cc2c9aaa03687174a0dec552d84ca4fc2cf1a303fa0b1c03707830a170",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Villagers re-mortaring a long crack in a stone hall wall in spring, children pressing their palms into the wet clay beside baskets of mortar and blossom garlands.",
+      "reviewGuardDefectProbability": 0.05
+    },
+    {
+      "cardId": "unwritten-world.20",
+      "inputHash": "93c234e4519a8931fdb07a04d72f259d2c111f11eaa86c0cca8562c73e040bc3",
+      "candidateSha256": "2b148da2ead664c9d270a8c69262de075b81e4f1c4b8d1632878ed34497d8641",
+      "sourceSha256": "a8d82c2d6faa119e3b55739f9e2a1b083ae21f6d5c4f71d6fb49ce0082cb21a8",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Squat stone signal oven on a heather ridge belching a tall column of dark smoke at dawn, a watcher with a spear beside it and the next valley beyond.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.21",
+      "inputHash": "ec462088b4017aa0796febe7b0c129b7ac56975dac65ff70c1d2678b46ec870f",
+      "candidateSha256": "a0982a42afbaaa79a1e342320949941059674f5338526f0a1e9c3318e11ff44f",
+      "sourceSha256": "c0e2dc7e8812bfd6917592333ded63ed3af28092eb636540c5c21f5543386b9d",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "A crowd of valley workers hammering together along a long open-sided forge under a timber roof, sparks and glowing iron in one rhythm.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.22",
+      "inputHash": "0273eed2e7307fdb280cd7997fe40e0f843f83463a95368267461ff32911cee8",
+      "candidateSha256": "d8cb570eae52436b4f822f202aa9e1c38317c6bf1630c18362d62c5c760e8646",
+      "sourceSha256": "72c8ad9b734781e9e4c705b56b37f421957cc823faa1b6e1c86e84673650329d",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Grey-haired kiln-mother in a soot-dark apron holding up a fired vessel to show its flaw to apprentices beside a glowing kiln and pots; strong Hero portrait.",
+      "reviewGuardDefectProbability": 0.05
+    },
+    {
+      "cardId": "unwritten-world.23",
+      "inputHash": "4485291f15c980c3008ca2ac7e74dbaf1d8a71f5bf22cf7dc3313739377c12b4",
+      "candidateSha256": "922f5cb5305fda79cd6ac1220b822df51976a326bd403cfb2eedafab3e5309d0",
+      "sourceSha256": "8d76ec4a73650799310aa3bb48efbb7e8e1e769d0a8ed1002e26a391936af357",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Girl sweeping the stone path to a grassy family barrow with a heather broom at dawn, lamplight glowing within the barrow door; quiet and readable.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.24",
+      "inputHash": "6abad10ea0792a001d5c922e92f4b1791595663bd914f1f04c5cf6ee190ba8a1",
+      "candidateSha256": "9efb1186eb26963a36bfb26c769c5094d3b838602eeaf92e9b77eb5d64ad54da",
+      "sourceSha256": "1cf6431309a10f41f7111d01942e4878e6ce357d520f057ead53dad2157600ed",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-1.png",
+      "reviewSheetSha256": "ce5b07972cd2bbc0b874e1b5a08af07c6f3f691bcd1b716e517e70fb3f93ee22",
+      "observation": "Farmer pressing seed into a furrow while a faint ancestral face rises in the smoke above him as he names his grandmother, kin behind; remembrance reads at card size.",
+      "reviewGuardDefectProbability": 0.45
+    },
+    {
+      "cardId": "unwritten-world.25",
+      "inputHash": "b9bfa50e423af5c7bdca2daffbf843f7df32829f8945ab98e4f85685aad0981e",
+      "candidateSha256": "fa9ecc84dfecdefb2e87fe39aafcfc348889b3cb8b710948d27e8c5885053fbe",
+      "sourceSha256": "0b4276727cb532f0b6ec7fb29d7e62eae232dcbc024f25cc021cb576e0b6d2fc",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Grave-tender with a basket setting honey cakes on the barrow stones while hungry children share the rest around her; warm and readable at card size.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.26",
+      "inputHash": "08ba0db882429d7cf25ebc77d38a3914d59ffb5a8527d6534225dea42ae18469",
+      "candidateSha256": "49a70c83568c96426d17d60d69be3d32f6c7ff24690806e33e665cc7f300efd3",
+      "sourceSha256": "39ff5401fff3ba9bd211e4e7d34d8159993cdd174423a6ce99d674d5f91a65f1",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Farmer with a wooden rake burning the stubble at a field edge, sparks streaming over the river toward distant figures on the far bank; fire reads as damage.",
+      "reviewGuardDefectProbability": 0.11
+    },
+    {
+      "cardId": "unwritten-world.27",
+      "inputHash": "e6e024d73b941408397312c735fb5d17deeb110f2b6bb8a3f7ff3e036ffe78ff",
+      "candidateSha256": "972a40e9a5b72a7fbcbb5ac680e21e50f83ac430be49b004fe208f32c9491e7d",
+      "sourceSha256": "87a0d7147ed499ca03788d1c87924d16d0cc2e3c1f6e66a6f56f48b7627007bd",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Two dark horned oxen hauling a burial sledge up a mound through frosted reeds with villagers walking behind; heavy, forward motion reads clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.28",
+      "inputHash": "d23d0165d65e510a5cd4af9f65defd16df5d86ec6375b466045baeefa92e4978",
+      "candidateSha256": "66834121e0dcc8cbe7dd83c1fa75fac92c1cee4e78da7ff1c7385533b3ed29d8",
+      "sourceSha256": "8430cac2e623cc8af50b9e6204cc55aa1e0c76a2999d60da30983ddf0a110482",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Watcher seated on a grassy barrow guarding grave goods of copper and cloth while ravens wheel overhead and perch on a stone; the watch against flyers reads clearly.",
+      "reviewGuardDefectProbability": 0.07
+    },
+    {
+      "cardId": "unwritten-world.29",
+      "inputHash": "d6dcc7e3c8aaed7b067790ad741bc44578002e57380004ce4ca4270c8c580248",
+      "candidateSha256": "2f677f783348d59bf6fdc68c54daa1956ffdc375fb23148693bb5ad7862177d9",
+      "sourceSha256": "0ff14536f57731d54e37ac1194a4562b26977445c2db2fe24708b33c28f0772d",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "White-bearded elder in a grey wool cloak holding a dark thorn-tipped spear beside a carved post with spiral carvings and no lettering, fields and valley behind.",
+      "reviewGuardDefectProbability": 0.26
+    },
+    {
+      "cardId": "unwritten-world.30",
+      "inputHash": "21880a1f2cc560e3076e59d396cfd5338686ed726be41a3ecb8909da2d1c3afc",
+      "candidateSha256": "c8fe5c54f981ecca8d77f9540a2779d76788e78d1eb5b719cedaec05f651eee1",
+      "sourceSha256": "1ae37e25e21443dd72c4cbd20da472270d93a021383109baffc8bc7c9dcfbc6c",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Runner splashing across a shallow ford toward a longhouse village where people turn to hear the news; speed reads clearly.",
+      "reviewGuardDefectProbability": 0.17
+    },
+    {
+      "cardId": "unwritten-world.31",
+      "inputHash": "82a21a6d921578994be18dfae2bb8852ae0c8aba3424c3f2a54715080c74f2ac",
+      "candidateSha256": "c72aae7da67ae118a01f27a68f2944a5a58b5d27c77700b9e6f11cc22150b884",
+      "sourceSha256": "6a2bc1d807cd4a2230104964f6bf61f78f6b29c619c3d67ca5daf5ed310b945e",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Bone-setter binding a farmer's forearm in willow splints beside a basket of herbs and food, longhouses behind; care reads clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.32",
+      "inputHash": "eab93bb3796f62d06af515776ea6a99840c335bf6538c549bc09240dd4153c26",
+      "candidateSha256": "dbac34688d86fd39a4f6a8191fcb78b63534a7bc8831e9b945b79603882563c9",
+      "sourceSha256": "ecd63fcc426d61bf55e7dbec5f82826ad456c23de30d1cdf1296d53cf34a73cc",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Villagers hauling a great chalk-white stone uphill on rollers with ropes, an organizer pointing the way; collective effort reads at card size.",
+      "reviewGuardDefectProbability": 0.07
+    },
+    {
+      "cardId": "unwritten-world.33",
+      "inputHash": "dc2aedf8db2b8c363e4d1c7ddfc48b739653e7409e6a952f494a4d49f6027559",
+      "candidateSha256": "02cbe9b94429f1eeac74233da1a225c101b41de95ac54fc44a0676927eb44108",
+      "sourceSha256": "c305d508831d9a5bb4f8e3f708f36cb562104163f41c9c9a9724fca41076fe16",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Farmers straining at a stuck plough while a warm glowing mist of helping figures surrounds them; the added strength reads at card size.",
+      "reviewGuardDefectProbability": 0.23
+    },
+    {
+      "cardId": "unwritten-world.34",
+      "inputHash": "6ee22d1de0d89393be33c8b91416c3fc13429f63e142165e2e323e9133d84c38",
+      "candidateSha256": "c7d7d132c88ed2b8c361e0fb257ebe268428071ebb320b308f8b4d7cba3349ab",
+      "sourceSha256": "bd237fc0eef17b6da893f2e749814031db48f03d0d92d963ced5270c18b693dd",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Woman flinging a glowing coal from iron tongs toward a fox slinking at the hen yard beside a wattle fence and hearth; fire reads as damage.",
+      "reviewGuardDefectProbability": 0.08
+    },
+    {
+      "cardId": "unwritten-world.35",
+      "inputHash": "7b7cebba2988c3a1ec245daa79ee776f7d4f2d0520a526a9b8ace76f61fa2221",
+      "candidateSha256": "75b3fc45a2a1557659216c1c227a450bb22dabc37aa96aeba83ff78184c3b022",
+      "sourceSha256": "ad622c550e9aa6ab200e88d38d4287fd1ba69a07b026fa1630d7154be31a2333",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Mourners passing loaves hand to hand around a table at the barrow mouth in soft warm light; food and comfort read clearly.",
+      "reviewGuardDefectProbability": 0.02
+    },
+    {
+      "cardId": "unwritten-world.36",
+      "inputHash": "8c1bb5158e5c4a0824cc54bf08b4d69c2d9dd5234172d5a4faad2a72a42088ce",
+      "candidateSha256": "edd4d68b0de0c9cce262de1238635f70a06b695e239514134e60d5aec5d62322",
+      "sourceSha256": "48de3b6a5f709f0cfb3b1486872fdfc7b58aab187141b376220cf47a21613838",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-2.png",
+      "reviewSheetSha256": "8688ef3d466c9c6eaec35f76ed49e4c1544c6db70b90e41a41f2a1f68a302d1e",
+      "observation": "Kinsfolk heaving a great stone across a barrow mouth as rain lashes the plain and the river rises, a translucent protective arc over them; protection reads clearly.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.37",
+      "inputHash": "9aa8fa665af655a98c8931e31ddeca9d8e17eace7f9ba400fa356144b0b0e2ae",
+      "candidateSha256": "b2a3c348c327cf05a525156513ed856c525bd0ea8f2a6080f382e5b602abb31d",
+      "sourceSha256": "73ebdc646ceb83bd6c67f53504417d0f69b95fce9b2e17b4f0892568c777e4d3",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Villagers sowing barley in a ploughed strip while one swings a smoking censer and another raises a hide banner painted with a barley sheaf, its only marking a picture; barrows and hills behind.",
+      "reviewGuardDefectProbability": 0.11
+    },
+    {
+      "cardId": "unwritten-world.38",
+      "inputHash": "b766245206d773b23af91e5da17c0a5814348ce3c6617561e45b994a4146992f",
+      "candidateSha256": "2dfc4299367d1c790fe0a68b5500af42dc405b3e435e278d4e9ae4a0d40d9531",
+      "sourceSha256": "ffe6daf49e385a1f423e8a4e848b0e44444af97b83648a54feebee3dd5a16d6e",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Households standing at a barrow with offerings of grain while a pale plume of smoke curls up from the lamps toward the sky as an elder speaks; remembrance reads clearly.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.39",
+      "inputHash": "45b0fdaa81683971e237f396f1162a34ae480e5c30c25779fa2c2ef3fa8d474e",
+      "candidateSha256": "991c746ab2ac9231ad15270deb066fe92822f6c0b526a91bc556f0eb89144c28",
+      "sourceSha256": "0bf0601a2dbee648641092287816cc30572956e624bd29d1c72c6cdb0e754437",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "White-bearded elder at a barrow fire reciting with one hand raised while the households around him count generations on their fingers, bowls of grain at the hearth; remembered aloud, with no book, chart or banner.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.40",
+      "inputHash": "afca37a42845692577dad4585e43c983834fedb3b62520d0eeb9ad52c86857db",
+      "candidateSha256": "45bb706476f8201e70dd1c30d81c5fd44eb650e5bfc10a22c3d74c61bbaddd71",
+      "sourceSha256": "59e2317e2d09585d6250d9990f517354d4793f5859abb88d803d046171c92917",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Hand trimming a small tallow lamp set in a stone niche of a barrow passage, a sheaf of barley beside it; the object and its place of use read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.41",
+      "inputHash": "bc21b24ea4215f2c6ddac2662a55e89b507e2063c56b35a18b5c1beeeedd1968",
+      "candidateSha256": "724fdf5fd2f3728a9ad3ab8b53bcf43d10e48ef3e669e7d7d85c47236a115d6c",
+      "sourceSha256": "1b44d8822de4a3be13d7362b6bb4b4e0d2ba26fe117fc2de55ddaca97e87863e",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Tall carved timber post of stacked ancestral faces bound with barley garlands at a field edge, villagers bringing offerings; carving is figurative with no marks or lettering.",
+      "reviewGuardDefectProbability": 0.05
+    },
+    {
+      "cardId": "unwritten-world.42",
+      "inputHash": "3d7b4ce2b9a033541ba0ad602f7d9c2c11eb6102a56b6a413783ea355bc69ec9",
+      "candidateSha256": "1a93ea2c74ccec641839c4af44e468208c4079638b349d5aef535e4fe60af130",
+      "sourceSha256": "93deef82d4f74c7d82158d6f39ea1420a3408dc3faa70d86f6aab17b6dafc940",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Young woman carrying a lidded clay ember-pot cradled against her chest beside a forge bench, people gathered behind; the object reads clearly.",
+      "reviewGuardDefectProbability": 0.02
+    },
+    {
+      "cardId": "unwritten-world.43",
+      "inputHash": "6afee5570b4094a85e77f95b3b4f4da4b6cda0c77cd927a7c5944261d3267a12",
+      "candidateSha256": "485c95271ad3632c5ebd9684d854051ab7dba31940ac09ece64979bc08777b50",
+      "sourceSha256": "93be5ef774938236c981b44b89919036566b67ea733947b4e0901866ba1450bd",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "A crowd of households seated around a stone hearth inside a barrow chamber, a pale doorway of light behind them; shelter and welcome read at card size.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.44",
+      "inputHash": "680e0c2675e1819647b6558273eadf760125aa7f926cfbe39815c76f5516a6ce",
+      "candidateSha256": "615113514622b2b3bb21291de4a7642c181546f30fd8b67675218beb52adcf70",
+      "sourceSha256": "49312bcf2114dcc95cb0ba72290514318081a719ed5086ae778aa606bebd8c7e",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Grey-haired rememberer in a layered fur cloak with a staff and bead strands, one arm raised as he speaks to listeners seated beside a barrow; strong Hero portrait.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.45",
+      "inputHash": "367807ef6af22233ba672424291b3da4eab8479976e49157ea540bf3bb03c498",
+      "candidateSha256": "655a02e9784677a95e100712bee3046ccd806bd69eea9631ee5a48665175da7a",
+      "sourceSha256": "91cbf423faae60e1269c3a78527ce22106c96a1d15263df638c60a5e08bd8b2a",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Runner bounding up a hillside past a raw, unworked standing stone with one hand on it, others following below; speed and the stone read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.46",
+      "inputHash": "e7d4aba8a2c7b218592c6b8b5156e90a846f09e4c3933a874790ec4057d5b47a",
+      "candidateSha256": "5958c3b44af8a942ed790388ed3b58e6b25d47a595a993e7d8f29e7a8b412134",
+      "sourceSha256": "565225cf98d4d03c3c945fd314f200e4f17e42ec74e56d95f9074f42510d0f33",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Large pale spider waiting in its web across the mouth of a chalk-cut terrace passage; reads as a guardian of the old place at card size.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.47",
+      "inputHash": "c41ea4a8cc2178a80f9eb14e26564a1bedd4007d47c07c6b4de171f62e203692",
+      "candidateSha256": "c5f66a77878feda597664411fd5822d055834deebe8b0263851cc3146089a4b6",
+      "sourceSha256": "2b5b10cd1a555f5a0cc180144fd534a2e7119ee1cb3305fdc6e370326cb35e97",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Spear thrower on river boulders hurling a fire-hardened spear whose glowing point strikes a raised hide shield across the stream; no injury shown.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.48",
+      "inputHash": "42ec2039815ddc0305a1d893645c2a6829fdfb082285dea205f7d9b214c50e94",
+      "candidateSha256": "b0a5516199ec7b8b5082f345a7c3d0b9d090bedbeddef75530cde174db6bd256",
+      "sourceSha256": "4607eddaf4010d1c20850288cf93c2f5022db61494c2206668b3f80f6a4ed176",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-3.png",
+      "reviewSheetSha256": "2dc49e542219ed44ad6864cbc971bd5055025e1a785c623fbc71e43cdae13433",
+      "observation": "Great brown bear rearing at a snowy cave mouth in a high pass while hunters with spears hang back below; small figures shrinking from it read as Daunt.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.49",
+      "inputHash": "c93e18f835f0884e75814a1574cbaf5dd9834f29c9cb10140c60111d66f31504",
+      "candidateSha256": "980748572e0aef60be5ca2a33210f6680a3bd075da58f504d2d97399de98bdaa",
+      "sourceSha256": "e3397a9708113b81ff40eb3da8c19d35cf03489fcadf63151708c78b9221dce9",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Archer kneeling on a stone cairn drawing a bow on hawks wheeling overhead, sheep and valley below; the watch against flyers reads clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.50",
+      "inputHash": "e6201beb1768c0e3b5797c480f2d19b60aef12107de747713e9919c67de34f22",
+      "candidateSha256": "812a6d88cc946d2edef8a930142e429a5b55a6592f518a743c6c259f08792a6a",
+      "sourceSha256": "18c575b791c57cc74142e8da1b4cb652cb01e5e4c4645bd80a1c79d1b6c9c845",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Tall hooded fen-court figure in ragged reed-grey layers wading through a misty fen with a forked staff, face wholly unseen in the hood; reads as an old, closed presence.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.51",
+      "inputHash": "1a9c2308a5ba8c3b131e02ac6ae51c7fc0e1b850bd57a1af6e047c375f0926e4",
+      "candidateSha256": "8e8bc52371a877b412c1c2b9d0cc7ec99ac9048119fee61165630b28bdde26b7",
+      "sourceSha256": "0267f0ff1608a14a301267132b65c560b52a3dac8f77b148c4dc448eba23b709",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Two coracle crewmen driving a hide boat through breaking surf onto a shingle beach, one leaping ashore with a net; storm, speed and chalk cliffs read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.52",
+      "inputHash": "1cb9b8c7a931aeb30ea95d9c9bacb2c490e9b9ef9a6c33c9fbef6e9cf769fac3",
+      "candidateSha256": "c8c6743af778462b625f83d255ab443f8d264542bac95f53694918d30d8c4494",
+      "sourceSha256": "b21e1e6e779e2e24d3abe63c08303b25ac80ee1f9e0da98db83306210c24280e",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Pilgrim with a bundle climbing the white steps of the chalkland terraces, others following below; scale and the terraces read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.53",
+      "inputHash": "c2f456ca7e87af9d4432cb1b11a1c0508cd165c1b4848cbd51d11c0f4ff10315",
+      "candidateSha256": "5a589e6a5e5658c33a72de6813d577c00a9c6ad7ff2f04a8312e1ed3b9f1654b",
+      "sourceSha256": "a1d7865738cd20613eb68b7418767991da95d8964091d545d425f794545dd4f8",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Carver on the shingle cutting a bright falling-star shape into driftwood while her grandmother and children watch, a hide mat painted with a star over hills beside them; a picture, not marks.",
+      "reviewGuardDefectProbability": 0.21
+    },
+    {
+      "cardId": "unwritten-world.54",
+      "inputHash": "ef770c9abbd62108cfa96f9419def9cd96ee5380441764113eff93c96d1d9c0a",
+      "candidateSha256": "918bc2b802b8f3fbe8bbc9f2b396c39b1c0de68b8e7dc2736ce1678347904472",
+      "sourceSha256": "e2a37e726eecc55f7604293f2953ff1b887bb931ed623d9cd957ed8ca7e32bac",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Herders and a dog on a cairn watching a huge shadowed figure stride across the misty moor far off; the giant stays distant, indistinct and unhurried.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.55",
+      "inputHash": "0529b71ede75a44fa8a71ec3dccba16bc4bf4644ac0c176d2351414615160e4e",
+      "candidateSha256": "9cbf80224915287b475cde3c0b4055ac3cfec84f81e488b4af1b1b41f87278f6",
+      "sourceSha256": "69515cb6c91707402cac4cd8bf6572b0fb57cdaaa6db742344a8ab75f86614ff",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Villagers bracing a sliding rock face with their shoulders and hands as warm light runs through them; the effort to hold the hillside reads clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.56",
+      "inputHash": "cec3e79b0bc916fd000ff4082cebf6b9844493653609a600b052c163a8e679a5",
+      "candidateSha256": "39111a6ebd52d003cf937c991c9d0ed9744902e24a4a941f33804dbf07d99303",
+      "sourceSha256": "ccbbb2c16d49dfa0cca093a178f898e09f8ed5928cbce494b688aca404825583",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Two workers heaving a burning log down a slope toward raiders on the hillside below, who scatter; fire reads as damage with no injury shown.",
+      "reviewGuardDefectProbability": 0.06
+    },
+    {
+      "cardId": "unwritten-world.57",
+      "inputHash": "e039ec2bb25cebf8ade60202cd78eb57822c22cf16c8e7ad0b20e34e52e9bb81",
+      "candidateSha256": "f1155875ca5c0fe9f8d22aa2747fcc9b6970782c1dfba5e32ace78cb8c39fef4",
+      "sourceSha256": "9b065c5d9add1e53ed9f8dc241afdf398f3a21560f88c777f1432b64f0dd2b73",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Household at a barrow door calling up the pale shade of a hunter with spear and hound in soft ghostly light; the remembered companion returning reads clearly.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.58",
+      "inputHash": "d69a1a80078dad082bf0948b0e0f45aba8acc2821e622b9b0556e04388895f46",
+      "candidateSha256": "6bf4fea80a805523f3361d11444ba10a25af1ce8d714848cd3f15bdbf1d100ca",
+      "sourceSha256": "29220422e470c798e972cacaae2ba77966707fb56c14588f4784125efaa68913",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "A raider seen from behind, whole and upright with spear and shield, walks up a snow slope past the last cairn into the whiteout, his footprints trailing behind him, while the herders and their sheep watch from below.",
+      "reviewGuardDefectProbability": 0.05
+    },
+    {
+      "cardId": "unwritten-world.59",
+      "inputHash": "6ef189fb9a2f71c945ad1873ec9e4bbc5ac270384e82c37d056446c1d3d71f55",
+      "candidateSha256": "96df0f4dadea2a3fa80065d930fb1d3f3836ebfebd538252bf431c5ab601a499",
+      "sourceSha256": "8fc3347ab1e11c45643e08341568eaf0d16e134c97d4789a2265197c905a7aa6",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Woman with a torch setting a heather slope alight in a line of flame while others watch from beside baskets; fire reads as damage at card size.",
+      "reviewGuardDefectProbability": 0.39
+    },
+    {
+      "cardId": "unwritten-world.60",
+      "inputHash": "035e551850bb8ae901189fe50163187728629dcf38878094e6a0707ddbe6b5e9",
+      "candidateSha256": "b8111889cb41ea4e5d8e0e6012a41d24e9c3e5790d51313025d5aa3069dbc1fc",
+      "sourceSha256": "01e9e735604b81957aca6389a92c06b3e41f06c21a285fa9d4004b4ab9fea1f2",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-4.png",
+      "reviewSheetSha256": "8e12a0c0e1f0477528aa2a1b5899dfb7f1c04d7143689e6df1346c491e9142f8",
+      "observation": "Hooded fen-court figure gesturing as glowing reed-light bands loop around a running raider's legs in the shallows; the binding reads clearly, face unseen.",
+      "reviewGuardDefectProbability": 0.07
+    },
+    {
+      "cardId": "unwritten-world.61",
+      "inputHash": "55309810f480a4b63dd49feb20be2960e7038d97a76696da9097473bee28b1d2",
+      "candidateSha256": "c2fe63ad22fdb650a6650f5f88bc4cbce703e92f7f31e4637ad5c742c64b2db0",
+      "sourceSha256": "8f16e7dd4ae3d4b79a424c0bf1187433e40d964049b7fb2a52928d8122677ca9",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Hill folk on a ridge levering stones loose so a rush of scree and dust pours down toward a raiders' tent camp in the valley; damage reads clearly with no figure shown hurt.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.62",
+      "inputHash": "08e7fa6e7128b49f5ee497e77cf684d738b757a4eb8c61ea97a9e40b30dba4fd",
+      "candidateSha256": "0d80678cbd7cc6a2e855e9b71bfe3e5c8350f168e45d871b144a1de9768329dc",
+      "sourceSha256": "0ee73a4a13da147821371999519c414f3e5db9d9c9f3e62ce64323aa4ca0e65c",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Close view of hands striking a pyrite nodule against flint over dry tinder, sparks catching, a leather pouch beside; the object and its use read clearly.",
+      "reviewGuardDefectProbability": 0.02
+    },
+    {
+      "cardId": "unwritten-world.63",
+      "inputHash": "0ceb4dfdf8768420ec77bf4943dc7f2e4aa0d18142b4ce057d4d6146b9795ea6",
+      "candidateSha256": "4a334ad6ddc2520abe461645fc2b91d32e45c80bea326e026cf1228da1395f48",
+      "sourceSha256": "cf7d64b4e95f45446c5fb4b580dd13f864157dcad21f0ab985132f40ce65f226",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Night gathering around a great bonfire beside a raw standing stone, hill-fires lit on ridges across the valley; the longest night and its fires read clearly.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.64",
+      "inputHash": "63b6691b3b5976364cf045487ca89e379883901f7e2a060c897fd69d1eb4be7d",
+      "candidateSha256": "beb130ec8e0df8a8086862012551ec127d8a7204897269566ed93c2dbd939ba5",
+      "sourceSha256": "af1b712bdcc793e3377bfda929caeaa68344c143305dddb6c808791591ec0969",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "A crowd from three valleys seated around one fire at a river ford beneath a raw standing stone, faces lit gold; strong cover subject.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.65",
+      "inputHash": "9dea747aaf20de2bbef85a9a98788d4a170b4cad101f8234e357e9a7eb9a6564",
+      "candidateSha256": "ab930edf2031f0393e42d3ac4917f12edffcf31f15923c614cc8bdd5f94b2760",
+      "sourceSha256": "63cb31b8268c3bcf7f128feccec4dde322431fe22ed07f3a762a9ffa492f3f9f",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Procession climbing the white chalk terraces of the south past small fires and offerings, onlookers in the foreground; the terraces read as immense and old.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.66",
+      "inputHash": "db508af06002fd0418651f8e97ecb02d38feae3e770e5c3b4d5bab8baa1a63ed",
+      "candidateSha256": "1d245bf9f1f5e7ba897965f2cc7ff2d9cba72ca5c782828629db33e4b3a87221",
+      "sourceSha256": "90524da6049fd0aa07ccc217af15260266f39cf79989ba8901783160598fafba",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Fire-keeper in a fur-trimmed cloak crouched with a lit torch at a raw standing stone, tending a ring fire while kin watch; strong Hero portrait.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.67",
+      "inputHash": "2f495dd8673ebdd894c608c4f793d371fdae70c9538683c75bc85a260f0c1e25",
+      "candidateSha256": "e1e7d6ee86812afbb334a71fbbbd1086fcd0fd56404ea9a882c529abc778e291",
+      "sourceSha256": "35779ab376d650c5f4db8e681e343f1194111ca346b32deb7a1461b90e13ec0f",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Dawn breaking over rolling chalk downs, a white path climbing to a lone stone on the crest; layered landscape with no foreground figure.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.68",
+      "inputHash": "3d41dd937c5d2783e38200ab4e7ad0d96bb09c24fc7705347ed2a14e6bddc747",
+      "candidateSha256": "48207b95ac251af44d1e54755827daf3f48894b901578f92770ff184bbdaae3d",
+      "sourceSha256": "39fed2c8e77068f2b6c8edf56bfedca785d10aa51dbe766b782b29dcf41c57bc",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Shingle beach heaped with grey driftwood and two beached hide coracles under chalk cliffs and breaking surf; no foreground figure.",
+      "reviewGuardDefectProbability": 0.14
+    },
+    {
+      "cardId": "unwritten-world.69",
+      "inputHash": "3f61885b4a2bdc208372778827b46cdc6a19a171fe347b43e7f005a52d234150",
+      "candidateSha256": "67aebbf399e286773e767f601cde8f86894a9f3afa32e89c7ae3beb17e9a4f0b",
+      "sourceSha256": "0e76d545729043f75cf336866e5017683b141044c70ba4c3a885e2c52a62b8d7",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Grassy family barrows across a dusk plain, their stone doors and a wisp of smoke catching the last light; no foreground figure.",
+      "reviewGuardDefectProbability": 0.08
+    },
+    {
+      "cardId": "unwritten-world.70",
+      "inputHash": "10c7ce77d2331c48dc8a211f6fd2e90659153088be9218060d7b4dc2c99d18e3",
+      "candidateSha256": "4019e7114f6d2a0492fae1f04a80d8ee26477eb8c299d33c1de18d5c6bc4e914",
+      "sourceSha256": "5b95811da75cdbe9402f9d6546ce5de45eed0f6f2a4b6f49c67bf4a7bba90b3f",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Row of beehive clay kilns smoking in a valley above a clay pit and water, stacked wood and pots at hand; no foreground figure.",
+      "reviewGuardDefectProbability": 0.11
+    },
+    {
+      "cardId": "unwritten-world.71",
+      "inputHash": "19348890c1f6a6f48b0826594caee15223407758d9e09595a12d3b4be1283139",
+      "candidateSha256": "0655ff4f0bf2959287c50c21a796113c13c1614ca90dd8d23e4e07351592d2ce",
+      "sourceSha256": "5cf5de529cf3b9d253b5441ca3bd6537c04c6d41c3fbb4b82460f9936ac3b343",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Wild meadow ford under a willow with a raw standing stone, grazing deer and stepping stones; no foreground figure.",
+      "reviewGuardDefectProbability": 0.14
+    },
+    {
+      "cardId": "unwritten-world.72",
+      "inputHash": "837796f8cc88dde4f1977f08d8aaa8f28a48028ea3302e82c09e622f0c89ab70",
+      "candidateSha256": "efff4de67b6b0d00fac6159ad8b484f34562df39ca082ba80848eed1d28c97f4",
+      "sourceSha256": "604ca367957cbb5aa7ac0ce7360479e3792762ca24eac00c49048bf4594e05a4",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-5.png",
+      "reviewSheetSha256": "44294a95f131aea0402225232623731063476aff8e0111608b82133a0cfb6d1c",
+      "observation": "Steep mountain scree streaked with rust-red ore beneath basalt crags, a distant smoking kiln; no foreground figure.",
+      "reviewGuardDefectProbability": 0.17
+    },
+    {
+      "cardId": "unwritten-world.73",
+      "inputHash": "a379e5d19f976fbce0a3d4bbcd4ce96400616fc32c3403b6b0219e7f46054927",
+      "candidateSha256": "a76f0a723663002e56529e80605a6754ccd5b86182bd6918ac99020e7ef81886",
+      "sourceSha256": "5e5b458f8b518e233fa3cf483d5849f4c02541c2a378744bd214dc0226d57a02",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Hill ridge of stone cairns with smoke and small fires at their tops, two distant figures tending them above misty valleys; a layered landscape whose figures stay small.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.74",
+      "inputHash": "5d8e81478a024859886c978008243c49b0826cc0da9a8dbc8646ebbc4db45e85",
+      "candidateSha256": "cc689bcd8e67812fff6565d5b60400edc7bc46ff9c570d1dd5fb0ef8c755cfe9",
+      "sourceSha256": "3a65ee22e912773f5e236d9ce0497e7ca51cdb0bb682f34fbeb6ad9c227fff1b",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Old hearth pits of grey ash in a village yard with a hanging cauldron, wattle pens and barrows behind; no foreground figure.",
+      "reviewGuardDefectProbability": 0.2
+    },
+    {
+      "cardId": "unwritten-world.75",
+      "inputHash": "88377de6ec54632c8bd7e7fa56070686dfa3c48c24fd0e79fbae9ec06dc652a9",
+      "candidateSha256": "d7f46c3a0ca455e08a9c8cd59e74da9e560381dd0a408766b9cd8783a53ea2b7",
+      "sourceSha256": "8045ec647e07c2202f3a22b37a1ada8b324cc1cadf6436142f8be12449f6675d",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Golden barley strips running up to a stone-doored family barrow beside a longhouse village; no foreground figure.",
+      "reviewGuardDefectProbability": 0.25
+    },
+    {
+      "cardId": "unwritten-world.76",
+      "inputHash": "240f95d501c0db4dfedb633c73e57c0d5b65f721a96131a635aaa2a657fd0d1c",
+      "candidateSha256": "54b1efbef6fbd8255d4c547896766d402d8aca9db7609359a19eb99be5202efd",
+      "sourceSha256": "23a0aabce26f30eac5c42aab34a8407bb7b7821e6c2591f2d9e13ba6d128f622",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Driftwood fire-pit burning on a shingle beach beside fish-drying racks, nets and a beached coracle under chalk cliffs; no foreground figure.",
+      "reviewGuardDefectProbability": 0.17
+    },
+    {
+      "cardId": "unwritten-world.77",
+      "inputHash": "047192f238f41471ce0f57251a298e865add8f27c2a8d51766d7de8f4b1376c3",
+      "candidateSha256": "6554dd26d8e72f785c28cf6bf4e313def9d98beb4d29a298cb805a31a0f4ab45",
+      "sourceSha256": "5dae69f9eab20cf9d6378c7dae5a01fe902b5cedd1fb896115032e684fa82dec",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Elders and families seated around a night fire beside a barrow, a white-bearded elder reciting with raised hands while the young listen; remembered aloud, nothing written or drawn.",
+      "reviewGuardDefectProbability": 0.03
+    },
+    {
+      "cardId": "unwritten-world.78",
+      "inputHash": "1200cd65acef6b41841b0336e36a3ce257a6bcf82529d8f0ba5aff5b237bb43d",
+      "candidateSha256": "020fa2ee5b12803d42e18116aef30190d3218f9da97b8d1c9700c04b7a5fea86",
+      "sourceSha256": "8398f9d942d245148153f23ef95f6d5e0536f6c9ec2e2100b81248cb228c32ba",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Households lifting lamps, hammers and shields beneath a hide banner painted with a tree while small lamps burn at every barrow across the plain; the shared rally reads clearly.",
+      "reviewGuardDefectProbability": 0.04
+    },
+    {
+      "cardId": "unwritten-world.79",
+      "inputHash": "51dd11807e7f5b2de53492cb46201127d819c184385e9a6b699dfbf94e249a04",
+      "candidateSha256": "fc85b2282c2380d0c56b2d13531de483e3706271665234641407586511649fde",
+      "sourceSha256": "aa3a1c336634f17132e4767f8b9f01b15c6caa1c1b2f244fd4bac16f35a5458b",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "Teller in a pale wool robe on the shingle holding up a carved wooden star beside a driftwood fire as listeners look on, surf behind; the star is a carving, nothing falls.",
+      "reviewGuardDefectProbability": 0.12
+    },
+    {
+      "cardId": "unwritten-world.80",
+      "inputHash": "6bdd9c7c9f741deb9f7aeddf842ebfdc90f17b4c658a4082005312eb0a67b02a",
+      "candidateSha256": "1a044119c711447c9327ca63e2bd581d40d708da6f1cfc476898223ab7f932e2",
+      "sourceSha256": "c51ea0e9089aa4835b7657d0c17a868c6ef4274dcd274051ad16bf2cc7a28d01",
+      "reviewSheet": "assets/art/reviews/cards/unwritten-world-sheet-6.png",
+      "reviewSheetSha256": "09adced6712ed8b58627cca467ce2a5e01cfae19c6996b495e82096e9fe481e5",
+      "observation": "White-haired grandmother in layered wool seated on a barrow with a child at her side and a staff, gesturing to the gathered family at sunset; strong Hero portrait.",
+      "reviewGuardDefectProbability": 0.04
+    }
+  ],
+  "rejected": [
+    {
+      "cardId": "unwritten-world.39",
+      "rejectedSource": "assets/art/source/cards/rejected/unwritten-world.39.rejected-1.png",
+      "rejectedSourceSha256": "37f8f14fb1daead349af80a93049a7dd9c31db2e88ba219e7e0f6e6be9398f72",
+      "reason": "An elder held an open bound book of pictures beside a hide banner drawn with a family tree: written and drawn records in a set whose premise is that nothing was yet written down. The generic draw framing asked for illuminated pages and a chart. Replaced from a retained override prompt in which the lineages are recited aloud from memory."
+    },
+    {
+      "cardId": "unwritten-world.58",
+      "rejectedSource": "assets/art/source/cards/rejected/unwritten-world.58.rejected-1.png",
+      "rejectedSourceSha256": "fc95debfde69c18271bf346a51667466b8e3909157794fd7fe35fd783176234d",
+      "reason": "A hooded caster's blast left the raider partly dissolving into sparks beside a spectral stag, a person coming apart as The Quiet's rejected card 58 did, and giving the high cold a creature form the Book never gives it. Replaced from a retained override prompt in which the raider walks into the whiteout and his tracks end."
+    }
+  ]
+}

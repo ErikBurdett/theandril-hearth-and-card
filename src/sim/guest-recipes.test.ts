@@ -8,8 +8,8 @@ import {
 } from "./battle";
 import { cardById, copyLimit, isResource } from "../content/catalog";
 import { customerTypes, duelists } from "../content/tavern";
-it("forty-one guests have legal, distinct new challenge lists and authored identities", () => {
-  expect(customerTypes.length).toBe(41);
+it("forty-three guests have legal, distinct new challenge lists and authored identities", () => {
+  expect(customerTypes.length).toBe(43);
   // Every prepared recipe now has a guest who plays it at the table.
   for (const p of presets)
     expect(

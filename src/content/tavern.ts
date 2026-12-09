@@ -369,6 +369,28 @@ export const customerTypes = [
     greeting:
       "The hall inspected the bridge north of here, and it stands. Now I'll see whether your tables do.",
   },
+  // Two guests added 2026-12-09 to play the recipes of The Unwritten World.
+  // Hearth & Card additions in RR 2447, not characters from the lore; their
+  // names avoid the faction bible's character seeds. The faction bible keeps
+  // the First Bargain and remembrance as Ashen Compact household practice, and
+  // the Kiln as the Iron Covenant's faith; neither guest claims the tellings
+  // are true.
+  {
+    id: "turfcutter",
+    name: "Rhosa Turfwright",
+    role: "Ashen Compact barrow-turf cutter",
+    art: "customer.turfcutter",
+    greeting:
+      "Three family barrows re-turfed today, and every name on the lane spoken over them. Now I can sit down.",
+  },
+  {
+    id: "kilnfirer",
+    name: "Ulla Seamfast",
+    role: "Iron Covenant valley kiln-firer",
+    art: "customer.kilnfirer",
+    greeting:
+      "The valley kilns are banked until the next ore comes down. I'll play while they cool, and I don't play slowly.",
+  },
 ] as const;
 /** Public tactical personalities for rivals; the engine never reads hidden cards for them. */
 export const rivalProfiles = [
@@ -929,6 +951,34 @@ export const duelists = (
       profile: "defensive",
       deck: "binding",
       manner: "Methodical · binding, Rootfast walls and drain",
+    },
+    {
+      customer: "turfcutter",
+      rivalry: {
+        first:
+          "Where I live we say every field owes the barrow beside it. Let's see what your table owes mine.",
+        won: "Every companion you traded paid me something. That's how a debt gets settled.",
+        lost: "You never let a single trade run my way. I'll speak your name at the lane's end, kindly.",
+        drawn:
+          "Both hearths emptied together. My grandmother would call that an even reckoning.",
+      },
+      profile: "recursive",
+      deck: "owed-to-the-dead",
+      manner: "Patient · Doommarked guardians, Mourning and recall",
+    },
+    {
+      customer: "kilnfirer",
+      rivalry: {
+        first:
+          "Every pot has a crack somewhere. The kiln finds it fast, and so do I.",
+        won: "Your small blockers couldn't stand in front of anything big. I found the crack.",
+        lost: "You kept two sturdy blockers back every turn. Good work; I'll fire it into memory.",
+        drawn:
+          "We both burned down together. Bank the kilns, and we'll fire again tomorrow.",
+      },
+      profile: "aggressive",
+      deck: "where-giants-walk",
+      manner: "Hot · Daunt, Quickstep and hill-fires",
     },
   ] satisfies {
     customer: string;

@@ -12,7 +12,7 @@ const blocking = (flags: string[]) =>
 
 it("every authored card has a current TypeSafe text judgment", async () => {
   const authored = sets.filter((s) => s.authored);
-  expect(authored.map((s) => s.id)).toEqual(["the-quiet"]);
+  expect(authored.map((s) => s.id)).toEqual(["the-quiet", "unwritten-world"]);
   for (const set of authored) {
     const data = JSON.parse(await readFile(judgmentPath(set.id), "utf8"));
     expect(data.questionsHash).toBe(questionsHash);

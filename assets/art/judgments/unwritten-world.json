@@ -1,0 +1,5862 @@
+{
+  "setId": "unwritten-world",
+  "model": "jev-1.14.0",
+  "questionsHash": "68ebe6f49d351488287b13873aa52b55b9fc6541f2508274722f184d857b6b8b",
+  "judgedAt": "2026-12-09T08:34:24.106Z",
+  "note": "Typed text judgments only. They gate briefs and route framing; they do not approve or assess images.",
+  "cards": {
+    "unwritten-world.1": {
+      "stateHash": "2b5ca66f260253adf4e5cc809ee661e4a154fbcc6bb272b820153bc99698186b",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.13
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.83
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unclaimed-ways.25",
+          "name": "Low-cairn Ropekeeper",
+          "confusable": 0.24
+        },
+        {
+          "id": "unwritten-world.16",
+          "name": "Warm the Winter Halls",
+          "confusable": 0.22
+        },
+        {
+          "id": "shared-measure.65",
+          "name": "Low-tide Crossing Guide",
+          "confusable": 0.22
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.2": {
+      "stateHash": "621c497cf7c3e2930b7da417d269794a7447e1525c1325325d6bb5d82a8b49d6",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.22
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.59
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.96,
+          "probabilities": {
+            "person": 0.97,
+            "animal": 0.03,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [],
+      "flags": []
+    },
+    "unwritten-world.3": {
+      "stateHash": "238678a18ab569b05ff96b6a062f703da720f6fe9d91381a32e8395ed1f26151",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.83
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.88,
+          "probabilities": {
+            "person": 0.9,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.06,
+            "place": 0,
+            "event": 0.04
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.11",
+          "name": "Kiln Prayer",
+          "confusable": 0.41
+        },
+        {
+          "id": "iron-covenant.2",
+          "name": "Kiln Acolyte",
+          "confusable": 0.43
+        },
+        {
+          "id": "rekindled.12",
+          "name": "Reusable Kiln-form",
+          "confusable": 0.29
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.4": {
+      "stateHash": "660763d6d0a8db17e9855656c80ea0d3e3747bd6259df30f3300cad7d21397f9",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "first-oaths.5",
+          "name": "Ford Watcher",
+          "confusable": 0.35
+        },
+        {
+          "id": "iron-covenant.11",
+          "name": "Kiln Prayer",
+          "confusable": 0.41
+        },
+        {
+          "id": "iron-covenant.2",
+          "name": "Kiln Acolyte",
+          "confusable": 0.45
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.5": {
+      "stateHash": "aa38f3b337c4186fc6126ef4a1f41fd2be6a5fa9ad71c4bd882cd9b6d430cd7a",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.8
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.61",
+          "name": "Bring Down the Scree",
+          "confusable": 0.39
+        },
+        {
+          "id": "unwritten-world.72",
+          "name": "Ore-streaked Mountain Scree",
+          "confusable": 0.43
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.6": {
+      "stateHash": "fc21c3276117f8131de1374c2f20580991870e8b3b986062a353c9de2c643b86",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.64
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.94,
+          "probabilities": {
+            "person": 0.95,
+            "animal": 0,
+            "object": 0.05,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.9",
+          "name": "Ash on the Water",
+          "confusable": 0.24
+        },
+        {
+          "id": "iron-covenant.11",
+          "name": "Kiln Prayer",
+          "confusable": 0.29
+        },
+        {
+          "id": "iron-covenant.2",
+          "name": "Kiln Acolyte",
+          "confusable": 0.33
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.7": {
+      "stateHash": "0c75a7b0a3805cf680c2c8c3a1eb1e05943ee31d33857fabaa76b8423dd5f546",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.01
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.6",
+          "name": "Ore Delver",
+          "confusable": 0.34
+        },
+        {
+          "id": "saltwind.4",
+          "name": "Storm Navigator",
+          "confusable": 0.28
+        },
+        {
+          "id": "terms-of-shelter.42",
+          "name": "Night Linen Carrier",
+          "confusable": 0.27
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.8": {
+      "stateHash": "3ab95bd58a7a2d9edfea544f657aa2fe60e1605bfa849055751843b69690c3bd",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.96,
+          "probabilities": {
+            "person": 0.97,
+            "animal": 0,
+            "object": 0.03,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "first-oaths.78",
+          "name": "Host’s Copper Bowl",
+          "confusable": 0.36
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.9": {
+      "stateHash": "40c7196f26fd8c8412bd7a497f32c5066d7a2f39400e5422c83f345986785d77",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.93,
+          "probabilities": {
+            "person": 0.94,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.06,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.11",
+          "name": "A Candle at the Door",
+          "confusable": 0.26
+        },
+        {
+          "id": "ashfall.4",
+          "name": "Unpaid Warden",
+          "confusable": 0.42
+        },
+        {
+          "id": "iron-covenant.4",
+          "name": "Anvil Warden",
+          "confusable": 0.47
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.10": {
+      "stateHash": "047570aab5ec4b35b4e9bf97de8576f240cc294df6ad797cbe498e24f3d05f43",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.16
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.8
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.98,
+          "probabilities": {
+            "person": 0.98,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.02,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.5",
+          "name": "Season Keeper",
+          "confusable": 0.29
+        },
+        {
+          "id": "reckoning.4",
+          "name": "Chalkland Keeper",
+          "confusable": 0.28
+        },
+        {
+          "id": "witness-roads.5",
+          "name": "Waystation Keeper",
+          "confusable": 0.3
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.11": {
+      "stateHash": "e373be093d2c149d75ca2c3c470038662b6af6e23e65010935f5906909e5e10a",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.12
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.86,
+          "probabilities": {
+            "person": 0.88,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.04,
+            "place": 0,
+            "event": 0.08
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "the-quiet.5",
+          "name": "Waystation Roof-watch",
+          "confusable": 0.35
+        },
+        {
+          "id": "unfinished-answer.60",
+          "name": "Slab-roof Signal Guard",
+          "confusable": 0.4
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.12": {
+      "stateHash": "684061a629311c656dd0e5ab6b2ab27fe8eaab1d515164374d2723f4ccce4402",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.13
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.39,
+          "probabilities": {
+            "person": 0.32,
+            "animal": 0.05,
+            "object": 0,
+            "structure": 0.14,
+            "place": 0,
+            "event": 0.49
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.11",
+          "name": "Kiln Prayer",
+          "confusable": 0.31
+        },
+        {
+          "id": "iron-covenant.2",
+          "name": "Kiln Acolyte",
+          "confusable": 0.31
+        },
+        {
+          "id": "rekindled.12",
+          "name": "Reusable Kiln-form",
+          "confusable": 0.29
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.13": {
+      "stateHash": "4fc140493994bc4f7863d6d8c8d46607d245df9fe6279f3b520663380482cbf0",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.98,
+          "probabilities": {
+            "person": 0.98,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.02
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "shared-measure.3",
+          "name": "Shade for the Waiting",
+          "confusable": 0.22
+        },
+        {
+          "id": "terms-of-shelter.39",
+          "name": "Stand for the Departing",
+          "confusable": 0.19
+        },
+        {
+          "id": "the-quiet.21",
+          "name": "For the Habit of the Thing",
+          "confusable": 0.16
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.14": {
+      "stateHash": "7ab7b72d6d80bb7535ced2157abcb3ddd52824f66e61a5bf5a64cf6b5074beb3",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.78
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.88,
+          "probabilities": {
+            "person": 0.9,
+            "animal": 0,
+            "object": 0.08,
+            "structure": 0,
+            "place": 0,
+            "event": 0.02
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.76",
+          "name": "Quench the War Hammer",
+          "confusable": 0.49
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.15": {
+      "stateHash": "376d411493fe85bb308a8e48ed4428d70ac961dacac3fbd270b7463125e1b700",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.17
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.97,
+          "confidence": 0.97,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.02,
+            "2": 0.98
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.67
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.89,
+          "probabilities": {
+            "person": 0.91,
+            "animal": 0,
+            "object": 0.05,
+            "structure": 0,
+            "place": 0,
+            "event": 0.04
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "shared-measure.36",
+          "name": "Count Every Repairing Hand",
+          "confusable": 0.25
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.16": {
+      "stateHash": "4382c341ae6bdcb643c4da084d2d22d7d30c0686d03d430e96fda34b21014978",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.56,
+          "probabilities": {
+            "person": 0.63,
+            "animal": 0,
+            "object": 0.01,
+            "structure": 0.28,
+            "place": 0,
+            "event": 0.08
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.74",
+          "name": "The Four-Winter Shelter",
+          "confusable": 0.48
+        },
+        {
+          "id": "the-quiet.43",
+          "name": "Room at the Winter Table",
+          "confusable": 0.42
+        },
+        {
+          "id": "unwritten-world.1",
+          "name": "Seam-bracer of the Low Halls",
+          "confusable": 0.27
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.17": {
+      "stateHash": "0febcf17410fabe4cebd2a9b1b73245d01a5aa1beaf6cfe134a014dec0989b05",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.94,
+          "confidence": 0.92,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.05,
+            "2": 0.95
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.88,
+          "probabilities": {
+            "person": 0.01,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.07,
+            "place": 0.02,
+            "event": 0.9
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.14",
+          "name": "Cold Ford, RR 2389",
+          "confusable": 0.31
+        },
+        {
+          "id": "first-oaths.1",
+          "name": "Cold Ford Keeper",
+          "confusable": 0.29
+        },
+        {
+          "id": "first-oaths.14",
+          "name": "Oath at Cold Ford",
+          "confusable": 0.34
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.18": {
+      "stateHash": "f742a91b9f86d733fd0fa4ce6a97a705fe5695a058f1f720b670a16d3d75e623",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.78,
+          "confidence": 0.67,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.22,
+            "2": 0.78
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "object",
+          "confidence": 0.93,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0.94,
+            "structure": 0.06,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [],
+      "flags": []
+    },
+    "unwritten-world.19": {
+      "stateHash": "4ee24268fc65df847b963fb310e32b23d9d32856cb7a90e22ebc3b8b7f6edec7",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.47,
+          "probabilities": {
+            "person": 0.56,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.21,
+            "place": 0,
+            "event": 0.23
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.10",
+          "name": "Shore the Crack",
+          "confusable": 0.4
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.20": {
+      "stateHash": "e23f9cc49dd269c3838ba5ae849c48d4eeac15c8c713d75ffbb325ca2f15fa7a",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.98,
+          "confidence": 0.97,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.02,
+            "2": 0.98
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.81
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "structure",
+          "confidence": 1,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 1,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "saltwind.78",
+          "name": "Harbor Signal Brazier",
+          "confusable": 0.4
+        },
+        {
+          "id": "the-quiet.42",
+          "name": "Village Bread Oven",
+          "confusable": 0.31
+        },
+        {
+          "id": "unfinished-answer.28",
+          "name": "Signal-screen Attendant",
+          "confusable": 0.3
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.21": {
+      "stateHash": "5b5323c143650909a76bf5c23cecba3b28833b0438907da0afbe5f87a818f789",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.2
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.87,
+          "probabilities": {
+            "person": 0.09,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.02,
+            "place": 0,
+            "event": 0.89
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.79",
+          "name": "Work Owed to the Valley",
+          "confusable": 0.24
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.22": {
+      "stateHash": "21458eb67d7b3cabc6bc71511ec6ed581f4a50f00023e38e385b4463df5d8f8e",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.1
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.73
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0.01,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.11",
+          "name": "Kiln Prayer",
+          "confusable": 0.33
+        },
+        {
+          "id": "iron-covenant.14",
+          "name": "Gate of the Anvilheights",
+          "confusable": 0.27
+        },
+        {
+          "id": "iron-covenant.2",
+          "name": "Kiln Acolyte",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.23": {
+      "stateHash": "7e0a2526347456b7ffefe577c54dd1e08471bf11e1e911954733d72933b31326",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.12
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.79
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.31
+        },
+        {
+          "id": "deepfen.76",
+          "name": "Unbind the Reed Path",
+          "confusable": 0.42
+        },
+        {
+          "id": "unclaimed-ways.13",
+          "name": "Foxfolk Path Speaker",
+          "confusable": 0.42
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.24": {
+      "stateHash": "67ff3b27ac2fc4c65c99f4137cd283aa9566455ccb5d30cac4bacdf18a82ee0b",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.12
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.94,
+          "confidence": 0.9,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.05,
+            "2": 0.94
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.78
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "the-quiet.30",
+          "name": "Market-day Carter",
+          "confusable": 0.22
+        },
+        {
+          "id": "unfinished-answer.65",
+          "name": "Missing-record Mourner",
+          "confusable": 0.4
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.25": {
+      "stateHash": "4f763ca287d6c125e748722e75bd3760c3bd148c99fff416bf27befe2df97087",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.01
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.3",
+          "name": "Hedge Tender",
+          "confusable": 0.31
+        },
+        {
+          "id": "unclaimed-ways.26",
+          "name": "Switchback Footing Tender",
+          "confusable": 0.24
+        },
+        {
+          "id": "unclaimed-ways.7",
+          "name": "Gallery Vent Tender",
+          "confusable": 0.17
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.26": {
+      "stateHash": "89c646802101ab45f64b6e7c5e79ead4adb292dd54f7c1e4656aedb0e6fd7b55",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.16
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.18
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.96,
+          "confidence": 0.96,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.03,
+            "2": 0.97
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.9,
+          "probabilities": {
+            "person": 0.04,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0.04,
+            "event": 0.92
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.3",
+          "name": "Hedge Tender",
+          "confusable": 0.35
+        },
+        {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.35
+        },
+        {
+          "id": "deepfen.41",
+          "name": "Deepfen: Written in Fire",
+          "confusable": 0.31
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.27": {
+      "stateHash": "1fc9d9331f3ac6b3ace6545ed76da0e87cdbbf491149875c3753ea695cfc26d5",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.74
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.4,
+          "probabilities": {
+            "person": 0.03,
+            "animal": 0.45,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0.01,
+            "event": 0.5
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.3
+        },
+        {
+          "id": "unwritten-world.23",
+          "name": "Barrow-path Sweeper",
+          "confusable": 0.34
+        },
+        {
+          "id": "unwritten-world.32",
+          "name": "Barrow-raisers of the Plain",
+          "confusable": 0.34
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.28": {
+      "stateHash": "0fa89cada5d8c58f0903c6ff6fca1d8d4a05db7bd76defdb00f614479abd2a9f",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.12
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0.01,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.76",
+          "name": "One More Watch",
+          "confusable": 0.25
+        },
+        {
+          "id": "shared-measure.26",
+          "name": "Shade-gallery Watch",
+          "confusable": 0.29
+        },
+        {
+          "id": "shared-measure.29",
+          "name": "Relieve the Drawing Watch",
+          "confusable": 0.23
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.29": {
+      "stateHash": "dfe5fce19ed4284128534c01fd5632030b269c01d70a8b574ded1645319b61a7",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.09
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.73
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "the-quiet.3",
+          "name": "Hand-clasp Elder",
+          "confusable": 0.21
+        },
+        {
+          "id": "unwritten-world.47",
+          "name": "Fire-hardened Spear Thrower",
+          "confusable": 0.47
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.30": {
+      "stateHash": "010b43246c97885861a08eba5cdb25a276149c5202c4160c48f92ec260577f2c",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.93,
+          "confidence": 0.91,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.06,
+            "2": 0.94
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.9,
+          "probabilities": {
+            "person": 0.92,
+            "animal": 0.02,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.06
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.14",
+          "name": "Cold Ford, RR 2389",
+          "confusable": 0.41
+        },
+        {
+          "id": "first-oaths.5",
+          "name": "Ford Watcher",
+          "confusable": 0.45
+        },
+        {
+          "id": "saltwind.2",
+          "name": "Anchorage Runner",
+          "confusable": 0.47
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.31": {
+      "stateHash": "648647d4b0aa5e447dfea008116797f60018a845df345fcabf4d74576a94bced",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.87,
+          "confidence": 0.82,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.12,
+            "2": 0.88
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.74
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.73",
+          "name": "Willow Nursery",
+          "confusable": 0.25
+        },
+        {
+          "id": "the-quiet.31",
+          "name": "Willow-bank Herbalist",
+          "confusable": 0.32
+        },
+        {
+          "id": "unwritten-world.65",
+          "name": "Bone Terraces of the South",
+          "confusable": 0.22
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.32": {
+      "stateHash": "82632f47b2497249f1ce3f4b3b3c46580f9f42ddc8cd473cfa594e02a67504c0",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.09
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.72,
+          "probabilities": {
+            "person": 0.13,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.1,
+            "place": 0,
+            "event": 0.77
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.31
+        },
+        {
+          "id": "unwritten-world.23",
+          "name": "Barrow-path Sweeper",
+          "confusable": 0.32
+        },
+        {
+          "id": "unwritten-world.27",
+          "name": "Barrow-sledge Oxen",
+          "confusable": 0.32
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.33": {
+      "stateHash": "4831cf38d52d68abb9677460d04a2897bd3e4a38e432869408370dcf73624cde",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.93,
+          "confidence": 0.9,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.05,
+            "2": 0.94
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.96,
+          "probabilities": {
+            "person": 0.97,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.03
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "witness-roads.79",
+          "name": "Copies in Other Hands",
+          "confusable": 0.37
+        },
+        {
+          "id": "ashfall.12",
+          "name": "Broken Hands, Unbroken Record",
+          "confusable": 0.34
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.34": {
+      "stateHash": "54eae9b3b31d18589da4423cd35373b69ef694ad78241cca7b3dea94aef66c96",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.12
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.95,
+          "probabilities": {
+            "person": 0.96,
+            "animal": 0.01,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.03
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "first-oaths.3",
+          "name": "Hearth Reciter",
+          "confusable": 0.27
+        },
+        {
+          "id": "first-oaths.8",
+          "name": "Nineteenth Hearth",
+          "confusable": 0.26
+        },
+        {
+          "id": "rekindled.6",
+          "name": "Hearth Caravaner",
+          "confusable": 0.27
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.35": {
+      "stateHash": "82b0abefe8dc231089f99cb578e7bd0ae24c701fe4751444f542e8923cd7191b",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.47,
+          "probabilities": {
+            "person": 0.56,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0.43
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.75",
+          "name": "Barrow-side Barley Strips",
+          "confusable": 0.29
+        },
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.25
+        },
+        {
+          "id": "first-oaths.77",
+          "name": "Meal Before Measure",
+          "confusable": 0.38
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.36": {
+      "stateHash": "a3f007b869cb08165b774e56cfcd3eb6f6c30c06702ee33b0c7350d10908d0fd",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.18
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.63,
+          "probabilities": {
+            "person": 0.29,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.02,
+            "place": 0,
+            "event": 0.69
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.31
+        },
+        {
+          "id": "ashfall.3",
+          "name": "Quiet-stone Pilgrim",
+          "confusable": 0.29
+        },
+        {
+          "id": "first-oaths.7",
+          "name": "Stone-sworn Escort",
+          "confusable": 0.36
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.37": {
+      "stateHash": "d415a5708c04850fabcef7dfdd086c73ab0b83129a8ffc31133c29f18cb31aee",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.94,
+          "confidence": 0.92,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.03,
+            "2": 0.96
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.75
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.62,
+          "probabilities": {
+            "person": 0.24,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0.08,
+            "event": 0.68
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "shared-measure.69",
+          "name": "A Place Beside the Pool",
+          "confusable": 0.35
+        },
+        {
+          "id": "unwritten-world.28",
+          "name": "Raven-watch of the Barrows",
+          "confusable": 0.38
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.38": {
+      "stateHash": "28327491614492744c390c6c62201b7a4a98e5833dea30505c6a954b968164c6",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.76,
+          "confidence": 0.62,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.21,
+            "2": 0.77
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.92,
+          "probabilities": {
+            "person": 0.93,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.07
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "first-oaths.11",
+          "name": "Names of the Dead",
+          "confusable": 0.38
+        },
+        {
+          "id": "ashfall.80",
+          "name": "Keeper of the Surviving Names",
+          "confusable": 0.39
+        },
+        {
+          "id": "deepfen.65",
+          "name": "Deepfen Keeper of Quiet Names",
+          "confusable": 0.37
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.39": {
+      "stateHash": "e8e45cd6cf475f5185e7577405eca1582969a9f988651433cda7b6d0a73be1ad",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.93,
+          "confidence": 0.9,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.05,
+            "2": 0.94
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.81
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.46,
+          "probabilities": {
+            "person": 0.44,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0.55
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.13",
+          "name": "Witness of the Long Ash",
+          "confusable": 0.34
+        },
+        {
+          "id": "deepfen.61",
+          "name": "Deepfen Banner of Remembering",
+          "confusable": 0.42
+        },
+        {
+          "id": "iron-covenant.61",
+          "name": "Anvilheights Banner of Remembering",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.40": {
+      "stateHash": "2be97238ff1b8449c6dff5b4a6b99e963a501b2e5fad313e3dd99da29f23fdd5",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.94,
+          "confidence": 0.91,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.06,
+            "2": 0.94
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.74
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "object",
+          "confidence": 0.98,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0.98,
+            "structure": 0.02,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.78",
+          "name": "A Lamp at Every Barrow",
+          "confusable": 0.46
+        },
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.32
+        },
+        {
+          "id": "terms-of-shelter.45",
+          "name": "Shelter the Shuttered Lamp",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.41": {
+      "stateHash": "1ac864e48a0de00c9fc5754ad2fcd99dd76ea0cb379d313fcc8dbd515b98e743",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.83,
+          "confidence": 0.74,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.17,
+            "2": 0.83
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "structure",
+          "confidence": 0.82,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0.14,
+            "structure": 0.85,
+            "place": 0.01,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "first-oaths.6",
+          "name": "Ancestor Caller",
+          "confusable": 0.37
+        },
+        {
+          "id": "reckoning.8",
+          "name": "Housed Ancestor",
+          "confusable": 0.38
+        },
+        {
+          "id": "the-quiet.7",
+          "name": "Post-horse Messenger",
+          "confusable": 0.32
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.42": {
+      "stateHash": "ed247f2c74976ca100d8122e86040f570986b45327864b8796e6edb1adb5681d",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.71,
+          "confidence": 0.56,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.02,
+            "1": 0.25,
+            "2": 0.73
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "object",
+          "confidence": 0.56,
+          "probabilities": {
+            "person": 0.11,
+            "animal": 0,
+            "object": 0.63,
+            "structure": 0,
+            "place": 0.01,
+            "event": 0.25
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.77",
+          "name": "Bring the Ember Home",
+          "confusable": 0.25
+        },
+        {
+          "id": "deepfen.28",
+          "name": "Deepfen Ember Ridge",
+          "confusable": 0.3
+        },
+        {
+          "id": "iron-covenant.28",
+          "name": "Anvilheights Ember Ridge",
+          "confusable": 0.25
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.43": {
+      "stateHash": "f9bdef94c910b1aa976f1290be863dbddef2c7b8a79da1c7d03a866f2aecb148",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.13
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.78,
+          "confidence": 0.67,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.16,
+            "2": 0.81
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.5,
+          "probabilities": {
+            "person": 0.58,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.03,
+            "place": 0,
+            "event": 0.39
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.26
+        },
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.27
+        },
+        {
+          "id": "deepfen.41",
+          "name": "Deepfen: Written in Fire",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.44": {
+      "stateHash": "9ee8d4bc91aa7c9de3105027b14626d28c55248e962144dbca6666e3231bd3ca",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.94,
+          "confidence": 0.91,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.06,
+            "2": 0.94
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.94,
+          "probabilities": {
+            "person": 0.95,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0.04
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.32",
+          "name": "Barrow-raisers of the Plain",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.45": {
+      "stateHash": "66ef951c2ebe1d9521c123e4477b666bac8aed22d385aa592a487f03b40c9a12",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.82,
+          "probabilities": {
+            "person": 0.85,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0.14
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "saltwind.2",
+          "name": "Anchorage Runner",
+          "confusable": 0.37
+        },
+        {
+          "id": "ashfall.3",
+          "name": "Quiet-stone Pilgrim",
+          "confusable": 0.33
+        },
+        {
+          "id": "first-oaths.7",
+          "name": "Stone-sworn Escort",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.46": {
+      "stateHash": "2b28963a979e3bb3bb9ccd92da4a3185e4651e16c66a74c0cf0348f79432e72e",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.13
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.62
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "animal",
+          "confidence": 0.98,
+          "probabilities": {
+            "person": 0,
+            "animal": 0.98,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0.01,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "reckoning.16",
+          "name": "Provost of the Ninth Terrace",
+          "confusable": 0.26
+        },
+        {
+          "id": "reckoning.2",
+          "name": "Ninth Terrace Clerk",
+          "confusable": 0.27
+        },
+        {
+          "id": "reckoning.73",
+          "name": "Chalkland Seed Terrace",
+          "confusable": 0.31
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.47": {
+      "stateHash": "96f0d32f7fa6db130038687937a69d70fb47d1ffb8dd3653d97e8bb4df86e227",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.13
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.87,
+          "probabilities": {
+            "person": 0.89,
+            "animal": 0,
+            "object": 0.01,
+            "structure": 0,
+            "place": 0,
+            "event": 0.1
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.24
+        },
+        {
+          "id": "deepfen.41",
+          "name": "Deepfen: Written in Fire",
+          "confusable": 0.21
+        },
+        {
+          "id": "first-oaths.79",
+          "name": "A Place at Every Fire",
+          "confusable": 0.2
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.48": {
+      "stateHash": "f4d6fc86afa8d34924d0a4ade16d9d6e05cd69327414143420ab869bfeb9e32c",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.73
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "animal",
+          "confidence": 0.92,
+          "probabilities": {
+            "person": 0.01,
+            "animal": 0.93,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.06
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.8",
+          "name": "Pass Sentinel",
+          "confusable": 0.29
+        },
+        {
+          "id": "iron-covenant.15",
+          "name": "The Last Open Pass",
+          "confusable": 0.24
+        },
+        {
+          "id": "iron-covenant.74",
+          "name": "The Closed Pass Landing",
+          "confusable": 0.24
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.49": {
+      "stateHash": "6bafe53850fdd6c6c427682ae44ebda4c934b00a638de1935f1353e7a9b11f25",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.86
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0.01,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unclaimed-ways.21",
+          "name": "Cairn of the Lost Riggers",
+          "confusable": 0.25
+        },
+        {
+          "id": "unclaimed-ways.25",
+          "name": "Low-cairn Ropekeeper",
+          "confusable": 0.33
+        },
+        {
+          "id": "unclaimed-ways.79",
+          "name": "Warden of the Reachable Cairn",
+          "confusable": 0.29
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.50": {
+      "stateHash": "4b0570891644f3d68efae413422f82cf304a2a73058acd3662116e08111a829a",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.24
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.59
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.14",
+          "name": "Withdrawal of the Courts",
+          "confusable": 0.24
+        },
+        {
+          "id": "deepfen.2",
+          "name": "Fen-court Envoy",
+          "confusable": 0.38
+        },
+        {
+          "id": "deepfen.78",
+          "name": "Court’s Seed Casket",
+          "confusable": 0.24
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.51": {
+      "stateHash": "2e7f40d080261680ba715ebc232909f47d751fa621514db808b7a688e7d3d247",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.94,
+          "probabilities": {
+            "person": 0.95,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.05
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "saltwind.4",
+          "name": "Storm Navigator",
+          "confusable": 0.27
+        },
+        {
+          "id": "shared-measure.54",
+          "name": "Breakwater Crew Captain",
+          "confusable": 0.3
+        },
+        {
+          "id": "unfinished-answer.33",
+          "name": "Storm-warning Runner",
+          "confusable": 0.23
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.52": {
+      "stateHash": "fe489ba67656ae87d0b2a63961f986e0ab2617c5baf7fa8309b7e4333a551314",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.14
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.83
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.96,
+          "probabilities": {
+            "person": 0.97,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.03,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.3",
+          "name": "Quiet-stone Pilgrim",
+          "confusable": 0.42
+        },
+        {
+          "id": "shared-measure.68",
+          "name": "Gather at the Common Steps",
+          "confusable": 0.38
+        },
+        {
+          "id": "shared-measure.74",
+          "name": "Paired Sluice Steps",
+          "confusable": 0.29
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.53": {
+      "stateHash": "226308909d7038e769bb254fc325310824790dee8a61ece09a685a853ac83488",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.32
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.98,
+          "confidence": 0.98,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.01,
+            "2": 0.99
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.62
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "saltwind.14",
+          "name": "Star over the Isles",
+          "confusable": 0.28
+        },
+        {
+          "id": "unwritten-world.68",
+          "name": "Driftwood Shingle Beach",
+          "confusable": 0.28
+        },
+        {
+          "id": "unwritten-world.79",
+          "name": "Teller of the Drowned Star",
+          "confusable": 0.41
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.54": {
+      "stateHash": "28d2c21d843ecfba5ab6dfbaf50d7fe28ae968e78e182a0e618fe7bb9cde7e44",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.66
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.82,
+          "probabilities": {
+            "person": 0.85,
+            "animal": 0.03,
+            "object": 0,
+            "structure": 0,
+            "place": 0.08,
+            "event": 0.04
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.30",
+          "name": "Deepfen Sworn Crossing",
+          "confusable": 0.32
+        },
+        {
+          "id": "iron-covenant.30",
+          "name": "Anvilheights Sworn Crossing",
+          "confusable": 0.28
+        },
+        {
+          "id": "saltwind.12",
+          "name": "High Charter Seal",
+          "confusable": 0.15
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.55": {
+      "stateHash": "dd3a073b52be694c42d4f0056aef93f8dd4784993b3638856d78ac742a111e1a",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.62,
+          "probabilities": {
+            "person": 0.68,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.32
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "shared-measure.8",
+          "name": "Chain-brace Forewoman",
+          "confusable": 0.3
+        },
+        {
+          "id": "unclaimed-ways.3",
+          "name": "Brace the Loaded Lift",
+          "confusable": 0.34
+        },
+        {
+          "id": "unclaimed-ways.30",
+          "name": "Brace the Missing Step",
+          "confusable": 0.33
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.56": {
+      "stateHash": "f4f2dcf703dca1d4a464b19e3997c2ae21df652737d942b92274c4d90d07c5cd",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.82,
+          "probabilities": {
+            "person": 0.14,
+            "animal": 0,
+            "object": 0.01,
+            "structure": 0,
+            "place": 0,
+            "event": 0.85
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.12",
+          "name": "Ever-burning Forge",
+          "confusable": 0.3
+        },
+        {
+          "id": "terms-of-shelter.1",
+          "name": "Civilian Roll Keeper",
+          "confusable": 0.29
+        },
+        {
+          "id": "unfinished-answer.11",
+          "name": "Renewal Without Burning",
+          "confusable": 0.25
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.57": {
+      "stateHash": "7dc333ccceaea65832d4f2bd1365404f1533c0ec1af5d391f70f16f5e186d8f4",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.87,
+          "probabilities": {
+            "person": 0.89,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0,
+            "event": 0.1
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "reckoning.10",
+          "name": "Call the Pledge",
+          "confusable": 0.28
+        },
+        {
+          "id": "saltwind.77",
+          "name": "Call the Cargo Home",
+          "confusable": 0.22
+        },
+        {
+          "id": "shared-measure.19",
+          "name": "Cistern Shade Court",
+          "confusable": 0.35
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.58": {
+      "stateHash": "17f9d5cfe29a66e4b8a4942f1b98c07a7b9e0d609fea41e8b1450ddf562974b9",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.1
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.89,
+          "confidence": 0.84,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.09,
+            "2": 0.9
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.88,
+          "probabilities": {
+            "person": 0.9,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0.09,
+            "event": 0.01
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.14",
+          "name": "Cold Ford, RR 2389",
+          "confusable": 0.3
+        },
+        {
+          "id": "first-oaths.1",
+          "name": "Cold Ford Keeper",
+          "confusable": 0.27
+        },
+        {
+          "id": "first-oaths.14",
+          "name": "Oath at Cold Ford",
+          "confusable": 0.3
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.59": {
+      "stateHash": "c8f781b8ed5728649cec5128c821835a172844c2be9053fd219549bcad5cc81f",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.17
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.17
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0.01,
+            "event": 0.99
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.41",
+          "name": "Deepfen: Written in Fire",
+          "confusable": 0.29
+        },
+        {
+          "id": "first-oaths.79",
+          "name": "A Place at Every Fire",
+          "confusable": 0.29
+        },
+        {
+          "id": "iron-covenant.43",
+          "name": "Anvilheights: Written in Fire",
+          "confusable": 0.25
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.60": {
+      "stateHash": "d72a2e01e488a1d7ec6963a95409ad4be170885076affb30b775b247da364c83",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.92,
+          "probabilities": {
+            "person": 0.93,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0.03,
+            "event": 0.04
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.15",
+          "name": "Refuge beneath the Reeds",
+          "confusable": 0.43
+        },
+        {
+          "id": "deepfen.2",
+          "name": "Fen-court Envoy",
+          "confusable": 0.36
+        },
+        {
+          "id": "unwritten-world.50",
+          "name": "Mist-wader of the Fen-courts",
+          "confusable": 0.39
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.61": {
+      "stateHash": "bdc00ef67cd79ac4b35e445a92b1ebf7033eb38d0c3698b92a408846de305fa2",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.16
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.01,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.99
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.77",
+          "name": "Bring the Ember Home",
+          "confusable": 0.24
+        },
+        {
+          "id": "the-quiet.37",
+          "name": "Bring the Harvest In Early",
+          "confusable": 0.15
+        },
+        {
+          "id": "unwritten-world.5",
+          "name": "Scree-slope Slinger",
+          "confusable": 0.4
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.62": {
+      "stateHash": "c64f1ed2b3e9cb610ec4a2b10bc298d1b419444259eba79b762316c95f2287c2",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.09
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.85,
+          "confidence": 0.79,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.14,
+            "2": 0.86
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "object",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0.99,
+            "structure": 0,
+            "place": 0.01,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "witness-roads.12",
+          "name": "Four Hundred Stones",
+          "confusable": 0.24
+        },
+        {
+          "id": "unclaimed-ways.35",
+          "name": "Turn Back at the Loose Stones",
+          "confusable": 0.3
+        },
+        {
+          "id": "unwritten-world.66",
+          "name": "Fire-keeper of the Raw Stones",
+          "confusable": 0.34
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.63": {
+      "stateHash": "91491ab2fed5e64ab65bd749cc5e27d59ad0f550876a909cf3785795a93594fc",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.18
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.93,
+          "confidence": 0.9,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.07,
+            "2": 0.93
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.78,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.02,
+            "place": 0.82,
+            "event": 0.16
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "shared-measure.10",
+          "name": "Release the Night Shift",
+          "confusable": 0.33
+        },
+        {
+          "id": "terms-of-shelter.42",
+          "name": "Night Linen Carrier",
+          "confusable": 0.26
+        },
+        {
+          "id": "terms-of-shelter.56",
+          "name": "The Night Supply Ledger",
+          "confusable": 0.26
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.64": {
+      "stateHash": "48839ca5de1cbc7a3c3e48b288f636dd1711aab2310c0146e6cf2b3ea03a5c04",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.97,
+          "confidence": 0.96,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.03,
+            "2": 0.97
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.84
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "event",
+          "confidence": 0.52,
+          "probabilities": {
+            "person": 0.4,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.6
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.77",
+          "name": "A Valley’s Due",
+          "confusable": 0.22
+        },
+        {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.26
+        },
+        {
+          "id": "ashfall.76",
+          "name": "One More Watch",
+          "confusable": 0.14
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.65": {
+      "stateHash": "d6d2e3f0a2e4948dc527ece7e859b7047d5580811e2d8a5c8110583e942192a6",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.9,
+          "confidence": 0.86,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.09,
+            "2": 0.91
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.58
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.76,
+          "probabilities": {
+            "person": 0.01,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.19,
+            "place": 0.8,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.31",
+          "name": "Willow-splint Bone-setter",
+          "confusable": 0.22
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.66": {
+      "stateHash": "b6ee44f0a0a72419b5cd84174a5ca5eb2aec48fff2ccd0781cb87ccb9e907864",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.01
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.5",
+          "name": "Season Keeper",
+          "confusable": 0.24
+        },
+        {
+          "id": "reckoning.4",
+          "name": "Chalkland Keeper",
+          "confusable": 0.23
+        },
+        {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.27
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.67": {
+      "stateHash": "aeface36824767b8c1eebffa461c1118ed2648d0dd335e7492b7f8487e2a6ebf",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.92,
+          "confidence": 0.88,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.08,
+            "2": 0.92
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 1,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 1,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "saltwind.14",
+          "name": "Star over the Isles",
+          "confusable": 0.3
+        },
+        {
+          "id": "unfinished-answer.19",
+          "name": "Schoolroom Dawn Yard",
+          "confusable": 0.3
+        },
+        {
+          "id": "unfinished-answer.75",
+          "name": "Observatory Dawn Landing",
+          "confusable": 0.33
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.68": {
+      "stateHash": "f56a2c1acdee60e2e354f3cfc965012600c95f2abe9f06e63124ec06cb8c5709",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.95,
+          "confidence": 0.92,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.05,
+            "2": 0.95
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 1,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 1,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.53",
+          "name": "Star-carver of the Shingle",
+          "confusable": 0.25
+        },
+        {
+          "id": "unwritten-world.51",
+          "name": "Storm-beach Coracle Crew",
+          "confusable": 0.3
+        },
+        {
+          "id": "unwritten-world.76",
+          "name": "Shingle Fire-pits of the Coast",
+          "confusable": 0.37
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.69": {
+      "stateHash": "b72abb4b4634f9c1922ff23a65abd03da66a201f633ddca17045027f6501c320",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.86,
+          "confidence": 0.79,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.14,
+            "2": 0.86
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.01,
+            "place": 0.99,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.32
+        },
+        {
+          "id": "terms-of-shelter.31",
+          "name": "Field Repair Jack",
+          "confusable": 0.21
+        },
+        {
+          "id": "the-quiet.26",
+          "name": "Stubble-field Burner",
+          "confusable": 0.26
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.70": {
+      "stateHash": "db28027bd8c5138c751aab48355a1796889a38db73eaeb2334006a42634538ff",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.98,
+          "confidence": 0.97,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.02,
+            "2": 0.98
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "structure",
+          "confidence": 0.54,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.62,
+            "place": 0.38,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.3",
+          "name": "Client-valley Smith",
+          "confusable": 0.22
+        },
+        {
+          "id": "iron-covenant.73",
+          "name": "Valley Charcoal Grove",
+          "confusable": 0.28
+        },
+        {
+          "id": "iron-covenant.79",
+          "name": "Work Owed to the Valley",
+          "confusable": 0.19
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.71": {
+      "stateHash": "c77633f66b61c5c48240ce83df5f938f1083293557c6a4da9c4d7e590c22907f",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.93,
+          "confidence": 0.9,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.07,
+            "2": 0.93
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.8
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 1,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 1,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.14",
+          "name": "Cold Ford, RR 2389",
+          "confusable": 0.39
+        },
+        {
+          "id": "first-oaths.5",
+          "name": "Ford Watcher",
+          "confusable": 0.35
+        },
+        {
+          "id": "deepfen.33",
+          "name": "Deepfen: Return to the Ford",
+          "confusable": 0.39
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.72": {
+      "stateHash": "064d37f08912b18aa5ba55a89540c11b49ed6f7a8f573ef7a9abdb3c89117168",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.88,
+          "confidence": 0.82,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.12,
+            "2": 0.88
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.71
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 1,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 1,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "iron-covenant.6",
+          "name": "Ore Delver",
+          "confusable": 0.31
+        },
+        {
+          "id": "unwritten-world.5",
+          "name": "Scree-slope Slinger",
+          "confusable": 0.46
+        },
+        {
+          "id": "unwritten-world.61",
+          "name": "Bring Down the Scree",
+          "confusable": 0.37
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.73": {
+      "stateHash": "8acacb3f31434f12f0be1ad3f06b7dad31986772efdfb16de2636d6d5a2ee64c",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.96,
+          "confidence": 0.94,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.04,
+            "2": 0.96
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.95,
+          "probabilities": {
+            "person": 0.01,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.02,
+            "place": 0.96,
+            "event": 0.01
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "deepfen.28",
+          "name": "Deepfen Ember Ridge",
+          "confusable": 0.39
+        },
+        {
+          "id": "iron-covenant.28",
+          "name": "Anvilheights Ember Ridge",
+          "confusable": 0.39
+        },
+        {
+          "id": "the-quiet.70",
+          "name": "Beacon Ridge Heath",
+          "confusable": 0.29
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.74": {
+      "stateHash": "26534d734fa8706444395aa77d07941eda11f447950ea1127bccc315a09aa248",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.8,
+          "confidence": 0.68,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.19,
+            "2": 0.8
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.84,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0,
+            "structure": 0.13,
+            "place": 0.87,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "ashfall.9",
+          "name": "Ash on the Water",
+          "confusable": 0.33
+        },
+        {
+          "id": "ashfall.1",
+          "name": "Ash-lung Healer",
+          "confusable": 0.24
+        },
+        {
+          "id": "ashfall.13",
+          "name": "Witness of the Long Ash",
+          "confusable": 0.31
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.75": {
+      "stateHash": "5527f81bc097e5b473f3f76da90390feaedaaf8d1b6fb5c0b9e67ed01b26a3da",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.79,
+          "confidence": 0.68,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.19,
+            "2": 0.8
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.73
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.94,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0.01,
+            "structure": 0.04,
+            "place": 0.95,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.35",
+          "name": "Barrow-side Funeral Meal",
+          "confusable": 0.29
+        },
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.22
+        },
+        {
+          "id": "unclaimed-ways.50",
+          "name": "Side-passage Guide",
+          "confusable": 0.26
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.76": {
+      "stateHash": "8a56f1e25dd5744e70b6ff9005cf471143267bb581513a3623d4299c44a5b1c5",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.97,
+          "confidence": 0.96,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.03,
+            "2": 0.97
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.84,
+          "probabilities": {
+            "person": 0,
+            "animal": 0,
+            "object": 0.07,
+            "structure": 0.06,
+            "place": 0.87,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.24
+        },
+        {
+          "id": "deepfen.41",
+          "name": "Deepfen: Written in Fire",
+          "confusable": 0.25
+        },
+        {
+          "id": "first-oaths.79",
+          "name": "A Place at Every Fire",
+          "confusable": 0.23
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.77": {
+      "stateHash": "8514034fcb6138dd35a0c702da7b92f1f19631868c7961245e2e829373d215b7",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.15
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.94,
+          "confidence": 0.91,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0.04,
+            "2": 0.95
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.86
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.86,
+          "probabilities": {
+            "person": 0.88,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0.12
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "the-quiet.19",
+          "name": "Lamp Kept at the Quiet Stone",
+          "confusable": 0.19
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.78": {
+      "stateHash": "e7d47e1ecbd0c669cb0dd7cd8a6a00549208bcfc13976966344d17b8d6bd504c",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.1
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.65,
+          "confidence": 0.49,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0.03,
+            "1": 0.28,
+            "2": 0.69
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.67
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "place",
+          "confidence": 0.69,
+          "probabilities": {
+            "person": 0.01,
+            "animal": 0,
+            "object": 0.04,
+            "structure": 0.01,
+            "place": 0.74,
+            "event": 0.2
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.40",
+          "name": "Barrow-niche Tallow Lamp",
+          "confusable": 0.5
+        },
+        {
+          "id": "unwritten-world.80",
+          "name": "Grandmother on the Barrow",
+          "confusable": 0.25
+        },
+        {
+          "id": "first-oaths.79",
+          "name": "A Place at Every Fire",
+          "confusable": 0.41
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.79": {
+      "stateHash": "f3357a8f818cdf0f20df649b83a305ce07407a31348bd930720c363684eb87ec",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.24
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "paintable": {
+          "type": "score",
+          "score": 2,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 0.99,
+          "probabilities": {
+            "person": 0.99,
+            "animal": 0,
+            "object": 0.01,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "saltwind.14",
+          "name": "Star over the Isles",
+          "confusable": 0.28
+        },
+        {
+          "id": "unwritten-world.53",
+          "name": "Star-carver of the Shingle",
+          "confusable": 0.3
+        }
+      ],
+      "flags": []
+    },
+    "unwritten-world.80": {
+      "stateHash": "b073baa088fa5e4ee730991170f90a3dc456dcadc93f4de136e93358c3c80a66",
+      "answers": {
+        "failing_cause": {
+          "type": "noul",
+          "noul": 0.11
+        },
+        "ashfall_cause": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "named_person": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "graphic_harm": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "paintable": {
+          "type": "score",
+          "score": 1.99,
+          "confidence": 1,
+          "legend": {
+            "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
+            "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
+            "2": "Concrete: a visible subject doing a clear action in a specific place."
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          }
+        },
+        "mechanic_fit": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "disputed_resolved": {
+          "type": "noul",
+          "noul": 0.03
+        },
+        "framing": {
+          "type": "choice",
+          "choice": "person",
+          "confidence": 1,
+          "probabilities": {
+            "person": 1,
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
+          }
+        }
+      },
+      "similarNames": [
+        {
+          "id": "unwritten-world.23",
+          "name": "Barrow-path Sweeper",
+          "confusable": 0.26
+        },
+        {
+          "id": "unwritten-world.27",
+          "name": "Barrow-sledge Oxen",
+          "confusable": 0.23
+        },
+        {
+          "id": "unwritten-world.32",
+          "name": "Barrow-raisers of the Plain",
+          "confusable": 0.27
+        }
+      ],
+      "flags": []
+    }
+  }
+}

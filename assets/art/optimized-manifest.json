@@ -344,6 +344,24 @@
       "bytes": 20574
     },
     {
+      "source": "public/art/animation/customer.kilnfirer-idle.png",
+      "output": "public/art/optimized/animation/customer.kilnfirer-idle.webp",
+      "sourceHash": "408bfba9d13907ed01df3a31f039201080cf55dfda2288962000e01f7421e056",
+      "outputHash": "e91c8a54d4f65c3a0ccff4f41eaece927b54ca5a9c20859782e7cd3360a48d06",
+      "visiblePixelsHash": "18f8478b0827203262f1f02fac68c75b3a2b2b67395e8e3e0aba652ef0af07cc",
+      "sourceBytes": 12392,
+      "bytes": 2732
+    },
+    {
+      "source": "public/art/animation/customer.kilnfirer.png",
+      "output": "public/art/optimized/animation/customer.kilnfirer.webp",
+      "sourceHash": "0162b2962487f477d4d8bdf35c9a2666f282d9518c922091d0665179a54bcfda",
+      "outputHash": "f9ed9fe7a7a15f973ca5e5b5d55033b7a9f983652cfb2286051b8deb053075d8",
+      "visiblePixelsHash": "0920274024ab62e928f5b7938816fe2b7bcd66df3db2473acd3f2c9a61372c46",
+      "sourceBytes": 66331,
+      "bytes": 14440
+    },
+    {
       "source": "public/art/animation/customer.knight-idle.png",
       "output": "public/art/optimized/animation/customer.knight-idle.webp",
       "sourceHash": "35c523c4e078c8065de4ca6ad7222a0eb05585f0cfd8969014339709009cb5a0",
@@ -776,6 +794,24 @@
       "bytes": 14256
     },
     {
+      "source": "public/art/animation/customer.turfcutter-idle.png",
+      "output": "public/art/optimized/animation/customer.turfcutter-idle.webp",
+      "sourceHash": "fae5d4c71b59eb75c16eb39990f937e99787a2ade91b50ec4ca8714997135a2b",
+      "outputHash": "40046fd0db7c680dec25d1d4e904e408491d9903621e3de3dbce90d8289efaca",
+      "visiblePixelsHash": "d2448349e8ff87d3cd937acfa37f83a06d2378d23e2d4f17f38d0ff92185903b",
+      "sourceBytes": 16041,
+      "bytes": 3302
+    },
+    {
+      "source": "public/art/animation/customer.turfcutter.png",
+      "output": "public/art/optimized/animation/customer.turfcutter.webp",
+      "sourceHash": "b74481f54c503dca2aa6c7f82070eff66b77a01cd4beca07ad2baef4486b147e",
+      "outputHash": "d435853f0d42c9c13e544d0ae44febe7f03529a54c25905193710c92b70a5264",
+      "visiblePixelsHash": "10320c127314e15d1db1fff6e7068e45a83906861bc94779b0ca740e8ec97ccf",
+      "sourceBytes": 87271,
+      "bytes": 17490
+    },
+    {
       "source": "public/art/animation/customer.warden-idle.png",
       "output": "public/art/optimized/animation/customer.warden-idle.webp",
       "sourceHash": "d6281af4ec1a9d24abee21a3276e5c5e4f96a62045cca9dac6681140ebdb494c",
@@ -814,11 +850,11 @@
     {
       "source": "public/art/animation/guests.png",
       "output": "public/art/optimized/animation/guests.webp",
-      "sourceHash": "a3e63a590c5eae16460cb2e5339e0d545434c8da6c81c64c82a88ec8a1e9d6fc",
-      "outputHash": "e92837fbdefe9f318f7fe5c5b1eadbff0b9d2ba58ff2fe374715c8f27c1787c6",
-      "visiblePixelsHash": "42dd7daaff359b99386ae8325df8df29fdd61337c47a3ce4bf7fbd7d4f2a94ac",
-      "sourceBytes": 2139230,
-      "bytes": 448456
+      "sourceHash": "f37c5e777b604a79edc02f9c9cac8e123aa4aa4d4bcfc84ba8ff79e2496ea50e",
+      "outputHash": "0187fa8d3f035af18644b74a884ffb2201d924988a01116015961fd6576579c9",
+      "visiblePixelsHash": "986914ae993a3544c6d9bb18c6f07f3984289a4b95d9d2132a2a3913a47f80b0",
+      "sourceBytes": 2298940,
+      "bytes": 480414
     },
     {
       "source": "public/art/animation/ornament.book-idle.png",
@@ -9560,6 +9596,726 @@
       "bytes": 36452
     },
     {
+      "source": "public/art/cards/unwritten-world.1.png",
+      "output": "public/art/optimized/cards/unwritten-world.1.webp",
+      "sourceHash": "16adeee489f37ec38228bff21c56363467cd0003f7c168f29134cb46241e6846",
+      "outputHash": "1ea45b7e20c6c25adc08d2b39c826f1187b402762117a807cfb4d7eee56587fc",
+      "visiblePixelsHash": "a7b9a9266b846b37320bc89fa6bf5d92266871d86650e6c35755b61df036b296",
+      "sourceBytes": 230668,
+      "bytes": 43450
+    },
+    {
+      "source": "public/art/cards/unwritten-world.10.png",
+      "output": "public/art/optimized/cards/unwritten-world.10.webp",
+      "sourceHash": "af8acd4acd31bcf4db94c255489691df03084ea9745da0f30a80c0b8bf743f04",
+      "outputHash": "49b8d6756c891352ea7e32011f49edffa76a71a6294d24820699fc46f3bf51fd",
+      "visiblePixelsHash": "54b419cb9fe66be2d9213116c08ab7b1eb23d06361f91ced86551a35f19388bc",
+      "sourceBytes": 228837,
+      "bytes": 42038
+    },
+    {
+      "source": "public/art/cards/unwritten-world.11.png",
+      "output": "public/art/optimized/cards/unwritten-world.11.webp",
+      "sourceHash": "7e25399b0191e90d2aac7e3ee404923b5e53854dc2fd0552510cad8044cc6566",
+      "outputHash": "06678071f8b3cfe60a92a4aa9374bba619e347b582efec5009b6273ad7ee539d",
+      "visiblePixelsHash": "ed0ccfa8cf1b64df81b0276f348f267f64aec7232f40b19c0146eba0e3cbe8d6",
+      "sourceBytes": 239744,
+      "bytes": 48248
+    },
+    {
+      "source": "public/art/cards/unwritten-world.12.png",
+      "output": "public/art/optimized/cards/unwritten-world.12.webp",
+      "sourceHash": "f6cf97576ceac84b0dfd9e0944e1809d51e571749ffd6ff49fece6950f4e6f50",
+      "outputHash": "1ed289e78cdaf09d3747822fec4ca987c8564bf05cced6b9487d8491323ee0e1",
+      "visiblePixelsHash": "7f05e3fb9f33da77cfd47fb086150855deca94b459ed12f3dc57110f13a65f0f",
+      "sourceBytes": 247617,
+      "bytes": 49500
+    },
+    {
+      "source": "public/art/cards/unwritten-world.13.png",
+      "output": "public/art/optimized/cards/unwritten-world.13.webp",
+      "sourceHash": "d111baf813566b61788523dc14f7846466ba7883bd5453c480da9ea701c518b8",
+      "outputHash": "d4fde78f34eabe5575973016cdc9525af84499b1cee94b4597bde689fb607072",
+      "visiblePixelsHash": "a734c0d82f5936cc381fa4761b2df61fd1ca3b8cc18c7c16f935f722271d630f",
+      "sourceBytes": 247486,
+      "bytes": 49184
+    },
+    {
+      "source": "public/art/cards/unwritten-world.14.png",
+      "output": "public/art/optimized/cards/unwritten-world.14.webp",
+      "sourceHash": "348ed6aa181c16218ecd08f5f8d95d5ef890f3fc9d7320c0c0b8891c1b4a2abd",
+      "outputHash": "3b4b210cc03834f7bd3065cdc8ed14350fc4425cc8c16dc822e9855dcbb5f00e",
+      "visiblePixelsHash": "ace90032a7b672d13718ad941c65c289af29065b0d87904b3355a2bd50c653b0",
+      "sourceBytes": 244733,
+      "bytes": 48308
+    },
+    {
+      "source": "public/art/cards/unwritten-world.15.png",
+      "output": "public/art/optimized/cards/unwritten-world.15.webp",
+      "sourceHash": "c581511885ada8ac227e71dd60cd9717789da6747307d5e3e26f3900588e2e86",
+      "outputHash": "46e38f8046538d0e7a0fe8124d337513640c2894476cd405f807b31a5126ce26",
+      "visiblePixelsHash": "b43d46f8d0ba7effad40f565ac78445a327e43e44d73e8e3d2badeb2911a0fb6",
+      "sourceBytes": 253076,
+      "bytes": 52670
+    },
+    {
+      "source": "public/art/cards/unwritten-world.16.png",
+      "output": "public/art/optimized/cards/unwritten-world.16.webp",
+      "sourceHash": "ecc115401717e9d8d1477399e18f666b9a5980cdd8d6ac910c358e8d72ddecd4",
+      "outputHash": "637359fb108f81ed2c664ceaef42a7f4656e1a440204ba79c645adc7a43598d4",
+      "visiblePixelsHash": "d648993c6382136bbbecd94c2e9bb6d3e38b23dc3db7891b5cff9f7e3531ddbb",
+      "sourceBytes": 240913,
+      "bytes": 46340
+    },
+    {
+      "source": "public/art/cards/unwritten-world.17.png",
+      "output": "public/art/optimized/cards/unwritten-world.17.webp",
+      "sourceHash": "3e2bee4c6a96091b59a72c21e5f7f47a35a8ebfa23ee02059778b373ab31985a",
+      "outputHash": "4911ab48d72ebab8107a928c541f3c94ffbc2f1c60040600aa5d7aeb5c9139ab",
+      "visiblePixelsHash": "ea098ccf7a78e86a38b365d74c79ee79f90cf73e96e3046f0dfa70c60823a16d",
+      "sourceBytes": 245011,
+      "bytes": 47992
+    },
+    {
+      "source": "public/art/cards/unwritten-world.18.png",
+      "output": "public/art/optimized/cards/unwritten-world.18.webp",
+      "sourceHash": "a2a683efc53507a904f1cafe77b2b682fdff30f02562946a1c56da061e6382b5",
+      "outputHash": "eea072593efee38edd6ce948905a8a2334d81cbb0a69e9d0fe7b729c321539cd",
+      "visiblePixelsHash": "fc4a12777d5194aeb4d543da1cf0eef4d4b482785c0da43f958f9313c267028a",
+      "sourceBytes": 246812,
+      "bytes": 50050
+    },
+    {
+      "source": "public/art/cards/unwritten-world.19.png",
+      "output": "public/art/optimized/cards/unwritten-world.19.webp",
+      "sourceHash": "f9c455bcb32456fc9079251bf54e797273ffff962f6f6707a58e50f415ff28fc",
+      "outputHash": "f79dc8c6c8c8fd7ef0301cb6b1dbf35764590d8712508404178676cba1cd4de3",
+      "visiblePixelsHash": "f540f3d82f0be351e3bd124bb15cfa9677286911dc17a54ce85ba4f753e40ec4",
+      "sourceBytes": 251281,
+      "bytes": 53072
+    },
+    {
+      "source": "public/art/cards/unwritten-world.2.png",
+      "output": "public/art/optimized/cards/unwritten-world.2.webp",
+      "sourceHash": "7edc60f2c104ca5694a4695bba5cc2b1fbbac60393b9b28c047d1ca90bfd534e",
+      "outputHash": "237c9710fbd6739baa3f91a5efa32d10de80664fff596596335494ab1c3fd715",
+      "visiblePixelsHash": "b63c0e55fc5fba1c73a56e5cf782811c5556ecfcb5d4e879311126479570e2bd",
+      "sourceBytes": 247547,
+      "bytes": 51226
+    },
+    {
+      "source": "public/art/cards/unwritten-world.20.png",
+      "output": "public/art/optimized/cards/unwritten-world.20.webp",
+      "sourceHash": "2b148da2ead664c9d270a8c69262de075b81e4f1c4b8d1632878ed34497d8641",
+      "outputHash": "48149f0f2fec0cb3437017ef0863a47b64d586fe43e50c9e69537c846daa4f04",
+      "visiblePixelsHash": "6b939d59e763923c571bb5bf7da1e67ebfce94b9ebadcb498a0e404315293cba",
+      "sourceBytes": 246726,
+      "bytes": 48644
+    },
+    {
+      "source": "public/art/cards/unwritten-world.21.png",
+      "output": "public/art/optimized/cards/unwritten-world.21.webp",
+      "sourceHash": "a0982a42afbaaa79a1e342320949941059674f5338526f0a1e9c3318e11ff44f",
+      "outputHash": "5ff77ba572a2c4f7366d02f940eb21caf29704f35aeef75a3c31dcdb679e19a1",
+      "visiblePixelsHash": "27389521406896ae94189ef1e0f22202b1e64c15ef0b18890363826fd717b999",
+      "sourceBytes": 249972,
+      "bytes": 52252
+    },
+    {
+      "source": "public/art/cards/unwritten-world.22.png",
+      "output": "public/art/optimized/cards/unwritten-world.22.webp",
+      "sourceHash": "d8cb570eae52436b4f822f202aa9e1c38317c6bf1630c18362d62c5c760e8646",
+      "outputHash": "424b8e036374a9d6e74f883fae5d023a614a45b071ca57503b8dcd87611a4f32",
+      "visiblePixelsHash": "624cc9731e42e18b5635a10d3fdb5d6cb73a6083e6c95d1cc2cdb1f5bf33c888",
+      "sourceBytes": 247419,
+      "bytes": 51374
+    },
+    {
+      "source": "public/art/cards/unwritten-world.23.png",
+      "output": "public/art/optimized/cards/unwritten-world.23.webp",
+      "sourceHash": "922f5cb5305fda79cd6ac1220b822df51976a326bd403cfb2eedafab3e5309d0",
+      "outputHash": "6790db3f39376fb3a0b10affb5e6d405a2e395a054546836eb147163d308cb39",
+      "visiblePixelsHash": "5e9a3e7f22a43eaa321f199531edbe2dc3a46024470e901ba0d8e878cba27077",
+      "sourceBytes": 244670,
+      "bytes": 49830
+    },
+    {
+      "source": "public/art/cards/unwritten-world.24.png",
+      "output": "public/art/optimized/cards/unwritten-world.24.webp",
+      "sourceHash": "9efb1186eb26963a36bfb26c769c5094d3b838602eeaf92e9b77eb5d64ad54da",
+      "outputHash": "a998acd50f39c049eaed52f597dba4987d7404d95b05cce03e2f1f2310bb38d4",
+      "visiblePixelsHash": "625f6a67407de43a6ae904267d2b2186eecad41fb9aec4e030ebc94d8a2a82b4",
+      "sourceBytes": 244228,
+      "bytes": 49136
+    },
+    {
+      "source": "public/art/cards/unwritten-world.25.png",
+      "output": "public/art/optimized/cards/unwritten-world.25.webp",
+      "sourceHash": "fa9ecc84dfecdefb2e87fe39aafcfc348889b3cb8b710948d27e8c5885053fbe",
+      "outputHash": "913ae1ff37c0e1df86c29d4f20f8527deff6c8f3851b5c57227eed783a3b430f",
+      "visiblePixelsHash": "7246918d71c083d9299d2845cd3a66e0b062cab948578475a3505ac3b9e89d6a",
+      "sourceBytes": 248360,
+      "bytes": 50392
+    },
+    {
+      "source": "public/art/cards/unwritten-world.26.png",
+      "output": "public/art/optimized/cards/unwritten-world.26.webp",
+      "sourceHash": "49a70c83568c96426d17d60d69be3d32f6c7ff24690806e33e665cc7f300efd3",
+      "outputHash": "c995275f1c4b274cfa4f8999a445fb78869034e5e6030f14d45f94374a354393",
+      "visiblePixelsHash": "167e6d99abc90c2a503fbd3ccb29c558d8d65b52a12433a4de430ad153664feb",
+      "sourceBytes": 238374,
+      "bytes": 48024
+    },
+    {
+      "source": "public/art/cards/unwritten-world.27.png",
+      "output": "public/art/optimized/cards/unwritten-world.27.webp",
+      "sourceHash": "972a40e9a5b72a7fbcbb5ac680e21e50f83ac430be49b004fe208f32c9491e7d",
+      "outputHash": "e93439a4535994c3306217e40186cd847c624997010a4e91b739ded658eca83e",
+      "visiblePixelsHash": "afe649de6ef7a9cb2413e2ffd15310452ab72af40948340556877b63c13fb842",
+      "sourceBytes": 249989,
+      "bytes": 51784
+    },
+    {
+      "source": "public/art/cards/unwritten-world.28.png",
+      "output": "public/art/optimized/cards/unwritten-world.28.webp",
+      "sourceHash": "66834121e0dcc8cbe7dd83c1fa75fac92c1cee4e78da7ff1c7385533b3ed29d8",
+      "outputHash": "6841f0a7e8c7934f5a79eab2c139df12dd298cf8aa2141beca58299728214091",
+      "visiblePixelsHash": "572f79b74da28686eb752c5cbb839357179ba6470baa5cb70ffcb5862a5f29bc",
+      "sourceBytes": 241752,
+      "bytes": 47218
+    },
+    {
+      "source": "public/art/cards/unwritten-world.29.png",
+      "output": "public/art/optimized/cards/unwritten-world.29.webp",
+      "sourceHash": "2f677f783348d59bf6fdc68c54daa1956ffdc375fb23148693bb5ad7862177d9",
+      "outputHash": "128b66e6755ba446e6538b6764224d3cc9a0bc2c1599d9441a3b058de0427491",
+      "visiblePixelsHash": "613fd0d86ef337208b766ac304faf13779a8060cfe0ca5e9d4a677ea5b6f0ee9",
+      "sourceBytes": 245010,
+      "bytes": 51082
+    },
+    {
+      "source": "public/art/cards/unwritten-world.3.png",
+      "output": "public/art/optimized/cards/unwritten-world.3.webp",
+      "sourceHash": "be2e9df3c4184eea3006ab0dfae029a9c704aac826f844fa9732bf58f803aded",
+      "outputHash": "e654d44c441564978f1b5303e69546517e07ec3b8598f988b9823ba1d4860bc5",
+      "visiblePixelsHash": "73573a5cc87a01deb55d48df975a5dfec5db46bba1982698363b91508ad0e3db",
+      "sourceBytes": 241635,
+      "bytes": 49042
+    },
+    {
+      "source": "public/art/cards/unwritten-world.30.png",
+      "output": "public/art/optimized/cards/unwritten-world.30.webp",
+      "sourceHash": "c8fe5c54f981ecca8d77f9540a2779d76788e78d1eb5b719cedaec05f651eee1",
+      "outputHash": "b920559f2599fc516ddadce587850b4fb91d65b2b7e37bb859543f5cebf849fa",
+      "visiblePixelsHash": "d2a4c690c1e384b40be17e6503ab7f5755cb5f3e418872c8d0ec91e6b77d79f4",
+      "sourceBytes": 249971,
+      "bytes": 50420
+    },
+    {
+      "source": "public/art/cards/unwritten-world.31.png",
+      "output": "public/art/optimized/cards/unwritten-world.31.webp",
+      "sourceHash": "c72aae7da67ae118a01f27a68f2944a5a58b5d27c77700b9e6f11cc22150b884",
+      "outputHash": "fbca95f69f497b592533d80fe3572301ab65656750d3e66694e1ada4d9bf650b",
+      "visiblePixelsHash": "bfc3b9bd911357b1b4aa43133d8f1a0eeb0dbe0e987fc3a8123f7eb2433b8331",
+      "sourceBytes": 238812,
+      "bytes": 49342
+    },
+    {
+      "source": "public/art/cards/unwritten-world.32.png",
+      "output": "public/art/optimized/cards/unwritten-world.32.webp",
+      "sourceHash": "dbac34688d86fd39a4f6a8191fcb78b63534a7bc8831e9b945b79603882563c9",
+      "outputHash": "d51b6c9a28ce1a5a5165e40af2cac5e8dbadff6064c656243b8d6aa6543de34d",
+      "visiblePixelsHash": "fe984672f35764b94dbdae6d8dae6305539f60d98e63c170c2e7708f463a3ea5",
+      "sourceBytes": 246766,
+      "bytes": 50682
+    },
+    {
+      "source": "public/art/cards/unwritten-world.33.png",
+      "output": "public/art/optimized/cards/unwritten-world.33.webp",
+      "sourceHash": "02cbe9b94429f1eeac74233da1a225c101b41de95ac54fc44a0676927eb44108",
+      "outputHash": "d11bec1a7d637566f56034dabfd1a2d81ae1165226f1f5a7694eecd713381e05",
+      "visiblePixelsHash": "597252b520172f606e36f5f78c3012e9f547384a280b387a537f270a88136c94",
+      "sourceBytes": 247340,
+      "bytes": 50168
+    },
+    {
+      "source": "public/art/cards/unwritten-world.34.png",
+      "output": "public/art/optimized/cards/unwritten-world.34.webp",
+      "sourceHash": "c7d7d132c88ed2b8c361e0fb257ebe268428071ebb320b308f8b4d7cba3349ab",
+      "outputHash": "666c33a652d23799da5324b5ffa80c99ac7893d732e1ee4551ac90c84fdbacfd",
+      "visiblePixelsHash": "a1750624e37824dc727195f9c75826e4790df2320fb4b42ba4c7080878515a61",
+      "sourceBytes": 247104,
+      "bytes": 50818
+    },
+    {
+      "source": "public/art/cards/unwritten-world.35.png",
+      "output": "public/art/optimized/cards/unwritten-world.35.webp",
+      "sourceHash": "75b3fc45a2a1557659216c1c227a450bb22dabc37aa96aeba83ff78184c3b022",
+      "outputHash": "e1804b96e8896697255bc5922ca5c8e881733bb8d285b18133425ad5bc42316e",
+      "visiblePixelsHash": "9e87c009255300725adfef28931800b97e1586e8df4a4ecc1789147e02f00ac0",
+      "sourceBytes": 240345,
+      "bytes": 48626
+    },
+    {
+      "source": "public/art/cards/unwritten-world.36.png",
+      "output": "public/art/optimized/cards/unwritten-world.36.webp",
+      "sourceHash": "edd4d68b0de0c9cce262de1238635f70a06b695e239514134e60d5aec5d62322",
+      "outputHash": "ceb1f1314deb2cb6a95a576f77bbac8e5c0e79d2d5e8ec2d030b47cc19335fd1",
+      "visiblePixelsHash": "e1bc5d55bd940c5a5a79362c629af394be326c63e0d7d080374abc671169efe1",
+      "sourceBytes": 240640,
+      "bytes": 50648
+    },
+    {
+      "source": "public/art/cards/unwritten-world.37.png",
+      "output": "public/art/optimized/cards/unwritten-world.37.webp",
+      "sourceHash": "b2a3c348c327cf05a525156513ed856c525bd0ea8f2a6080f382e5b602abb31d",
+      "outputHash": "40c5d1985b56b4a51a30ae68cee0692645c9ce426b168c24b359c6f53dce4f60",
+      "visiblePixelsHash": "8183e6ac091fe418a87d4080d2e697b45517a724040003e64e99450d66e9a87f",
+      "sourceBytes": 245427,
+      "bytes": 51342
+    },
+    {
+      "source": "public/art/cards/unwritten-world.38.png",
+      "output": "public/art/optimized/cards/unwritten-world.38.webp",
+      "sourceHash": "2dfc4299367d1c790fe0a68b5500af42dc405b3e435e278d4e9ae4a0d40d9531",
+      "outputHash": "0e9f2fae8207c894f3278ece924c7c2634d1aea42181352233324f492c32f40e",
+      "visiblePixelsHash": "5c2aa38f3c8843314993e19abf7ff2a1453073660cdf2ae571e6688ec92f0e77",
+      "sourceBytes": 249413,
+      "bytes": 52794
+    },
+    {
+      "source": "public/art/cards/unwritten-world.39.png",
+      "output": "public/art/optimized/cards/unwritten-world.39.webp",
+      "sourceHash": "991c746ab2ac9231ad15270deb066fe92822f6c0b526a91bc556f0eb89144c28",
+      "outputHash": "3f71253ef7a43e154dc1436a640f0c2a1659c519c0091d64131f1d144ab9f6d4",
+      "visiblePixelsHash": "011b84145775f9e39098264eb723fe10116309f45cb4bd55895b31c6d96f2de4",
+      "sourceBytes": 246136,
+      "bytes": 52458
+    },
+    {
+      "source": "public/art/cards/unwritten-world.4.png",
+      "output": "public/art/optimized/cards/unwritten-world.4.webp",
+      "sourceHash": "bb209d5c66d9405524823e727d53236ebe14c7af9587007db86c761cae06aa40",
+      "outputHash": "694a8133d6e6b7da1a777e41f3a8ee600f6dcb7da6b4726045b0423312fd6a8e",
+      "visiblePixelsHash": "1efd8c42cd68a5d7e43198d784543468e3dbb1106ee980af4513b4b99e6b7c1f",
+      "sourceBytes": 237628,
+      "bytes": 45202
+    },
+    {
+      "source": "public/art/cards/unwritten-world.40.png",
+      "output": "public/art/optimized/cards/unwritten-world.40.webp",
+      "sourceHash": "45bb706476f8201e70dd1c30d81c5fd44eb650e5bfc10a22c3d74c61bbaddd71",
+      "outputHash": "1dd06309fd0141ddeac2af779243d0667c39547e01d707a685b2105afc4451d7",
+      "visiblePixelsHash": "4ab561db9ff8b7c98b6353418f492707fd0f5ac4878140b544dee23e31cad0f8",
+      "sourceBytes": 231917,
+      "bytes": 42842
+    },
+    {
+      "source": "public/art/cards/unwritten-world.41.png",
+      "output": "public/art/optimized/cards/unwritten-world.41.webp",
+      "sourceHash": "724fdf5fd2f3728a9ad3ab8b53bcf43d10e48ef3e669e7d7d85c47236a115d6c",
+      "outputHash": "978adefe23368038c7c1bc5b4e13a9660592bfadba1163b1674be42d2cb1f79b",
+      "visiblePixelsHash": "dec91d2642826b5d126bce1d81833c763cc20a9619928e75c07ade618282beb9",
+      "sourceBytes": 239540,
+      "bytes": 49842
+    },
+    {
+      "source": "public/art/cards/unwritten-world.42.png",
+      "output": "public/art/optimized/cards/unwritten-world.42.webp",
+      "sourceHash": "1a93ea2c74ccec641839c4af44e468208c4079638b349d5aef535e4fe60af130",
+      "outputHash": "d931608c68eaacccc0055ddcfe41bedf4230f25168fb9efc112de98ca0269875",
+      "visiblePixelsHash": "1800b9a6259dfa3f3b13866098bec6dca51de3b2594804dd859c2a4c304ff125",
+      "sourceBytes": 241626,
+      "bytes": 45818
+    },
+    {
+      "source": "public/art/cards/unwritten-world.43.png",
+      "output": "public/art/optimized/cards/unwritten-world.43.webp",
+      "sourceHash": "485c95271ad3632c5ebd9684d854051ab7dba31940ac09ece64979bc08777b50",
+      "outputHash": "291e42a34667fa2364fb65f037ba6939fb9d3191c97364cc444844ae4c48442b",
+      "visiblePixelsHash": "c979c8931b7de187ed209500cd5ffc1ee42c7b13c2158e304007cd778248c1f7",
+      "sourceBytes": 231301,
+      "bytes": 44590
+    },
+    {
+      "source": "public/art/cards/unwritten-world.44.png",
+      "output": "public/art/optimized/cards/unwritten-world.44.webp",
+      "sourceHash": "615113514622b2b3bb21291de4a7642c181546f30fd8b67675218beb52adcf70",
+      "outputHash": "6f29576880f6f052b15b11b90f7a05dfb45e6c037df11100da7f285d06fa14ce",
+      "visiblePixelsHash": "09f6db251eee6dc16a91b799945c461d366a4073c1878155f622dbc7f7ff436c",
+      "sourceBytes": 240186,
+      "bytes": 51246
+    },
+    {
+      "source": "public/art/cards/unwritten-world.45.png",
+      "output": "public/art/optimized/cards/unwritten-world.45.webp",
+      "sourceHash": "655a02e9784677a95e100712bee3046ccd806bd69eea9631ee5a48665175da7a",
+      "outputHash": "bc043d34f8b44bb16b456c0d8d6df2b60503a55b7fedb5a43a7c44559232c399",
+      "visiblePixelsHash": "e1bf2b80f3ff686b006f91813710ae86e403e48bb1b15ebd4057a3a36fd30866",
+      "sourceBytes": 246293,
+      "bytes": 48122
+    },
+    {
+      "source": "public/art/cards/unwritten-world.46.png",
+      "output": "public/art/optimized/cards/unwritten-world.46.webp",
+      "sourceHash": "5958c3b44af8a942ed790388ed3b58e6b25d47a595a993e7d8f29e7a8b412134",
+      "outputHash": "9d78cbcfbada4d33fd6b58ede13c754029392c13d195c71137858ca59e0c10d2",
+      "visiblePixelsHash": "5b41a73f2838c30eb0cd2edc37f81b91bd6a6d115837d083147469e02d11a04c",
+      "sourceBytes": 247704,
+      "bytes": 46858
+    },
+    {
+      "source": "public/art/cards/unwritten-world.47.png",
+      "output": "public/art/optimized/cards/unwritten-world.47.webp",
+      "sourceHash": "c5f66a77878feda597664411fd5822d055834deebe8b0263851cc3146089a4b6",
+      "outputHash": "fa617d327579c3f4870fdb188ac2eaa5598bec89f5211f73ea986ceac58bf9c8",
+      "visiblePixelsHash": "0a896686693cee64f209d023ba5224d7f4f0eae2d277f201c82d8195c8d9ce38",
+      "sourceBytes": 249203,
+      "bytes": 49354
+    },
+    {
+      "source": "public/art/cards/unwritten-world.48.png",
+      "output": "public/art/optimized/cards/unwritten-world.48.webp",
+      "sourceHash": "b0a5516199ec7b8b5082f345a7c3d0b9d090bedbeddef75530cde174db6bd256",
+      "outputHash": "07381ad4797dca673bbcef0522227d81ad097156e2b88384fcc6e0a3fdbcc00d",
+      "visiblePixelsHash": "8c43b52496d75b5cd39edd3cc8523097aba80cd33c4964a0cc57e8dc79cacc75",
+      "sourceBytes": 255459,
+      "bytes": 51906
+    },
+    {
+      "source": "public/art/cards/unwritten-world.49.png",
+      "output": "public/art/optimized/cards/unwritten-world.49.webp",
+      "sourceHash": "980748572e0aef60be5ca2a33210f6680a3bd075da58f504d2d97399de98bdaa",
+      "outputHash": "d317935e17229070264d014b118a6f6e7090821c1ef7e0ba87622148e3e70cd1",
+      "visiblePixelsHash": "da9a9aa3de5dc01953537435bb7f2f60f9787112f24b1be2e4f1a34e647cc3d2",
+      "sourceBytes": 246096,
+      "bytes": 49902
+    },
+    {
+      "source": "public/art/cards/unwritten-world.5.png",
+      "output": "public/art/optimized/cards/unwritten-world.5.webp",
+      "sourceHash": "145b43bd207263abcaa5d425aaada8c712a43419ca50c8032c4297f8f0c59391",
+      "outputHash": "445e43674c0c25f5e3cde2de7a88b445177bdc684e0ed878cb2fff60251be3b0",
+      "visiblePixelsHash": "2d56af961940ad8b9d01782fb308fa51560ee6ccd65dc879f92c84dee4a52da2",
+      "sourceBytes": 252897,
+      "bytes": 49108
+    },
+    {
+      "source": "public/art/cards/unwritten-world.50.png",
+      "output": "public/art/optimized/cards/unwritten-world.50.webp",
+      "sourceHash": "812a6d88cc946d2edef8a930142e429a5b55a6592f518a743c6c259f08792a6a",
+      "outputHash": "d32ee7455ae30ccd84315820e23650a6a32755a4cd4cf7b9cb73816d433dd4e0",
+      "visiblePixelsHash": "d21e23eb97227a339b5e0c8317addf55bac2746905cdf019c42001dd4c6a5b92",
+      "sourceBytes": 233038,
+      "bytes": 43040
+    },
+    {
+      "source": "public/art/cards/unwritten-world.51.png",
+      "output": "public/art/optimized/cards/unwritten-world.51.webp",
+      "sourceHash": "8e8bc52371a877b412c1c2b9d0cc7ec99ac9048119fee61165630b28bdde26b7",
+      "outputHash": "e13f79932b1dc6986f360e8bc0a6abbc3052fd476aa1c4c7b964854ef99e63d9",
+      "visiblePixelsHash": "530d8c6b8937f81b961867f3c149ab90d080b42cf6dbea7513ef53bc1854b6e2",
+      "sourceBytes": 253492,
+      "bytes": 50260
+    },
+    {
+      "source": "public/art/cards/unwritten-world.52.png",
+      "output": "public/art/optimized/cards/unwritten-world.52.webp",
+      "sourceHash": "c8c6743af778462b625f83d255ab443f8d264542bac95f53694918d30d8c4494",
+      "outputHash": "6b767d1ed4e7462a2cfdc8ce0c09903ae923a3b911d45a4ca1b26d3af9a9ed14",
+      "visiblePixelsHash": "30bca0c8c480879cfc35ebfe7b67c38a44d34567b7ea4730c04c2e1b4e303423",
+      "sourceBytes": 251970,
+      "bytes": 52004
+    },
+    {
+      "source": "public/art/cards/unwritten-world.53.png",
+      "output": "public/art/optimized/cards/unwritten-world.53.webp",
+      "sourceHash": "5a589e6a5e5658c33a72de6813d577c00a9c6ad7ff2f04a8312e1ed3b9f1654b",
+      "outputHash": "de65ade00774181cec80be3151e421212c9ec7ec21b246e20a9700a54c1599ec",
+      "visiblePixelsHash": "fbfb2a1c8a3351dff8005656707cb76fc77535b8637f6ef58ce7bfa13c343697",
+      "sourceBytes": 246365,
+      "bytes": 49878
+    },
+    {
+      "source": "public/art/cards/unwritten-world.54.png",
+      "output": "public/art/optimized/cards/unwritten-world.54.webp",
+      "sourceHash": "918bc2b802b8f3fbe8bbc9f2b396c39b1c0de68b8e7dc2736ce1678347904472",
+      "outputHash": "4e3a31fd23620d34b91de13ff919762d24aed7a9915c3fbd09befd7bcf90801c",
+      "visiblePixelsHash": "50c18471eb32946f43c5d1dfc54152cd6310de13da5e7e158f5f7cc0a373b559",
+      "sourceBytes": 235032,
+      "bytes": 43706
+    },
+    {
+      "source": "public/art/cards/unwritten-world.55.png",
+      "output": "public/art/optimized/cards/unwritten-world.55.webp",
+      "sourceHash": "9cbf80224915287b475cde3c0b4055ac3cfec84f81e488b4af1b1b41f87278f6",
+      "outputHash": "4212b895d69e7cf6180fb1e10ed57faedcd75fe4b8dd67da5f0ac7c5a8c70bd3",
+      "visiblePixelsHash": "6f8bcebedbe874240a1577d16e0876baae4cad489dd16cdfc94b71a95511b71e",
+      "sourceBytes": 247017,
+      "bytes": 49766
+    },
+    {
+      "source": "public/art/cards/unwritten-world.56.png",
+      "output": "public/art/optimized/cards/unwritten-world.56.webp",
+      "sourceHash": "39111a6ebd52d003cf937c991c9d0ed9744902e24a4a941f33804dbf07d99303",
+      "outputHash": "1b58d695f1563201169db633ea5c2349b2d5075a4ef92b9487dc9b98ddcfa5ef",
+      "visiblePixelsHash": "452a6190a9bf7eefc4a22c7d8cf4e782449f1e864e1fe2b952892d8004cc2c11",
+      "sourceBytes": 240446,
+      "bytes": 48732
+    },
+    {
+      "source": "public/art/cards/unwritten-world.57.png",
+      "output": "public/art/optimized/cards/unwritten-world.57.webp",
+      "sourceHash": "f1155875ca5c0fe9f8d22aa2747fcc9b6970782c1dfba5e32ace78cb8c39fef4",
+      "outputHash": "dbfa6986c92a4b2ee0541c5dd0d164fdf9b2bb7846bc2ca6129d9632c4f4f745",
+      "visiblePixelsHash": "b95fa00570562149213f078d0e79921727536859f0f2525e1f49cbf592e5be04",
+      "sourceBytes": 245147,
+      "bytes": 51182
+    },
+    {
+      "source": "public/art/cards/unwritten-world.58.png",
+      "output": "public/art/optimized/cards/unwritten-world.58.webp",
+      "sourceHash": "6bf4fea80a805523f3361d11444ba10a25af1ce8d714848cd3f15bdbf1d100ca",
+      "outputHash": "6d9ea165b301943afdf3cf767d01303c005a02e18e0cf61adf2ce632b855c03c",
+      "visiblePixelsHash": "2f5785a3489e63a4b37e95648a43c8e5f4ffe3c57eda5b270eecb5f3332cfcbd",
+      "sourceBytes": 203518,
+      "bytes": 31420
+    },
+    {
+      "source": "public/art/cards/unwritten-world.59.png",
+      "output": "public/art/optimized/cards/unwritten-world.59.webp",
+      "sourceHash": "96df0f4dadea2a3fa80065d930fb1d3f3836ebfebd538252bf431c5ab601a499",
+      "outputHash": "6a6ba72bab57b88f3ee06f21e2ade53cf927b2bf6a75e00699700c4347444b98",
+      "visiblePixelsHash": "777d491f70dae302b05803c2dff702b320af01cf6b9869fd3d77c9868665a18f",
+      "sourceBytes": 239391,
+      "bytes": 47940
+    },
+    {
+      "source": "public/art/cards/unwritten-world.6.png",
+      "output": "public/art/optimized/cards/unwritten-world.6.webp",
+      "sourceHash": "1b22273a5822c0cc96de3d28a89182021644a711aa43d5f03a00315cbe0e32ff",
+      "outputHash": "e28da2d95b4eedb199de9805d5639c994f2ed1b437d0d789976d62e5defb62d4",
+      "visiblePixelsHash": "ae898ea92f414730467b8c2197ee615786d12b18461629ec73c50c1f4fd68aa4",
+      "sourceBytes": 242832,
+      "bytes": 47206
+    },
+    {
+      "source": "public/art/cards/unwritten-world.60.png",
+      "output": "public/art/optimized/cards/unwritten-world.60.webp",
+      "sourceHash": "b8111889cb41ea4e5d8e0e6012a41d24e9c3e5790d51313025d5aa3069dbc1fc",
+      "outputHash": "636c39a72156631a283a84b9d80cf2eae091e0dd3dadf53bdae82d1b0f1aac21",
+      "visiblePixelsHash": "6625c80565038c181fe5a4c8b61ed3cfeaf39421bd2a59bd6d826866fe7db1e8",
+      "sourceBytes": 244891,
+      "bytes": 48766
+    },
+    {
+      "source": "public/art/cards/unwritten-world.61.png",
+      "output": "public/art/optimized/cards/unwritten-world.61.webp",
+      "sourceHash": "c2fe63ad22fdb650a6650f5f88bc4cbce703e92f7f31e4637ad5c742c64b2db0",
+      "outputHash": "7c38d17eb9efc8db3bdfe57cf8a353db85d5fb3f2bffd3fe6c3524171b264ce6",
+      "visiblePixelsHash": "a4687225cea19955383269734d4a7adae0e048782dca21110da2386d07ff0e25",
+      "sourceBytes": 251349,
+      "bytes": 51352
+    },
+    {
+      "source": "public/art/cards/unwritten-world.62.png",
+      "output": "public/art/optimized/cards/unwritten-world.62.webp",
+      "sourceHash": "0d80678cbd7cc6a2e855e9b71bfe3e5c8350f168e45d871b144a1de9768329dc",
+      "outputHash": "497e428cf5a874e7f928127da579d7920acb727cbe8c9f1e03ec151ad35311fd",
+      "visiblePixelsHash": "38ca77b4c2e7499c94452a14e98d0955558cbca8c5d0df0d21abd604fc709958",
+      "sourceBytes": 242478,
+      "bytes": 48860
+    },
+    {
+      "source": "public/art/cards/unwritten-world.63.png",
+      "output": "public/art/optimized/cards/unwritten-world.63.webp",
+      "sourceHash": "4a334ad6ddc2520abe461645fc2b91d32e45c80bea326e026cf1228da1395f48",
+      "outputHash": "c51f471b33a0712c6eeba9161eb5dd0c5ff35a80b8f87f2f1fbf72cae5dad2df",
+      "visiblePixelsHash": "677adcd68a491584fecb9ec6745e5ba6e7e7fa9bcff61efa16b30bb7953f193a",
+      "sourceBytes": 235828,
+      "bytes": 47728
+    },
+    {
+      "source": "public/art/cards/unwritten-world.64.png",
+      "output": "public/art/optimized/cards/unwritten-world.64.webp",
+      "sourceHash": "beb130ec8e0df8a8086862012551ec127d8a7204897269566ed93c2dbd939ba5",
+      "outputHash": "bfe7fcf913f9a66447c065ceb8db58e2812574e365cccfb2b92cdde47b08c25b",
+      "visiblePixelsHash": "7bcdbde52d6b72826a5a61ae92eea9ae6ca9d59fe2e418a3d9e6484b000d68c4",
+      "sourceBytes": 256050,
+      "bytes": 56988
+    },
+    {
+      "source": "public/art/cards/unwritten-world.65.png",
+      "output": "public/art/optimized/cards/unwritten-world.65.webp",
+      "sourceHash": "ab930edf2031f0393e42d3ac4917f12edffcf31f15923c614cc8bdd5f94b2760",
+      "outputHash": "b8f93a5aaa9fa60cd84cacdf307fc57933e0f41215e8d2e942d928bf92eef24d",
+      "visiblePixelsHash": "67ef3188e815a3c663587d5bab4894117c7e96ddf825ced5a39713697bb102ef",
+      "sourceBytes": 245554,
+      "bytes": 48984
+    },
+    {
+      "source": "public/art/cards/unwritten-world.66.png",
+      "output": "public/art/optimized/cards/unwritten-world.66.webp",
+      "sourceHash": "1d245bf9f1f5e7ba897965f2cc7ff2d9cba72ca5c782828629db33e4b3a87221",
+      "outputHash": "b0d6071f6625e22c0950deaa4d4d4d033746b79e5a90fd1c9dbbec34f2817e40",
+      "visiblePixelsHash": "e09b8ced42111d3a408b0d2d9d04d56081073ba114639046ad491451afdb9ffe",
+      "sourceBytes": 234457,
+      "bytes": 47324
+    },
+    {
+      "source": "public/art/cards/unwritten-world.67.png",
+      "output": "public/art/optimized/cards/unwritten-world.67.webp",
+      "sourceHash": "e1e7d6ee86812afbb334a71fbbbd1086fcd0fd56404ea9a882c529abc778e291",
+      "outputHash": "635777856452bb6de2acfac4bb6e3f7a84751f62c5dbb5cdd02635c98fd70085",
+      "visiblePixelsHash": "9a3ddd2611e5688b04feeae2c7a0799fa7ac4932c5fb660cba25fee9338f110d",
+      "sourceBytes": 231043,
+      "bytes": 44272
+    },
+    {
+      "source": "public/art/cards/unwritten-world.68.png",
+      "output": "public/art/optimized/cards/unwritten-world.68.webp",
+      "sourceHash": "48207b95ac251af44d1e54755827daf3f48894b901578f92770ff184bbdaae3d",
+      "outputHash": "e81fa05aff3cdfafa690e30ce942eea5892c34288891cb163407d5005ce3e683",
+      "visiblePixelsHash": "54fc5abb54617b543bb7f1e21a644975bad294f91dd37bd592c53405e57c4a04",
+      "sourceBytes": 248061,
+      "bytes": 48792
+    },
+    {
+      "source": "public/art/cards/unwritten-world.69.png",
+      "output": "public/art/optimized/cards/unwritten-world.69.webp",
+      "sourceHash": "67aebbf399e286773e767f601cde8f86894a9f3afa32e89c7ae3beb17e9a4f0b",
+      "outputHash": "8be609d12ab44e00ab6614b32948bc850da8ae2f56e21761a0c5ea656e4bf663",
+      "visiblePixelsHash": "24ea3f47bbbdf40c4678acb38dbb6b09f788a9ade784c3fe3938b03eb368297a",
+      "sourceBytes": 224534,
+      "bytes": 43622
+    },
+    {
+      "source": "public/art/cards/unwritten-world.7.png",
+      "output": "public/art/optimized/cards/unwritten-world.7.webp",
+      "sourceHash": "862dbf4c34d008eadc96e21844b237e9d6645359d7338ffa69b38bb0f1636cd6",
+      "outputHash": "6007541757e431164a96ece61baf804d0a49160134e2ee02d4080ade58916357",
+      "visiblePixelsHash": "d58e18ed6c3069ce6c09c359bd20314cb00238d8e094d9ddb35510ceaa980781",
+      "sourceBytes": 249130,
+      "bytes": 46886
+    },
+    {
+      "source": "public/art/cards/unwritten-world.70.png",
+      "output": "public/art/optimized/cards/unwritten-world.70.webp",
+      "sourceHash": "4019e7114f6d2a0492fae1f04a80d8ee26477eb8c299d33c1de18d5c6bc4e914",
+      "outputHash": "4cb09c17278f292e7bb2a48007366a38989114146655b5f40ce7438e0741113a",
+      "visiblePixelsHash": "eea319d4f6092393bc06f49a5a44ac706b98ce789e3d409ff8026f8f8659fa69",
+      "sourceBytes": 248785,
+      "bytes": 49984
+    },
+    {
+      "source": "public/art/cards/unwritten-world.71.png",
+      "output": "public/art/optimized/cards/unwritten-world.71.webp",
+      "sourceHash": "0655ff4f0bf2959287c50c21a796113c13c1614ca90dd8d23e4e07351592d2ce",
+      "outputHash": "1691f78a6dd6dc644f741a6a0d529e06017f975acfb9d613989c62f9d8e1fb16",
+      "visiblePixelsHash": "fe341bf06e5ad921c277c54a8c0f016ffae6591ca8cb780f5879c030504f7b1f",
+      "sourceBytes": 252600,
+      "bytes": 52622
+    },
+    {
+      "source": "public/art/cards/unwritten-world.72.png",
+      "output": "public/art/optimized/cards/unwritten-world.72.webp",
+      "sourceHash": "efff4de67b6b0d00fac6159ad8b484f34562df39ca082ba80848eed1d28c97f4",
+      "outputHash": "85bcab06b177e1a3dcee8bd37c436a288bd1f05b130c16e28d2e65f60cc3e94a",
+      "visiblePixelsHash": "0c4000a36486e32df05ffc2d1b026a0014c34b4e3278d0966aa8b16246cd1342",
+      "sourceBytes": 252791,
+      "bytes": 51824
+    },
+    {
+      "source": "public/art/cards/unwritten-world.73.png",
+      "output": "public/art/optimized/cards/unwritten-world.73.webp",
+      "sourceHash": "a76f0a723663002e56529e80605a6754ccd5b86182bd6918ac99020e7ef81886",
+      "outputHash": "a134c58440ed53127cc3eda158e78ecb340fb63068baa6abbbbe946fa9d6b755",
+      "visiblePixelsHash": "102407db0acad501c1c36f358e55739216e91706aa0cbd42e672800af5a5d961",
+      "sourceBytes": 246012,
+      "bytes": 49362
+    },
+    {
+      "source": "public/art/cards/unwritten-world.74.png",
+      "output": "public/art/optimized/cards/unwritten-world.74.webp",
+      "sourceHash": "cc689bcd8e67812fff6565d5b60400edc7bc46ff9c570d1dd5fb0ef8c755cfe9",
+      "outputHash": "3b8033d6ce44d6968f18d07dead5d4fe910c5401b3ed44f5e8426baa6b82cefe",
+      "visiblePixelsHash": "1a7b7a2dd5286d9e135131cc1e4c3c0e49cd0b05d5c04a0b1e40e0d5451b21f9",
+      "sourceBytes": 244754,
+      "bytes": 50154
+    },
+    {
+      "source": "public/art/cards/unwritten-world.75.png",
+      "output": "public/art/optimized/cards/unwritten-world.75.webp",
+      "sourceHash": "d7f46c3a0ca455e08a9c8cd59e74da9e560381dd0a408766b9cd8783a53ea2b7",
+      "outputHash": "b5a17fef981dce25c5c5fd5141dc0d751622a3c361326efc4793d3f29721b3dc",
+      "visiblePixelsHash": "344dd7e49b8a72d4d5005c324437aa55b0beeab37a5de72c9eb7ee8284ee471a",
+      "sourceBytes": 232194,
+      "bytes": 47572
+    },
+    {
+      "source": "public/art/cards/unwritten-world.76.png",
+      "output": "public/art/optimized/cards/unwritten-world.76.webp",
+      "sourceHash": "54b1efbef6fbd8255d4c547896766d402d8aca9db7609359a19eb99be5202efd",
+      "outputHash": "94fb6069d1a79e39b4fad9650fb29eaf6eb3d2dda661806224d8f54eb0604213",
+      "visiblePixelsHash": "b4ea6e1d8589648df5b2c70d6cd89f30ab0cf4d47ffd7401beabab9bd4c599bf",
+      "sourceBytes": 246812,
+      "bytes": 49284
+    },
+    {
+      "source": "public/art/cards/unwritten-world.77.png",
+      "output": "public/art/optimized/cards/unwritten-world.77.webp",
+      "sourceHash": "6554dd26d8e72f785c28cf6bf4e313def9d98beb4d29a298cb805a31a0f4ab45",
+      "outputHash": "3fb80cb398fa6ed7d4d16917948da7410730a7a4a012d5865c6de572dd273a5c",
+      "visiblePixelsHash": "1038affc441e15bb4678c0b4c2d1b4e1f280b993ce33c5868eac1ea9309e787b",
+      "sourceBytes": 254631,
+      "bytes": 54770
+    },
+    {
+      "source": "public/art/cards/unwritten-world.78.png",
+      "output": "public/art/optimized/cards/unwritten-world.78.webp",
+      "sourceHash": "020fa2ee5b12803d42e18116aef30190d3218f9da97b8d1c9700c04b7a5fea86",
+      "outputHash": "d179cb8e43f5ef7015199b2e31a2d429130af8ad31607b3c3452edefaf039415",
+      "visiblePixelsHash": "5335c525e9d24b1ed0337ccb0c501977ff9568dda5fe48b81f3f1d48171aca05",
+      "sourceBytes": 254016,
+      "bytes": 53094
+    },
+    {
+      "source": "public/art/cards/unwritten-world.79.png",
+      "output": "public/art/optimized/cards/unwritten-world.79.webp",
+      "sourceHash": "fc85b2282c2380d0c56b2d13531de483e3706271665234641407586511649fde",
+      "outputHash": "c6ef76ea6c006c774dbef04015654e3c2b89248073ea816da65d18a25091ca98",
+      "visiblePixelsHash": "fe5795d46798c14fdd745ae63b19154a68178aa801ad725cef0715d2d069b80f",
+      "sourceBytes": 243676,
+      "bytes": 49340
+    },
+    {
+      "source": "public/art/cards/unwritten-world.8.png",
+      "output": "public/art/optimized/cards/unwritten-world.8.webp",
+      "sourceHash": "45b25dc31e41a0522006bc854ce60d2b247d1a14ea0c8c07a281fed68f4aa137",
+      "outputHash": "2fde1e00a14f248647d44a98b97a193b39216b497297135867f5ea4dd38ade7c",
+      "visiblePixelsHash": "234df0987fe6635130fdc8c0b4a467dba1f3ec92049c7ba2c13e4b83cbcc5399",
+      "sourceBytes": 248720,
+      "bytes": 49620
+    },
+    {
+      "source": "public/art/cards/unwritten-world.80.png",
+      "output": "public/art/optimized/cards/unwritten-world.80.webp",
+      "sourceHash": "1a044119c711447c9327ca63e2bd581d40d708da6f1cfc476898223ab7f932e2",
+      "outputHash": "4dbc8cc841f1fc552346d8400e72eafc3c4fa7428455182f61cc0fe126ca2915",
+      "visiblePixelsHash": "6b1bc9c5139b188dd03e00b4aec302620ecba6ea0d618e9fbe4247ebac9cfbf9",
+      "sourceBytes": 243421,
+      "bytes": 49470
+    },
+    {
+      "source": "public/art/cards/unwritten-world.9.png",
+      "output": "public/art/optimized/cards/unwritten-world.9.webp",
+      "sourceHash": "45440a8696b95f3fcd654027db29e2669294b01597d6a95fd56e26e14414dc1c",
+      "outputHash": "ec81fd9218f6b7c012f7abada4e81da7dd55d4d43f3b8f058c8fb7929a4ae0af",
+      "visiblePixelsHash": "5b52799c49351a90fc4d97de28b0f39433abb6c86d9dcba8d0d498bff661444f",
+      "sourceBytes": 248549,
+      "bytes": 48252
+    },
+    {
       "source": "public/art/cards/witness-roads.1.png",
       "output": "public/art/optimized/cards/witness-roads.1.webp",
       "sourceHash": "4db8428b7811898184450e90277a0f02398c8516116f0ea26e59bfe9805dfbc4",
@@ -10613,6 +11369,6 @@
       "bytes": 600
     }
   ],
-  "sourceBytes": 236735923,
-  "webpBytes": 42127128
+  "sourceBytes": 256589916,
+  "webpBytes": 46114050
 }

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "assetId": "card.unwritten-world.41",
+  "inputHash": "bc21b24ea4215f2c6ddac2662a55e89b507e2063c56b35a18b5c1beeeedd1968",
+  "specificationHash": "e8ecdeb79f535d87f5cd5b7a0417317c6faf476fcb899dce779ea045a41d598a",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency"
+  ],
+  "metrics": [
+    {
+      "id": "card.unwritten-world.41/idle/front/0",
+      "hash": "dec91d2642826b5d126bce1d81833c763cc20a9619928e75c07ade618282beb9",
+      "colors": 55,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 98304,
+      "padding": 0,
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 384
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}
