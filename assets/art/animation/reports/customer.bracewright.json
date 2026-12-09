@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.bracewright",
+  "inputHash": "b6c4c7bb8d793d8d6889f259fb5659e85bf90133cee2d26acc80198c37909e83",
+  "specificationHash": "72a79911483983a438e30dec5af3e3c57af8ff5eabc2973ae77d007a9202f25e",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.bracewright/idle/se/0",
+      "hash": "0e4011d443243fe2dbf06c2849c8ecc8ec0e83b4ec7ab7953e55170121cd34cb",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5662,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 8,
+        "w": 65,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.bracewright/idle/se/1",
+      "hash": "dbfacf3279066e47526a8d0d726ddd939c100b4cc095b610345d99c439735af2",
+      "colors": 30,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5328,
+      "padding": 8,
+      "bounds": {
+        "x": 34,
+        "y": 9,
+        "w": 60,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.bracewright/walk/se/0",
+      "hash": "ae267eb969f74e43321aaf92e69e21ceb3e522e0320008de51ce19d38800d294",
+      "colors": 30,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4952,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 13,
+        "w": 69,
+        "h": 139
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.bracewright/walk/se/1",
+      "hash": "0f06e3ad76e472b0c69945a7a6507a5508601bcc3c6734f4de61a2222f5f72b2",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4449,
+      "padding": 8,
+      "bounds": {
+        "x": 39,
+        "y": 12,
+        "w": 50,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.bracewright/walk/se/2",
+      "hash": "c660ae5996c492449c05ae660a70ceb9f73e57cc742669b3011d647f7f03dffa",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5115,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 12,
+        "w": 69,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.bracewright/walk/se/3",
+      "hash": "a67122b787f76eaa5a6089b06daf1dd335b55d7867e17ecfb2d507de8703dfba",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4312,
+      "padding": 8,
+      "bounds": {
+        "x": 40,
+        "y": 14,
+        "w": 49,
+        "h": 138
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

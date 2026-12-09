@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.seasonherald",
+  "inputHash": "2dfbb4400bad980cf869860f8f0180189cc966fd609bbb1684473c4429733864",
+  "specificationHash": "b2774732afabb809aebf5177e20b285c1a9f9b76586c93da297b177a8875c60c",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.seasonherald/idle/se/0",
+      "hash": "99f473da53f3afee29210d778a96ab1789333041e8e72d8bdc0f1f692f70418e",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5898,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 10,
+        "w": 69,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seasonherald/idle/se/1",
+      "hash": "1850a6607b06145c83c0505b75f8ad08789bc3cd9bc4fe2ee968f4c589b391b7",
+      "colors": 25,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5870,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 8,
+        "w": 70,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seasonherald/walk/se/0",
+      "hash": "650d012a3da0c74b764bccd45d901b68bdb7cddd27ed17abc199e2a9b14b98f7",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6236,
+      "padding": 8,
+      "bounds": {
+        "x": 28,
+        "y": 11,
+        "w": 73,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seasonherald/walk/se/1",
+      "hash": "91e0d976b102f391300b448e1938e321a05b847cae94d4e92ef5c54b6d17ca0f",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5293,
+      "padding": 8,
+      "bounds": {
+        "x": 29,
+        "y": 12,
+        "w": 69,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seasonherald/walk/se/2",
+      "hash": "0180b5d031e110572c48b2c98e16397c842d039d1d44c8cc0a0b63f8b45b00f5",
+      "colors": 24,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6048,
+      "padding": 8,
+      "bounds": {
+        "x": 25,
+        "y": 11,
+        "w": 78,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.seasonherald/walk/se/3",
+      "hash": "36abd0aa983bb33bff760548af7d1c0135d7a28e97c711f63ce7b018810e7d6f",
+      "colors": 27,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5521,
+      "padding": 8,
+      "bounds": {
+        "x": 28,
+        "y": 11,
+        "w": 71,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

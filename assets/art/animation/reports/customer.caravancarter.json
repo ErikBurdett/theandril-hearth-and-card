@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.caravancarter",
+  "inputHash": "22c6edb74843f7f48482fb6915641d2478364178262f5bc59ae2b2924246ea96",
+  "specificationHash": "81a705161c13f721b9784d320b42aa44756f30509d1d6b2f675da84efc0299d6",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.caravancarter/idle/se/0",
+      "hash": "772e48d3e4c2808ac4ade551986b0dd9688f59ea788b0e89229a97be4aecd7c2",
+      "colors": 36,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5344,
+      "padding": 8,
+      "bounds": {
+        "x": 36,
+        "y": 9,
+        "w": 55,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.caravancarter/idle/se/1",
+      "hash": "999091cf5de5f8b3aa0fed530a7445901122ee4ee4a0abd2a00ce74e0a802c5d",
+      "colors": 34,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5350,
+      "padding": 8,
+      "bounds": {
+        "x": 36,
+        "y": 8,
+        "w": 56,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.caravancarter/walk/se/0",
+      "hash": "b10f9fcfe708ba1e7e3d7e3079b58f778f16a806ad3c442795f6491f7b53c3df",
+      "colors": 36,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5239,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 10,
+        "w": 66,
+        "h": 142
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.caravancarter/walk/se/1",
+      "hash": "3897ab15762f1252cc02126ba0c2bd98c6275f01347d7cbd73aba3815bab72f7",
+      "colors": 39,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4383,
+      "padding": 8,
+      "bounds": {
+        "x": 35,
+        "y": 14,
+        "w": 58,
+        "h": 138
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.caravancarter/walk/se/2",
+      "hash": "737a32d73dfbee6d2a26b08d22e5dc9e7d4246157191fea7482620f5c16d268d",
+      "colors": 36,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5115,
+      "padding": 8,
+      "bounds": {
+        "x": 28,
+        "y": 13,
+        "w": 71,
+        "h": 139
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.caravancarter/walk/se/3",
+      "hash": "0e7aee8ebc14247000c9c16f291279bf2cee8181a6a6e9ec735fc7d44b17e4dd",
+      "colors": 37,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4740,
+      "padding": 8,
+      "bounds": {
+        "x": 36,
+        "y": 12,
+        "w": 55,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

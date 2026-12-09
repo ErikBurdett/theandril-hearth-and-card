@@ -143,6 +143,22 @@ const groups: Record<
     cols: 6,
     magenta: true,
   },
+  chalkways: {
+    ids: [
+      "customer.caravancarter",
+      "customer.seasonherald",
+      "customer.shelfkeeper",
+    ],
+    rows: [0, 336, 677, 1024],
+    cols: 6,
+    magenta: true,
+  },
+  charters: {
+    ids: ["customer.soundinghand", "customer.bracewright"],
+    rows: [0, 498, 1024],
+    cols: 6,
+    magenta: true,
+  },
 };
 const blank = (width: number, height: number): RgbaImage => ({
   width,

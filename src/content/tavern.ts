@@ -322,6 +322,53 @@ export const customerTypes = [
     greeting:
       "The pass is shut until the thaw, so the shelter can spare me. Is there room by the fire?",
   },
+  // Five guests added 2026-12-07 from the factions that still had no face at
+  // the table: the Sepulchral Synod, Mire Courts, Morrow Spore, Saltwind
+  // Remnant and Wardhall Remnant. Hearth & Card additions in RR 2447, not
+  // characters from the lore; their names avoid the faction bible's character
+  // seeds. The Synod carter is a living caravan worker. Each is a second pilot
+  // for a recipe carrying their faction's cards, with a personality that
+  // recipe's first pilot does not use.
+  {
+    id: "caravancarter",
+    name: "Marit Drywell",
+    role: "Sepulchral Synod caravan carter",
+    art: "customer.caravancarter",
+    greeting:
+      "The caravan rests while the axles are re-pinned. I have counted every seed sack twice; tonight I would like to count something else.",
+  },
+  {
+    id: "seasonherald",
+    name: "Ilvanne Rainholt",
+    role: "Mire Court season herald",
+    art: "customer.seasonherald",
+    greeting:
+      "The court sits again at the turn of the season. Until then my errands are done, and I am in no hurry.",
+  },
+  {
+    id: "shelfkeeper",
+    name: "Ellet Underleaf",
+    role: "Morrow Spore seed-shelf keeper",
+    art: "customer.shelfkeeper",
+    greeting:
+      "We cleared a fallen elm this week and planted three saplings where it lay. I'd say that earns a night off.",
+  },
+  {
+    id: "soundinghand",
+    name: "Wenna Leadline",
+    role: "Saltwind Remnant sounding hand",
+    art: "customer.soundinghand",
+    greeting:
+      "Our hull is pledged to one creditor, and only one. My evening, though, is free.",
+  },
+  {
+    id: "bracewright",
+    name: "Stellan Plumbline",
+    role: "Wardhall Remnant brace-wright",
+    art: "customer.bracewright",
+    greeting:
+      "The hall inspected the bridge north of here, and it stands. Now I'll see whether your tables do.",
+  },
 ] as const;
 /** Public tactical personalities for rivals; the engine never reads hidden cards for them. */
 export const rivalProfiles = [
@@ -814,6 +861,74 @@ export const duelists = (
       profile: "steady",
       deck: "fellowship",
       manner: "Even-handed · healing, growth and Steadfast defenders",
+    },
+    {
+      customer: "caravancarter",
+      rivalry: {
+        first:
+          "On the caravan roads we count what goes out and what comes back. Expect my companions to come back.",
+        won: "You played as if nothing you lost would return. I keep better records than that.",
+        lost: "You closed my ledger before I could carry anything forward. I will write the shortfall down plainly.",
+        drawn:
+          "Both ledgers closed on the same line. We carry the balance to the next stage.",
+      },
+      profile: "recursive",
+      deck: "witness",
+      manner: "Exact · Mourning companions and recalled threats",
+    },
+    {
+      customer: "seasonherald",
+      rivalry: {
+        first:
+          "In the Deepfen a hearing takes a season. I can be patient at a card table too.",
+        won: "You pressed for a ruling before the season turned. The court never grants those.",
+        lost: "You waited longer than I did. That happens rarely, and I will report it with respect.",
+        drawn:
+          "Neither side would give way. The court would call that a matter for next season.",
+      },
+      profile: "defensive",
+      deck: "recursion",
+      manner: "Ceremonial · healing, Highguard defenders and patience",
+    },
+    {
+      customer: "shelfkeeper",
+      rivalry: {
+        first:
+          "At home, what falls feeds what follows. Clear my companions if you like; they'll make good soil.",
+        won: "You burned through your hand fast. I let mine grow back.",
+        lost: "You cleared ground faster than I could replant. A fair harvest; I'll take the lesson home.",
+        drawn: "Both fields lie fallow tonight. Next season, then.",
+      },
+      profile: "recursive",
+      deck: "wildfire",
+      manner: "Unhurried · trades, Gather and Overrun",
+    },
+    {
+      customer: "soundinghand",
+      rivalry: {
+        first:
+          "A keel is pledged only once. I play the same way: no promise I can't cover.",
+        won: "You staked more than your board could cover. I only called in the pledge.",
+        lost: "Your guarantee held at every point. I'll name you as a sound partner on the quay.",
+        drawn:
+          "Two short pledges, both honored, and nobody owes anybody. That's the best way to part.",
+      },
+      profile: "defensive",
+      deck: "tempo",
+      manner: "Careful · Spellcraft, protection and held defenders",
+    },
+    {
+      customer: "bracewright",
+      rivalry: {
+        first:
+          "At the hall nothing is approved until it has been tested under load. Show me your companions.",
+        won: "You built fast and skipped the bracing. It showed as soon as the load came on.",
+        lost: "Your work stood up to every test I set. I'll sign the certificate, and gladly.",
+        drawn: "Both walls held and both cracked. We'll file a joint report.",
+      },
+      profile: "defensive",
+      deck: "binding",
+      manner: "Methodical · binding, Rootfast walls and drain",
     },
   ] satisfies {
     customer: string;

@@ -349,8 +349,8 @@ it("the guest who lost the last meeting opens the next one, and the opening surv
 
 it("every guest carries four distinct rivalry lines and every personality explains its counterplay", () => {
   const all = duelists.flatMap((g) => Object.values(g.rivalry));
-  expect(all).toHaveLength(144);
-  expect(new Set(all).size).toBe(144);
+  expect(all).toHaveLength(164);
+  expect(new Set(all).size).toBe(164);
   for (const line of all) expect(line.length).toBeGreaterThan(20);
   for (const profile of rivalProfiles)
     expect(rivalProfileCounterplay[profile].length).toBeGreaterThan(40);

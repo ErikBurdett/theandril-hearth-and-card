@@ -1,5 +1,25 @@
 # Hearth & Card implementation status
 
+## Five guests from the factions still without one · December 7, 2026
+
+Five factions in the faction bible had cards in the folios but no guest at the table: the Sepulchral Synod and the Mire Courts (enduring old powers), the Saltwind and Wardhall Remnants (successor organizations) and the Morrow Spore. Five new guests, Hearth & Card additions in RR 2447 rather than characters from the lore, now come in from them, so all twenty-four factions the game lists have a face at the table. Their names follow each faction's naming notes and avoid its character seeds. The Synod carter is a living caravan worker, drawn with no skulls, bones or death imagery. The lore calls the Mire Courts "fen-folk older than their own records" without describing their bodies, so the season herald's hood shades the face and the art implies no anatomy. The Morrow Spore keeper is a human member of a symbiont household, and nothing in the lines suggests a shared mind. Four of the factions' palettes include lilac, violet, mauve or plum, which the sprite sheets' magenta key cannot carry, so the sprites use each faction's other material notes. The roster grows to forty-one and the recipe count stays twenty-eight.
+
+Each new guest is a second pilot for a recipe carrying their faction's cards, with a personality that recipe's first pilot does not use. Each was measured from the rival's seat against all twenty-seven other recipes in the keeper's autoplay, two seeds per ordered pairing from both seats, on the round robin's seeds, with balance pass 6 in place:
+
+| Guest | Role | Recipe | Personality | Rival wins | First pilot |
+|---|---|---|---|---|---|
+| Marit Drywell | Sepulchral Synod caravan carter | Witnesses at Dusk | Recursive | 47.2% (51 of 108) | Mara, reactive 61.1% |
+| Ilvanne Rainholt | Mire Court season herald | The Returning Grove | Defensive | 51.9% (56 of 108) | Lethiel, recursive 55.6% |
+| Ellet Underleaf | Morrow Spore seed-shelf keeper | Root & Cinder | Recursive | 49.1% (53 of 108) | Adra, aggressive 39.8% |
+| Wenna Leadline | Saltwind Remnant sounding hand | Paper & Flame | Defensive | 62.0% (67 of 108) | Daven, evasive 50.9% |
+| Stellan Plumbline | Wardhall Remnant brace-wright | Letters of Restraint | Defensive | 55.6% (60 of 108) | Ysra, reactive 33.3% |
+
+Stellan Plumbline was drafted as a steady pilot and read 29.6%, below every recipe's rival figure; as a defensive pilot, which suits the Wardhall's defensive engineering as well, he reads 55.6%. Like Hollis Lockeleven before pass 6, that gap suggests Letters of Restraint's low rival figure comes partly from its reactive first pilot. The defensive Paper & Flame and recursive Root & Cinder pilots are stronger than the originals, and the recursive Witnesses at Dusk pilot is weaker. These are fixed-seed autoplay diagnostics, not human balance.
+
+Two built-in image generations through the Codex CLI produced the five walking sprites, cut and approved the same way as the previous twenty-two (exact hash, written findings, actual reviewer). The original sprite page is byte-identical; the guests page gains thirty frames (fifty animations, 284 frames). Their provenance archive is built reproducibly as `release-artifacts/art-faction-guests-v1.tar.gz` (52 files, 6,265,797 bytes, SHA-256 `9a3248f9d0377d1932499c51549998713a205c36b8a2d6c9a6cae3fc477ee6b7`). It carries the rebuilt guests page, which supersedes the copy in `art-culture-guests-v1`, and like the earlier guest archives it waits for the owner to publish it.
+
+Reviewing the five in the duel lobby showed the guestbook's tactics paragraph repeating itself: for six of the seven personalities the counterplay text opened by restating the note printed just before it ("Trades companions freely and reclaims the fallen. They trade companions freely and reclaim the fallen."). Each counterplay now adds to the note instead; no rule or pilot changed.
+
 ## Balance pass 6: Keep the Common Works · December 7, 2026
 
 The weakest recipe left after pass 5 trades its readying sorcery, mana rock, archive and two small bodies for two anthems, a removal spell and two Skyborne companions, keeping its binding, rally and most Red Sluice companions. Round robin: 29.6% → 47.2% as the keeper's and 32.4% → 47.2% as a rival, keeper overall 52.2%, no draws or unfinished duels; next-three keeper 52.6%. Its defensive second pilot, Hollis Lockeleven, reads 55.6% (48.1% before). No card definition changed; the recipe digest is regenerated in the full Living Sets fixture. Details in [CARD_RULES.md](CARD_RULES.md#balance-pass-6--december-7-2026).

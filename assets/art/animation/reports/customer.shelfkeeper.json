@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.shelfkeeper",
+  "inputHash": "70cc1d83cca78c8f41cad4fa4a14dab322b6cb46e845a1c44f9db74f482b31f4",
+  "specificationHash": "f093caaad48b7bbfcdc571311aef74cea22c51a1e27d06e193a87e99e4ba0050",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.shelfkeeper/idle/se/0",
+      "hash": "37cc80031cc565bd1850d3b666b2df6d00549c03233bae24a83729402e883a50",
+      "colors": 31,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5477,
+      "padding": 8,
+      "bounds": {
+        "x": 33,
+        "y": 9,
+        "w": 61,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.shelfkeeper/idle/se/1",
+      "hash": "f52a21b6a7357b9f559003cac370e7154436bebc6f4963645c4203cd35b1d523",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5347,
+      "padding": 8,
+      "bounds": {
+        "x": 34,
+        "y": 8,
+        "w": 60,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.shelfkeeper/walk/se/0",
+      "hash": "6eff69ae6df54014a63e6681bee13c1a778c1966b22821977150296d9718304d",
+      "colors": 29,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5168,
+      "padding": 8,
+      "bounds": {
+        "x": 31,
+        "y": 12,
+        "w": 66,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.shelfkeeper/walk/se/1",
+      "hash": "bee96e473081d33a04887cd2b4d7d7641d0873ba5a0683c754b46fd5643270ea",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4771,
+      "padding": 8,
+      "bounds": {
+        "x": 36,
+        "y": 14,
+        "w": 56,
+        "h": 138
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.shelfkeeper/walk/se/2",
+      "hash": "703a96521be3cb75b9b86471e5e792acc2fcdbef166e849329037ab51bf539de",
+      "colors": 26,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5272,
+      "padding": 8,
+      "bounds": {
+        "x": 26,
+        "y": 12,
+        "w": 75,
+        "h": 140
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.shelfkeeper/walk/se/3",
+      "hash": "06eb20b3b9bbc8e0d3e6cbda8a607c66adcfbc3f7218b51233866a90c3ba2a75",
+      "colors": 30,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 4819,
+      "padding": 8,
+      "bounds": {
+        "x": 35,
+        "y": 11,
+        "w": 58,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}
