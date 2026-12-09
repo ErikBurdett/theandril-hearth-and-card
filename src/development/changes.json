@@ -1,5 +1,20 @@
 [
   {
+    "sha": "07b72a71a8ff415750a795e81c4a1029345feeb2",
+    "date": "2026-12-09T03:19:23-06:00",
+    "subject": "Measure The Unwritten World and record release 14 in the docs",
+    "body": "- Round robin re-run with 30 recipes (3,480 duels, no draws or unfinished\n  games): Owed to the Dead 55.2% as the keeper's and 56.9% as a rival,\n  Where the Giants Walk 43.1% and 50.9%; next-three matrix re-run; the\n  set diagnostic gives 29 and 18 wins of 72 and all 80 cards in boosters.\n- Adding recipes changes every pairing's seed. Over the unchanged pairings\n  the keeper reads 49.9% (52.2% before), with single recipes moving by up\n  to 21 points. 180 fixed-seed duels replay identically on this branch and\n  the previous commit, so no rule changed; the docs record the two-seed\n  figure's roughly ten-point noise.\n- THE_UNWRITTEN_WORLD.md (lore boundaries, identity, recipes, balance,\n  TypeSafe gate, art), the art workflow record, world/sets, README, scope,\n  card rules counts, roadmap item and status section; binder and reader\n  screenshots.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 15,
+    "areas": [
+      "README.md",
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_SCOPE.md",
+      "docs/ROADMAP.md",
+      "docs/THE_UNWRITTEN_WORLD.md"
+    ]
+  },
+  {
     "sha": "8482497c5ab3f538a7d9313539338eb60af9ad20",
     "date": "2026-12-09T03:19:01-06:00",
     "subject": "Add The Unwritten World, a fourteenth 80-card volume, with two guests to play it",

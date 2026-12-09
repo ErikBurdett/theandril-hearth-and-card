@@ -1,5 +1,11 @@
 # Hearth & Card implementation status
 
+## Published · December 9, 2026
+
+Published: `feat/the-unwritten-world` at `07b72a7` (pull request #94) to `gh-pages` (`4da58b7`), the first publish since `3cb76ec`. Merging was refused this time, so it was published from the top of the stack: #94 sits on #91 (five faction guests), which sits on #90 (balance pass 6). The publish carries all three, and main does not yet hold them; merging #90 → #91 → #94 in order waits for the owner.
+
+The publish gate ran the ordinary suite (57/57, 2.2 min at two workers). The Pages build completed. The deployment-path smoke passed 4/4 before publishing and the live smoke 4/4 after. The live index and two new paintings (cards 39 and 64) are byte-identical to the local build. Its save fixture is `published-07b72a7-save.json`. The provenance archives `art-unwritten-world-v1`, `art-tellings-guests-v1`, `art-faction-guests-v1`, `art-guests-v1` and `art-culture-guests-v1` are built but not published; that release step waits for the owner.
+
 ## The Unwritten World, release 14 · December 9, 2026
 
 A fourteenth 80-card volume goes back before RR 1, to Book chapter I, *The Unwritten World*, the only chapter no set had used. Its Ember/Grave cards follow the three tellings of the beginning (the mountain Kiln, the river-plain First Bargain and the coasts' Drowned Star) and the things Ilthen calls attested: raw standing stones, the bone terraces, the deep-folk and fen-courts, giants far off and the dead. The tellings stay tellings, so cards show people telling, singing and carving them and never the world being made. Every card has its own reviewed painting. The set adds no rule, keyword, trigger or save schema; it uses the existing Doommarked, Mourning, Daunt, Overrun and hill-fire tools, with an executable test of the line they form. The catalogue is now **14 sets × 80 = 1,120 cards**, with **30 prepared recipes** and **forty-three guests**. Design, lore boundaries and the TypeSafe gate are recorded in [THE_UNWRITTEN_WORLD.md](THE_UNWRITTEN_WORLD.md).
@@ -14,7 +20,7 @@ Art coverage is **1,120/1,120 approved**. The 80 paintings come from the Codex C
 
 **Deliberate save migration.** Every published save fixture now loads with one added empty Unwritten World shelf (stock 0, price 48) and no other change. That is the same migration the folios and The Quiet used, and `src/sim/published-saves.test.ts` names it explicitly.
 
-Validation: **194 unit/content/art tests across 31 files** (three new in `src/sim/unwritten-world.test.ts`), formatting, roadmap and type checks, the production build (about 46 MiB with 1,120 paintings), the smoke tests (6/6) and the authored-volume spec (5/5, binder and reader screenshots inspected). Prepared on `feat/the-unwritten-world`, stacked on #91 (five faction guests), which is stacked on #90 (balance pass 6); merging all three waits for the owner.
+Validation: **194 unit/content/art tests across 31 files** (three new in `src/sim/unwritten-world.test.ts`), formatting, roadmap and type checks, the production build (about 46 MiB with 1,120 paintings), the smoke tests (6/6) and the authored-volume spec (5/5, binder and reader screenshots inspected). The ordinary gameplay suite (57/57) and the Pages checks ran at the publish above.
 
 ## Five guests from the factions still without one · December 7, 2026
 
