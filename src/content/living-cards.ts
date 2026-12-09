@@ -998,28 +998,31 @@ export function composeCard(
  * remains unchanged. Forty basics plus fifteen four-copy choices make 100. */
 const originalLivingRecipes = [
   {
+    // Balance pass 6 (2026-12-07): the readying sorcery, the mana rock, the
+    // archive and two small bodies became two anthems, a removal spell and two
+    // Skyborne companions.
     id: "common-works",
     name: "Keep the Common Works",
     colors: ["dawn", "tide"] as ManaColor[],
     sets: ["shared-measure", "witness-roads"],
-    plan: "Bind an attacker, ready a defender and play artifacts with a Public Measure Reader. Multiple cheap attackers stretch the shields.",
+    plan: "Bind an attacker, then raise every companion with bells and banners; a Public Measure Reader draws when an artifact arrives. Skyborne envoys and many cheap attackers stretch the shields.",
     basics: ["shared-measure.19", "shared-measure.20"],
     choices: [
       "shared-measure.1",
       "shared-measure.2",
       "shared-measure.7",
       "shared-measure.8",
-      "shared-measure.13",
+      "witness-roads.8",
       "shared-measure.14",
-      "shared-measure.5",
+      "witness-roads.61",
       "shared-measure.9",
-      "shared-measure.10",
+      "witness-roads.59",
       "shared-measure.15",
       "shared-measure.16",
-      "witness-roads.1",
+      "witness-roads.22",
       "witness-roads.66",
       "witness-roads.67",
-      "witness-roads.78",
+      "witness-roads.47",
     ],
   },
   {

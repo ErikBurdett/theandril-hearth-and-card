@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T05:35:43.815Z",
+  "generated": "2026-12-07T06:20:11.719Z",
   "notes": "Diagnostic only: fixed seeds, the in-game autoplay in the keeper's seat versus the in-game rival personalities, each recipe against the next three recipes from both seats. Not human balance certification: both seats use the same public-table planners, the keeper's in the style its recipe suggests. No hidden opponent hand or library used in decisions. The recipes summary reads each recipe from both sides of the matrix: as the keeper's recipe and as the rival's recipe under the guest personality that pilots it, with the opponents it met, so a figure is never read without its opposition.",
   "openings": [
     {
@@ -1433,7 +1433,7 @@
       "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.8
+      "averageTurns": 17.1
     },
     {
       "deck": "Mirrors on the Sallow",
@@ -1442,11 +1442,11 @@
       "tactics": "evasive",
       "opens": "guest",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 7,
+      "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17
+      "averageTurns": 18
     },
     {
       "deck": "The Thornbound Path",
@@ -1481,11 +1481,11 @@
       "tactics": "evasive",
       "opens": "keeper",
       "games": 10,
-      "wins": 5,
-      "losses": 5,
+      "wins": 4,
+      "losses": 6,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.3
+      "averageTurns": 15.8
     },
     {
       "deck": "The Thornbound Path",
@@ -1498,7 +1498,7 @@
       "losses": 7,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.3
+      "averageTurns": 15.2
     },
     {
       "deck": "The Thornbound Path",
@@ -1537,7 +1537,7 @@
       "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 17.5
+      "averageTurns": 16.2
     },
     {
       "deck": "Winter's Guestbook",
@@ -1546,11 +1546,11 @@
       "tactics": "evasive",
       "opens": "guest",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 18
+      "averageTurns": 17.5
     },
     {
       "deck": "Winter's Guestbook",
@@ -1615,7 +1615,7 @@
       "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.9
+      "averageTurns": 16.3
     },
     {
       "deck": "Keep the Common Works",
@@ -1624,11 +1624,11 @@
       "tactics": "recursive",
       "opens": "guest",
       "games": 10,
-      "wins": 7,
-      "losses": 3,
+      "wins": 8,
+      "losses": 2,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.3
+      "averageTurns": 16.2
     },
     {
       "deck": "Keep the Common Works",
@@ -1641,7 +1641,7 @@
       "losses": 8,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 14.8
+      "averageTurns": 14.4
     },
     {
       "deck": "Keep the Common Works",
@@ -1663,11 +1663,11 @@
       "tactics": "reactive",
       "opens": "keeper",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 7,
+      "losses": 3,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 16.4
+      "averageTurns": 15.1
     },
     {
       "deck": "Keep the Common Works",
@@ -1676,11 +1676,11 @@
       "tactics": "reactive",
       "opens": "guest",
       "games": 10,
-      "wins": 6,
-      "losses": 4,
+      "wins": 5,
+      "losses": 5,
       "draws": 0,
       "unfinished": 0,
-      "averageTurns": 15.4
+      "averageTurns": 15.3
     },
     {
       "deck": "A Service Freely Given",
@@ -2779,8 +2779,8 @@
       "tactics": "hero",
       "asKeeper": {
         "games": 60,
-        "wins": 35,
-        "rate": 58.3,
+        "wins": 36,
+        "rate": 60,
         "against": [
           "The Thornbound Path",
           "Winter's Guestbook",
@@ -2804,8 +2804,8 @@
       "tactics": "recursive",
       "asKeeper": {
         "games": 60,
-        "wins": 38,
-        "rate": 63.3,
+        "wins": 37,
+        "rate": 61.7,
         "against": [
           "Winter's Guestbook",
           "Keep the Common Works",
@@ -2829,8 +2829,8 @@
       "tactics": "reactive",
       "asKeeper": {
         "games": 60,
-        "wins": 30,
-        "rate": 50,
+        "wins": 29,
+        "rate": 48.3,
         "against": [
           "Keep the Common Works",
           "A Service Freely Given",
@@ -2854,8 +2854,8 @@
       "tactics": "evasive",
       "asKeeper": {
         "games": 60,
-        "wins": 30,
-        "rate": 50,
+        "wins": 31,
+        "rate": 51.7,
         "against": [
           "A Service Freely Given",
           "Room at Every Threshold",
@@ -2864,8 +2864,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 27,
-        "rate": 45,
+        "wins": 28,
+        "rate": 46.7,
         "against": [
           "Mirrors on the Sallow",
           "The Thornbound Path",
@@ -2889,8 +2889,8 @@
       },
       "asRival": {
         "games": 60,
-        "wins": 23,
-        "rate": 38.3,
+        "wins": 22,
+        "rate": 36.7,
         "against": [
           "The Thornbound Path",
           "Winter's Guestbook",
@@ -3110,8 +3110,8 @@
       ],
       "keeper": {
         "games": 240,
-        "wins": 118,
-        "rate": 49.2
+        "wins": 117,
+        "rate": 48.8
       }
     },
     {
@@ -3123,8 +3123,8 @@
       ],
       "keeper": {
         "games": 180,
-        "wins": 101,
-        "rate": 56.1
+        "wins": 102,
+        "rate": 56.7
       }
     },
     {
