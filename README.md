@@ -82,6 +82,8 @@ npm run art:coverage
 node --import tsx scripts/balance.ts
 node --import tsx scripts/performance.ts
 npm run test:firefox
+npm run test:webkit
+node --import tsx scripts/accessibility.ts
 node --import tsx scripts/art.ts doctor
 node --import tsx scripts/art.ts validate
 node --import tsx scripts/art.ts atlas

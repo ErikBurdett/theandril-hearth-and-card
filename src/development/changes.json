@@ -1,5 +1,19 @@
 [
   {
+    "sha": "985d1c08ccc9b03e0587fa7bba5d9c428e8f1781",
+    "date": "2026-12-09T14:46:20-06:00",
+    "subject": "Fetch the guests' sprite page when a guest walks in, bringing first play back under budget",
+    "body": "Re-measured on the fourteen-volume build, first play transferred 1.56 MiB\nagainst the proposed 1.5 MiB budget (1.08 MiB on November 1): the second\natlas page, guests.webp (480 KB), held the 29 guests drawn after the\nfirst page filled and loaded at startup although only customers in the\nroom use it, and it grows with every guest added. The tavern now loads\nthe first page at startup and the guests page the first time an actor\nmisses on the first page; actors already wait for their frames, so a\nguest draws as soon as the page arrives. data-atlas-pages records what\nloaded, and the tavern scenario checks both paths: a new keeper with the\nshop shut never requests the page, and a seeded room with a second-page\nguest loads it.\n\ndocs/reports/performance.json: first play 1.10 MiB, interactive in 2.5 s\non fast 3G and 9.1 s on slow 3G, fourteen volumes browsed, 60 fps with\nno long frame over a 60 s duel; budget met. scripts/performance.ts uses\nthe dock's new accessible names.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 5,
+    "areas": [
+      "docs/reports",
+      "scripts/performance.ts",
+      "src/development",
+      "src/render",
+      "tests/browser"
+    ]
+  },
+  {
     "sha": "5ea980f32713b033707b120d66362f6af88b8150",
     "date": "2026-12-09T14:37:56-06:00",
     "subject": "Run the browser scenarios in WebKit through a container, and stop a toast race",
