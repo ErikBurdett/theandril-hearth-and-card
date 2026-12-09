@@ -1,5 +1,33 @@
 [
   {
+    "sha": "5ea980f32713b033707b120d66362f6af88b8150",
+    "date": "2026-12-09T14:37:56-06:00",
+    "subject": "Run the browser scenarios in WebKit through a container, and stop a toast race",
+    "body": "- PW_BROWSER=webkit selects Playwright's WebKit build. WebKit needs Ubuntu\n  24.04 libraries the Arch host lacks, so scripts/test-webkit.sh (npm run\n  test:webkit) runs the suite in Playwright's Ubuntu image with this\n  checkout and the host browser cache mounted read-only; the container is\n  foreground and removed on exit. WebKit 27.2, full run: 51 passed, 5 skipped\n  (Chromium-only drag/CDP), 1 failed, which passes after the fix below; WebGL is available.\n- The first WebKit run failed in a setup helper, not the game: three specs\n  dismissed an optional import toast that could close itself between the\n  visibility check and the click, leaving the click waiting for a toast\n  that never returned. A missed click now asserts the toast is hidden.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 6,
+    "areas": [
+      "package.json",
+      "playwright.config.ts",
+      "scripts/test-webkit.sh",
+      "tests/browser"
+    ]
+  },
+  {
+    "sha": "93220b751fca0e2486b228c626f86bb6157bc5ea",
+    "date": "2026-12-09T14:27:58-06:00",
+    "subject": "Audit accessibility with axe-core and fix every finding, including unreadable stockroom rows",
+    "body": "scripts/accessibility.ts runs axe-core's WCAG 2.2 A/AA rules on twelve\nscreens at 1366 and 390 px against the production build (docs/reports/\naccessibility.json). The first run found 143 elements on 16 screens; the\nfixes leave none at any impact.\n\n- Stockroom rows sit on parchment but kept the walnut theme's cream text,\n  so set names, eras, labels and the shelf price itself were near\n  invisible (contrast 1.04; visible in docs/screenshots/inventory-\n  ledger.png). Nested row text now takes the parchment ink, and the price\n  reads at 15px.\n- Label in name (2.5.3): dock buttons showed \"Grimoire\" but were named\n  \"Card collection\"; each is now \"<label>, <station>\" from one table in\n  src/ui/stations.ts, which the specs import. Key hints (dock numbers,\n  ESC) are drawn from data-key with aria-keyshortcuts. The save and level\n  chips, customer labels, the autobattle drag bar and hand-card drag\n  handles name what they show first. The autobattle board is now content\n  with a transparent \"Open battle and take control\" button over it.\n- Target size (2.5.8): phone customer labels were 14px tall with 6px\n  text; they are 24px with 8px text. The battle log toggle is 24px tall.\n\nSpecs: 100 exact dock-button locators move to the new names; dialogs keep\ntheir station names.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 33,
+    "areas": [
+      "docs/development",
+      "docs/reports",
+      "package.json",
+      "pnpm-lock.yaml",
+      "scripts/accessibility.ts",
+      "src/development"
+    ]
+  },
+  {
     "sha": "672529087bea29fba747b03a4a0be824c7dc6044",
     "date": "2026-12-09T14:07:40-06:00",
     "subject": "Ship license notices with the site, name the build in the Chronicle, and measure the crown sink",

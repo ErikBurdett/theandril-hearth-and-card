@@ -232,47 +232,59 @@ export function Tavern({
     ring.scale.y = 0.4;
     ring.renderOrder = 1;
     scene.add(ring);
-    // The second page holds the guests drawn after the first page filled.
-    Promise.all(
-      ["sprites", "guests"].map((page) =>
-        Promise.all([
-          loader.loadAsync(assetUrl(`/art/animation/${page}.png`)),
-          fetch(assetUrl(`/art/animation/${page}.json`)).then((r) => {
-            if (!r.ok) throw Error("Missing atlas");
-            return r.json() as Promise<Atlas>;
-          }),
-        ]),
-      ),
-    )
-      .then((pages) => {
-        if (dead) {
-          for (const [atlas] of pages) atlas.dispose();
-          return;
-        }
-        for (const [atlas, data] of pages) {
-          configure(atlas);
-          for (const [id, entry] of Object.entries(data.frames)) {
-            const f = entry.frame,
-              t = configure(atlas.clone());
-            t.repeat.set(f.w / data.meta.size.w, f.h / data.meta.size.h);
-            t.offset.set(
-              f.x / data.meta.size.w,
-              1 - (f.y + f.h) / data.meta.size.h,
-            );
-            const m = new THREE.SpriteMaterial({
-              map: t,
-              transparent: true,
-              depthTest: false,
-              alphaTest: 0.1,
-            });
-            materials.push(m);
-            materialByArt.set(id, m);
-          }
-        }
-      })
-      .catch(() => {
-        if (!dead) setError(true);
-      });
+    // The first atlas page holds the keeper, the regulars and the room; the
+    // guests drawn after it filled live on a second page, fetched the first
+    // time one of them walks in, so a new keeper's first visit does not
+    // download every guest's walk cycle.
+    const pages = new Map<string, Promise<void>>(),
+      loadedPages: string[] = [];
+    let firstPageReady = false;
+    function loadPage(page: string) {
+      if (!pages.has(page))
+        pages.set(
+          page,
+          Promise.all([
+            loader.loadAsync(assetUrl(`/art/animation/${page}.png`)),
+            fetch(assetUrl(`/art/animation/${page}.json`)).then((r) => {
+              if (!r.ok) throw Error("Missing atlas");
+              return r.json() as Promise<Atlas>;
+            }),
+          ])
+            .then(([atlas, data]) => {
+              if (dead) {
+                atlas.dispose();
+                return;
+              }
+              configure(atlas);
+              for (const [id, entry] of Object.entries(data.frames)) {
+                const f = entry.frame,
+                  t = configure(atlas.clone());
+                t.repeat.set(f.w / data.meta.size.w, f.h / data.meta.size.h);
+                t.offset.set(
+                  f.x / data.meta.size.w,
+                  1 - (f.y + f.h) / data.meta.size.h,
+                );
+                const m = new THREE.SpriteMaterial({
+                  map: t,
+                  transparent: true,
+                  depthTest: false,
+                  alphaTest: 0.1,
+                });
+                materials.push(m);
+                materialByArt.set(id, m);
+              }
+              loadedPages.push(page);
+              node.dataset.atlasPages = loadedPages.join(" ");
+            })
+            .catch(() => {
+              if (!dead) setError(true);
+            }),
+        );
+      return pages.get(page)!;
+    }
+    loadPage("sprites").then(() => {
+      firstPageReady = true;
+    });
     function syncActor(
       id: string,
       art: string,
@@ -294,7 +306,11 @@ export function Tavern({
         node.dataset.playerAnimation = state;
         node.dataset.playerFrame = String(frame);
       }
-      if (!mat) return;
+      if (!mat) {
+        // Not on the first page: this actor is drawn from the guests page.
+        if (firstPageReady) loadPage("guests");
+        return;
+      }
       let sprite = actors.get(id);
       if (!sprite) {
         sprite = new THREE.Sprite(mat);

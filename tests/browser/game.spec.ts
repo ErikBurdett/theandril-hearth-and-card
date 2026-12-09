@@ -3,7 +3,9 @@ import { chromiumOnly, requireWebGL } from "./engine";
 
 import { test, expect } from "@playwright/test";
 import { stationButtonName } from "../../src/ui/stations";
+import { readFileSync } from "node:fs";
 import { createGame, applyCommand } from "../../src/sim/game";
+import { customerTypes } from "../../src/content/tavern";
 import { cards, cardById, sets } from "../../src/content/catalog";
 import { presetDeck, type Permanent } from "../../src/sim/battle";
 test.beforeEach(async ({ page }) => {
@@ -26,6 +28,15 @@ test(
       page.getByText("Erilian Kantonine", { exact: true }).first(),
     ).toBeVisible();
     await expect(page.locator(".game-panel")).toBeHidden();
+    // A closed shop has no guests in the room, so only the first atlas page loads.
+    await expect(page.locator('[data-atlas-pages="sprites"]')).toHaveCount(1);
+    expect(
+      await page.evaluate(() =>
+        performance
+          .getEntriesByType("resource")
+          .some((e) => e.name.includes("/animation/guests")),
+      ),
+    ).toBe(false);
     await page.getByRole("button", { name: /Open the shop/ }).click();
     await expect(page.locator(".customer-label").first()).toBeVisible({
       timeout: 5000,
@@ -54,6 +65,34 @@ test(
     for (const key of ["ArrowUp", "ArrowRight", "ArrowLeft", "ArrowDown"])
       await page.keyboard.press(key);
     await expect(page.locator('[data-player-animation="walk"]')).toHaveCount(1);
+    // A guest drawn on the second atlas page fetches that page as they walk in.
+    const secondPage = new Set(
+      Object.keys(
+        JSON.parse(readFileSync("public/art/animation/guests.json", "utf8"))
+          .frames,
+      ).map((frame) => frame.split("/")[0]),
+    );
+    let g = applyCommand(createGame(5), { type: "toggle" });
+    for (
+      let bell = 0;
+      !g.room.customers.some((c) => secondPage.has(customerTypes[c.kind].art));
+      bell++
+    ) {
+      expect(bell).toBeLessThan(200);
+      for (let step = 0; step < 40; step++)
+        g = applyCommand(g, { type: "room-step" });
+      g = applyCommand(g, { type: "tick" });
+    }
+    await page.evaluate(
+      (raw) => localStorage.setItem("hearth-hollow-v1", raw),
+      JSON.stringify(g),
+    );
+    await page.reload();
+    await expect(page.locator("[data-atlas-pages]")).toHaveAttribute(
+      "data-atlas-pages",
+      "sprites guests",
+    );
+    expect(errors).toEqual([]);
   },
 );
 test(
