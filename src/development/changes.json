@@ -1,5 +1,13 @@
 [
   {
+    "sha": "f9b8df76d5cb8890f506cd587ff511ede87b6ddb",
+    "date": "2026-12-09T13:47:00-06:00",
+    "subject": "Rebuild the change ledger from main after the release-14 merges (#95)",
+    "body": "The squash merges of #90, #91 and #94 replaced the branch commits the\nledger named, so roadmap.test.ts failed on main: its newest entry,\n07b72a7, is not in main's history. The ledger now starts at 6aa0d00 and\nmatches main's first-parent history.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 1,
+    "areas": ["src/development"]
+  },
+  {
     "sha": "6aa0d00266ebec6c26f1954973a35fda26bf4bbb",
     "date": "2026-12-09T13:00:03-06:00",
     "subject": "Bump actions/setup-node from 7.1.0 to 7.2.0 (#92)",

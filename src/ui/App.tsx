@@ -41,6 +41,7 @@ import {
 } from "../sim/game";
 import { Tavern } from "../render/Tavern";
 import { GameHud } from "./GameHud";
+import { buildInfo, repositoryUrl } from "./build-info";
 import { stations, duelists } from "../content/tavern";
 export function App() {
   const [initial] = useState(() =>
@@ -948,6 +949,54 @@ export function App() {
                       additions to that world.
                     </p>
                     <small>Kept beside the Sallow · RR 2447</small>
+                  </section>
+                  <section
+                    className="paper-panel about-build"
+                    aria-labelledby="about-build-title"
+                  >
+                    <h2 id="about-build-title">About this build</h2>
+                    <p>
+                      Build <strong>{buildInfo.sha}</strong>
+                      {buildInfo.date &&
+                        ` · ${new Date(`${buildInfo.date}T00:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", dateStyle: "long" })}`}
+                      . Mention it when you report a problem.
+                    </p>
+                    <p>
+                      No accounts, purchases or tracking. The game loads only
+                      from this site and never sends your ledger anywhere;
+                      GitHub Pages, its host, keeps ordinary request logs.
+                    </p>
+                    <p>
+                      Made by Erik Burdett and contributors. The card paintings
+                      and character sprites were generated with AI tools, and
+                      each was reviewed against its brief before release.
+                    </p>
+                    <p className="about-links">
+                      <a
+                        className="development-link"
+                        href={`${repositoryUrl}/issues`}
+                      >
+                        Report a problem ↗
+                      </a>
+                      <a
+                        className="development-link"
+                        href={`${import.meta.env.BASE_URL}legal/LICENSE.txt`}
+                      >
+                        Code license (MIT)
+                      </a>
+                      <a
+                        className="development-link"
+                        href={`${import.meta.env.BASE_URL}legal/ASSET_LICENSE.txt`}
+                      >
+                        Artwork &amp; world terms
+                      </a>
+                      <a
+                        className="development-link"
+                        href={`${import.meta.env.BASE_URL}legal/THIRD_PARTY_LICENSES.txt`}
+                      >
+                        Third-party licenses
+                      </a>
+                    </p>
                   </section>
                 </aside>
               </div>
