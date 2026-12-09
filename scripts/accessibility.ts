@@ -1,4 +1,4 @@
-import { spawn } from "node:child_process";
+import { startPreview } from "./preview-server";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
@@ -125,20 +125,7 @@ const viewports = [
   { width: 390, height: 844 },
 ];
 
-const server = spawn(
-  "npx",
-  [
-    "vite",
-    "preview",
-    "--host",
-    "127.0.0.1",
-    "--port",
-    String(PORT),
-    "--base",
-    BASE,
-  ],
-  { stdio: "ignore" },
-);
+const server = startPreview(PORT, BASE);
 const browser = await chromium.launch({
   executablePath: process.env.PLAYWRIGHT_CHROMIUM_PATH || "/usr/bin/chromium",
   args: ["--no-sandbox", "--enable-unsafe-swiftshader"],
@@ -310,7 +297,7 @@ try {
     }
 } finally {
   await browser.close();
-  server.kill();
+  server.stop();
 }
 const order = ["critical", "serious", "moderate", "minor"];
 const report = {

@@ -1,4 +1,4 @@
-import { spawn } from "node:child_process";
+import { startPreview } from "./preview-server";
 import { readFileSync } from "node:fs";
 import { writeFile, mkdir } from "node:fs/promises";
 import { chromium, type Page, type CDPSession } from "@playwright/test";
@@ -28,20 +28,7 @@ const networks = {
   "slow-3g": { latency: 400, downloadKbps: 400, uploadKbps: 400 },
 } as const;
 
-const server = spawn(
-  "npx",
-  [
-    "vite",
-    "preview",
-    "--host",
-    "127.0.0.1",
-    "--port",
-    String(PORT),
-    "--base",
-    BASE,
-  ],
-  { stdio: "ignore" },
-);
+const server = startPreview(PORT, BASE);
 async function ready() {
   for (let i = 0; i < 100; i++) {
     try {
@@ -344,5 +331,5 @@ try {
   } else console.log("Performance budget met.");
 } finally {
   await browser.close().catch(() => undefined);
-  server.kill();
+  server.stop();
 }
