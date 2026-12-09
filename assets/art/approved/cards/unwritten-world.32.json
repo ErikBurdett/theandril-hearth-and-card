@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "card.unwritten-world.32",
+  "type": "ui",
+  "status": "APPROVED",
+  "version": 1,
+  "nativeResolution": {
+    "width": 256,
+    "height": 384
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "unwritten-world.32"
+  ],
+  "prompt": "Create ONE original full-art collectible card illustration for Theandril: Hearth & Card. Card title (subject guidance only; DO NOT write it): Barrow-raisers of the Plain. Type: Creature. Scene: Barrow-raisers of the Plain. A living character or creature accurately embodying the card title and role, doing something in its setting.   Narrative: A whole village hauls chalk-white stones up the slope to raise a new barrow for the year's dead, singing the names as they pull. An invented collector scene of the period, not historical testimony. Setting: The Unwritten World, before RR 1: before any writing, roads or nations. Mountain valleys of the Anvilheights with clay-pit kilns, basalt halls and ore veins; river-plain villages of timber longhouses, barley strips and grassy family barrows; bare southern chalk downs with immense, ancient chalk-cut burial terraces; raw, unworked standing stones on hilltops and at fords; shingle coasts with hide coracles and driftwood; reed fens. Ordinary people in hide, fur, wool and undyed linen with bronze, copper, bone, flint and early iron tools. No lettering, runes, inscriptions or written marks anywhere. Deep-folk and fen-court figures are always hooded with their faces unseen; giants appear only far off in mist. Show the old tellings as people telling, singing or carving them, never the world being made, a star falling from the sky or a burning sea. No skulls, corpses or gore. Chalk white, peat brown, soot black, kiln orange, barley gold and grey-green moss. Gameplay inspiration: Overrun Mourning: whenever another friendly companion dies, the opposing hearth loses 1 life.. Interpret mechanics visually without text or numbers. Mana aspect grave; Spirit tradition. Crisp deliberately clustered pixel art in the style of a detailed 16-bit medieval fantasy illustration. Strong silhouette, coherent anatomy and materials, restrained earthy colors, atmospheric depth and carefully placed luminous accents. PORTRAIT 2:3 composition, full bleed art only. Place the key subject in the middle and upper-middle; bottom quarter can be quieter for an in-game rules overlay. No frame, border, lettering, logo, watermark, card pips, interface, modern objects, generic floating icon or borrowed franchise characters. This illustration must be its own composition, not a recolor of another card.",
+  "frames": [
+    {
+      "id": "card.unwritten-world.32/idle/front/0",
+      "direction": "front",
+      "state": "idle",
+      "index": 0,
+      "durationMs": 1000,
+      "pivot": [
+        128,
+        192
+      ],
+      "sourcePath": "assets/art/candidates/cards/unwritten-world.32.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 1,
+        "fps": 1,
+        "loop": false
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "1c4102e2091e907589721c1d6e0e855e7d5db1685fc22432082bf0d2cc545e32",
+    "sourceRefs": [
+      "assets/art/source/cards/unwritten-world.32.png",
+      "assets/art/card-briefs/unwritten-world.json",
+      "assets/art/source/cards/unwritten-world.32.generation.json"
+    ],
+    "licenseNotes": [
+      "Original illustration commissioned for this card. Lore-inspired collector adaptation, not an authenticated historical reconstruction. Service terms apply."
+    ]
+  },
+  "createdAt": "2026-12-09T08:42:53.138Z",
+  "referenceHashes": [
+    "ecd63fcc426d61bf55e7dbec5f82826ad456c23de30d1cdf1296d53cf34a73cc"
+  ],
+  "processing": [
+    {
+      "tool": "theandril-card-prepare",
+      "version": "1",
+      "profile": "portrait-nearest-palette",
+      "settingsHash": "cb22b5f13b775922650d6ece54cae89f5cb0d76b37c5d7a52c2a37e6d95c194f",
+      "inputHash": "ecd63fcc426d61bf55e7dbec5f82826ad456c23de30d1cdf1296d53cf34a73cc",
+      "outputHash": "dbac34688d86fd39a4f6a8191fcb78b63534a7bc8831e9b945b79603882563c9"
+    }
+  ],
+  "validation": {
+    "score": 100,
+    "passed": true,
+    "reportPath": "assets/art/reports/cards/unwritten-world.32.json"
+  },
+  "review": {
+    "reviewer": "Claude Code visual review (Claude Opus 5.5)",
+    "reviewedAt": "2026-12-09T08:44:51.289Z",
+    "notes": "Villagers hauling a great chalk-white stone uphill on rollers with ropes, an organizer pointing the way; collective effort reads at card size.",
+    "evidencePaths": [
+      "assets/art/reviews/cards/unwritten-world.32.png"
+    ],
+    "inputHash": "eab93bb3796f62d06af515776ea6a99840c335bf6538c549bc09240dd4153c26"
+  },
+  "constraints": {
+    "transparentPadding": 0,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 0,
+    "requireMotion": false,
+    "terrain": "none"
+  }
+}

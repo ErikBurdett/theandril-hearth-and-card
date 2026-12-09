@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "card.unwritten-world.20",
+  "type": "ui",
+  "status": "APPROVED",
+  "version": 1,
+  "nativeResolution": {
+    "width": 256,
+    "height": 384
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "unwritten-world.20"
+  ],
+  "prompt": "Create ONE original full-art collectible card illustration for Theandril: Hearth & Card. Card title (subject guidance only; DO NOT write it): Signal Smoke-oven. Type: Artifact. Scene: Signal Smoke-oven. A clear view of the specific building or built structure in the title at its place of use, its construction and purpose visible, with people for scale.  Narrative: A squat signal oven on the ridge belches dark smoke at dawn, warning the next valley that raiders are on the pass. An invented collector scene of the period, not historical testimony. Setting: The Unwritten World, before RR 1: before any writing, roads or nations. Mountain valleys of the Anvilheights with clay-pit kilns, basalt halls and ore veins; river-plain villages of timber longhouses, barley strips and grassy family barrows; bare southern chalk downs with immense, ancient chalk-cut burial terraces; raw, unworked standing stones on hilltops and at fords; shingle coasts with hide coracles and driftwood; reed fens. Ordinary people in hide, fur, wool and undyed linen with bronze, copper, bone, flint and early iron tools. No lettering, runes, inscriptions or written marks anywhere. Deep-folk and fen-court figures are always hooded with their faces unseen; giants appear only far off in mist. Show the old tellings as people telling, singing or carving them, never the world being made, a star falling from the sky or a burning sea. No skulls, corpses or gore. Chalk white, peat brown, soot black, kiln orange, barley gold and grey-green moss. Gameplay inspiration: At the start of your turn, deal 1 damage to the opposing hearth.. Interpret mechanics visually without text or numbers. Mana aspect ember; Flame tradition. Crisp deliberately clustered pixel art in the style of a detailed 16-bit medieval fantasy illustration. Strong silhouette, coherent anatomy and materials, restrained earthy colors, atmospheric depth and carefully placed luminous accents. PORTRAIT 2:3 composition, full bleed art only. Place the key subject in the middle and upper-middle; bottom quarter can be quieter for an in-game rules overlay. No frame, border, lettering, logo, watermark, card pips, interface, modern objects, generic floating icon or borrowed franchise characters. This illustration must be its own composition, not a recolor of another card.",
+  "frames": [
+    {
+      "id": "card.unwritten-world.20/idle/front/0",
+      "direction": "front",
+      "state": "idle",
+      "index": 0,
+      "durationMs": 1000,
+      "pivot": [
+        128,
+        192
+      ],
+      "sourcePath": "assets/art/candidates/cards/unwritten-world.20.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 1,
+        "fps": 1,
+        "loop": false
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "be8ed42342a4052c27acc760dc63aa9d587f98e24e84ad44781540694213bad6",
+    "sourceRefs": [
+      "assets/art/source/cards/unwritten-world.20.png",
+      "assets/art/card-briefs/unwritten-world.json",
+      "assets/art/source/cards/unwritten-world.20.generation.json"
+    ],
+    "licenseNotes": [
+      "Original illustration commissioned for this card. Lore-inspired collector adaptation, not an authenticated historical reconstruction. Service terms apply."
+    ]
+  },
+  "createdAt": "2026-12-09T08:40:00.861Z",
+  "referenceHashes": [
+    "a8d82c2d6faa119e3b55739f9e2a1b083ae21f6d5c4f71d6fb49ce0082cb21a8"
+  ],
+  "processing": [
+    {
+      "tool": "theandril-card-prepare",
+      "version": "1",
+      "profile": "portrait-nearest-palette",
+      "settingsHash": "cb22b5f13b775922650d6ece54cae89f5cb0d76b37c5d7a52c2a37e6d95c194f",
+      "inputHash": "a8d82c2d6faa119e3b55739f9e2a1b083ae21f6d5c4f71d6fb49ce0082cb21a8",
+      "outputHash": "2b148da2ead664c9d270a8c69262de075b81e4f1c4b8d1632878ed34497d8641"
+    }
+  ],
+  "validation": {
+    "score": 100,
+    "passed": true,
+    "reportPath": "assets/art/reports/cards/unwritten-world.20.json"
+  },
+  "review": {
+    "reviewer": "Claude Code visual review (Claude Opus 5.5)",
+    "reviewedAt": "2026-12-09T08:43:23.067Z",
+    "notes": "Squat stone signal oven on a heather ridge belching a tall column of dark smoke at dawn, a watcher with a spear beside it and the next valley beyond.",
+    "evidencePaths": [
+      "assets/art/reviews/cards/unwritten-world.20.png"
+    ],
+    "inputHash": "93c234e4519a8931fdb07a04d72f259d2c111f11eaa86c0cca8562c73e040bc3"
+  },
+  "constraints": {
+    "transparentPadding": 0,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 0,
+    "requireMotion": false,
+    "terrain": "none"
+  }
+}

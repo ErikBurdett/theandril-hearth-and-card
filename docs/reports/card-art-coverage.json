@@ -1,6 +1,6 @@
 {
-  "total": 1040,
-  "approved": 1040,
+  "total": 1120,
+  "approved": 1120,
   "sets": [
     {
       "id": "first-oaths",
@@ -64,6 +64,11 @@
     },
     {
       "id": "the-quiet",
+      "approved": 80,
+      "total": 80
+    },
+    {
+      "id": "unwritten-world",
       "approved": 80,
       "total": 80
     }
@@ -6308,6 +6313,486 @@
       "setId": "the-quiet",
       "status": "approved",
       "sourceHash": "690f3a5f98f3a81e7eaecf8b9db0ea496dc6860b79c63d48c22a6a2a2b97cf7a"
+    },
+    {
+      "id": "unwritten-world.1",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "76d96389dfa73c54502acd3b242c820405538cf88d807ea7f6ef550ab9266a04"
+    },
+    {
+      "id": "unwritten-world.2",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "b46161347b0ee802777881bb944854d0c4cdb08b76e60e7faa80a81feaee737e"
+    },
+    {
+      "id": "unwritten-world.3",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "98768675a401fbcf362f8eac542e7727878a5706d644969b7dd9fa1f0f0ae9d8"
+    },
+    {
+      "id": "unwritten-world.4",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "a407239b0505198750082f37ef93559f41ffb2d556d4d831fbec62a7ae3f3086"
+    },
+    {
+      "id": "unwritten-world.5",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "c592b2bcc444f5de3e3523332795f91be752e7d35f9aabd6187af4f498a6e17d"
+    },
+    {
+      "id": "unwritten-world.6",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "c2822ae78eeaafe62cced30b6c9d68f3a9acf5846e52a77b01ae2241e2a72ee4"
+    },
+    {
+      "id": "unwritten-world.7",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "634edb228b0cc323928839f74d8ac5ee820e7afacc58f420cbaff03a676bce60"
+    },
+    {
+      "id": "unwritten-world.8",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "95f3ea0e35f685865ae4604d57a926ab3fd529289b0a325a88e5847266b3df58"
+    },
+    {
+      "id": "unwritten-world.9",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "443dd05022d3b00d6cbaff3230ac1b608f772d2243fe5dd42ee3ec343cbcd07c"
+    },
+    {
+      "id": "unwritten-world.10",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "d456f1dcd14abd7cd7f7bb911ebfc38c212bfc18cb5421df52b29aa251009eab"
+    },
+    {
+      "id": "unwritten-world.11",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "578dcb7ff1ac3cd04203f5da5725b8181cdfa8aa0a2a956ea111ec7d8518e711"
+    },
+    {
+      "id": "unwritten-world.12",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "fe3ef6ce589f985410a1a09e40a21e6f0e6be71569603788b0b57f8369da615c"
+    },
+    {
+      "id": "unwritten-world.13",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "6b024f2182ff370471c294ddfb9a198a82e8ce62c2725f7b8470eb5a4c1e9212"
+    },
+    {
+      "id": "unwritten-world.14",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "b70cb60ca787f7650346bdf0dea136e912ec91e6273a297ea69e029d4bbb0bd7"
+    },
+    {
+      "id": "unwritten-world.15",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "5952d4c54d7d2413d47c3c8525855ad996129a9f39b1f7b25be918159f88cc5a"
+    },
+    {
+      "id": "unwritten-world.16",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "a24d5757ac01e961aba82ffae9943a148bbe92641c284b18b7ef6c6eda19059f"
+    },
+    {
+      "id": "unwritten-world.17",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "e22a01cd68e8cbe59206dd8d9353ae82301540d762ea3d52dababb82da6cf496"
+    },
+    {
+      "id": "unwritten-world.18",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "27097d9e1cc721135726162fbc1a0f114eae1d7cd026d6969a62c1fc2ce48ec0"
+    },
+    {
+      "id": "unwritten-world.19",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "59e2e0cc2c9aaa03687174a0dec552d84ca4fc2cf1a303fa0b1c03707830a170"
+    },
+    {
+      "id": "unwritten-world.20",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "a8d82c2d6faa119e3b55739f9e2a1b083ae21f6d5c4f71d6fb49ce0082cb21a8"
+    },
+    {
+      "id": "unwritten-world.21",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "c0e2dc7e8812bfd6917592333ded63ed3af28092eb636540c5c21f5543386b9d"
+    },
+    {
+      "id": "unwritten-world.22",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "72c8ad9b734781e9e4c705b56b37f421957cc823faa1b6e1c86e84673650329d"
+    },
+    {
+      "id": "unwritten-world.23",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "8d76ec4a73650799310aa3bb48efbb7e8e1e769d0a8ed1002e26a391936af357"
+    },
+    {
+      "id": "unwritten-world.24",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "1cf6431309a10f41f7111d01942e4878e6ce357d520f057ead53dad2157600ed"
+    },
+    {
+      "id": "unwritten-world.25",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "0b4276727cb532f0b6ec7fb29d7e62eae232dcbc024f25cc021cb576e0b6d2fc"
+    },
+    {
+      "id": "unwritten-world.26",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "39ff5401fff3ba9bd211e4e7d34d8159993cdd174423a6ce99d674d5f91a65f1"
+    },
+    {
+      "id": "unwritten-world.27",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "87a0d7147ed499ca03788d1c87924d16d0cc2e3c1f6e66a6f56f48b7627007bd"
+    },
+    {
+      "id": "unwritten-world.28",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "8430cac2e623cc8af50b9e6204cc55aa1e0c76a2999d60da30983ddf0a110482"
+    },
+    {
+      "id": "unwritten-world.29",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "0ff14536f57731d54e37ac1194a4562b26977445c2db2fe24708b33c28f0772d"
+    },
+    {
+      "id": "unwritten-world.30",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "1ae37e25e21443dd72c4cbd20da472270d93a021383109baffc8bc7c9dcfbc6c"
+    },
+    {
+      "id": "unwritten-world.31",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "6a2bc1d807cd4a2230104964f6bf61f78f6b29c619c3d67ca5daf5ed310b945e"
+    },
+    {
+      "id": "unwritten-world.32",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "ecd63fcc426d61bf55e7dbec5f82826ad456c23de30d1cdf1296d53cf34a73cc"
+    },
+    {
+      "id": "unwritten-world.33",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "c305d508831d9a5bb4f8e3f708f36cb562104163f41c9c9a9724fca41076fe16"
+    },
+    {
+      "id": "unwritten-world.34",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "bd237fc0eef17b6da893f2e749814031db48f03d0d92d963ced5270c18b693dd"
+    },
+    {
+      "id": "unwritten-world.35",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "ad622c550e9aa6ab200e88d38d4287fd1ba69a07b026fa1630d7154be31a2333"
+    },
+    {
+      "id": "unwritten-world.36",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "48de3b6a5f709f0cfb3b1486872fdfc7b58aab187141b376220cf47a21613838"
+    },
+    {
+      "id": "unwritten-world.37",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "73ebdc646ceb83bd6c67f53504417d0f69b95fce9b2e17b4f0892568c777e4d3"
+    },
+    {
+      "id": "unwritten-world.38",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "ffe6daf49e385a1f423e8a4e848b0e44444af97b83648a54feebee3dd5a16d6e"
+    },
+    {
+      "id": "unwritten-world.39",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "0bf0601a2dbee648641092287816cc30572956e624bd29d1c72c6cdb0e754437"
+    },
+    {
+      "id": "unwritten-world.40",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "59e2317e2d09585d6250d9990f517354d4793f5859abb88d803d046171c92917"
+    },
+    {
+      "id": "unwritten-world.41",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "1b44d8822de4a3be13d7362b6bb4b4e0d2ba26fe117fc2de55ddaca97e87863e"
+    },
+    {
+      "id": "unwritten-world.42",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "93deef82d4f74c7d82158d6f39ea1420a3408dc3faa70d86f6aab17b6dafc940"
+    },
+    {
+      "id": "unwritten-world.43",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "93be5ef774938236c981b44b89919036566b67ea733947b4e0901866ba1450bd"
+    },
+    {
+      "id": "unwritten-world.44",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "49312bcf2114dcc95cb0ba72290514318081a719ed5086ae778aa606bebd8c7e"
+    },
+    {
+      "id": "unwritten-world.45",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "91cbf423faae60e1269c3a78527ce22106c96a1d15263df638c60a5e08bd8b2a"
+    },
+    {
+      "id": "unwritten-world.46",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "565225cf98d4d03c3c945fd314f200e4f17e42ec74e56d95f9074f42510d0f33"
+    },
+    {
+      "id": "unwritten-world.47",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "2b5b10cd1a555f5a0cc180144fd534a2e7119ee1cb3305fdc6e370326cb35e97"
+    },
+    {
+      "id": "unwritten-world.48",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "4607eddaf4010d1c20850288cf93c2f5022db61494c2206668b3f80f6a4ed176"
+    },
+    {
+      "id": "unwritten-world.49",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "e3397a9708113b81ff40eb3da8c19d35cf03489fcadf63151708c78b9221dce9"
+    },
+    {
+      "id": "unwritten-world.50",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "18c575b791c57cc74142e8da1b4cb652cb01e5e4c4645bd80a1c79d1b6c9c845"
+    },
+    {
+      "id": "unwritten-world.51",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "0267f0ff1608a14a301267132b65c560b52a3dac8f77b148c4dc448eba23b709"
+    },
+    {
+      "id": "unwritten-world.52",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "b21e1e6e779e2e24d3abe63c08303b25ac80ee1f9e0da98db83306210c24280e"
+    },
+    {
+      "id": "unwritten-world.53",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "a1d7865738cd20613eb68b7418767991da95d8964091d545d425f794545dd4f8"
+    },
+    {
+      "id": "unwritten-world.54",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "e2a37e726eecc55f7604293f2953ff1b887bb931ed623d9cd957ed8ca7e32bac"
+    },
+    {
+      "id": "unwritten-world.55",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "69515cb6c91707402cac4cd8bf6572b0fb57cdaaa6db742344a8ab75f86614ff"
+    },
+    {
+      "id": "unwritten-world.56",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "ccbbb2c16d49dfa0cca093a178f898e09f8ed5928cbce494b688aca404825583"
+    },
+    {
+      "id": "unwritten-world.57",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "9b065c5d9add1e53ed9f8dc241afdf398f3a21560f88c777f1432b64f0dd2b73"
+    },
+    {
+      "id": "unwritten-world.58",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "29220422e470c798e972cacaae2ba77966707fb56c14588f4784125efaa68913"
+    },
+    {
+      "id": "unwritten-world.59",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "8fc3347ab1e11c45643e08341568eaf0d16e134c97d4789a2265197c905a7aa6"
+    },
+    {
+      "id": "unwritten-world.60",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "01e9e735604b81957aca6389a92c06b3e41f06c21a285fa9d4004b4ab9fea1f2"
+    },
+    {
+      "id": "unwritten-world.61",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "8f16e7dd4ae3d4b79a424c0bf1187433e40d964049b7fb2a52928d8122677ca9"
+    },
+    {
+      "id": "unwritten-world.62",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "0ee73a4a13da147821371999519c414f3e5db9d9c9f3e62ce64323aa4ca0e65c"
+    },
+    {
+      "id": "unwritten-world.63",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "cf7d64b4e95f45446c5fb4b580dd13f864157dcad21f0ab985132f40ce65f226"
+    },
+    {
+      "id": "unwritten-world.64",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "af1b712bdcc793e3377bfda929caeaa68344c143305dddb6c808791591ec0969"
+    },
+    {
+      "id": "unwritten-world.65",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "63cb31b8268c3bcf7f128feccec4dde322431fe22ed07f3a762a9ffa492f3f9f"
+    },
+    {
+      "id": "unwritten-world.66",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "90524da6049fd0aa07ccc217af15260266f39cf79989ba8901783160598fafba"
+    },
+    {
+      "id": "unwritten-world.67",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "35779ab376d650c5f4db8e681e343f1194111ca346b32deb7a1461b90e13ec0f"
+    },
+    {
+      "id": "unwritten-world.68",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "39fed2c8e77068f2b6c8edf56bfedca785d10aa51dbe766b782b29dcf41c57bc"
+    },
+    {
+      "id": "unwritten-world.69",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "0e76d545729043f75cf336866e5017683b141044c70ba4c3a885e2c52a62b8d7"
+    },
+    {
+      "id": "unwritten-world.70",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "5b95811da75cdbe9402f9d6546ce5de45eed0f6f2a4b6f49c67bf4a7bba90b3f"
+    },
+    {
+      "id": "unwritten-world.71",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "5cf5de529cf3b9d253b5441ca3bd6537c04c6d41c3fbb4b82460f9936ac3b343"
+    },
+    {
+      "id": "unwritten-world.72",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "604ca367957cbb5aa7ac0ce7360479e3792762ca24eac00c49048bf4594e05a4"
+    },
+    {
+      "id": "unwritten-world.73",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "5e5b458f8b518e233fa3cf483d5849f4c02541c2a378744bd214dc0226d57a02"
+    },
+    {
+      "id": "unwritten-world.74",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "3a65ee22e912773f5e236d9ce0497e7ca51cdb0bb682f34fbeb6ad9c227fff1b"
+    },
+    {
+      "id": "unwritten-world.75",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "8045ec647e07c2202f3a22b37a1ada8b324cc1cadf6436142f8be12449f6675d"
+    },
+    {
+      "id": "unwritten-world.76",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "23a0aabce26f30eac5c42aab34a8407bb7b7821e6c2591f2d9e13ba6d128f622"
+    },
+    {
+      "id": "unwritten-world.77",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "5dae69f9eab20cf9d6378c7dae5a01fe902b5cedd1fb896115032e684fa82dec"
+    },
+    {
+      "id": "unwritten-world.78",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "8398f9d942d245148153f23ef95f6d5e0536f6c9ec2e2100b81248cb228c32ba"
+    },
+    {
+      "id": "unwritten-world.79",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "aa3a1c336634f17132e4767f8b9f01b15c6caa1c1b2f244fd4bac16f35a5458b"
+    },
+    {
+      "id": "unwritten-world.80",
+      "setId": "unwritten-world",
+      "status": "approved",
+      "sourceHash": "c51ea0e9089aa4835b7657d0c17a868c6ef4274dcd274051ad16bf2cc7a28d01"
     }
   ]
 }

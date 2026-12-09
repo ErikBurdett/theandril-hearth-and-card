@@ -1,5 +1,104 @@
 [
   {
+    "sha": "07b72a71a8ff415750a795e81c4a1029345feeb2",
+    "date": "2026-12-09T03:19:23-06:00",
+    "subject": "Measure The Unwritten World and record release 14 in the docs",
+    "body": "- Round robin re-run with 30 recipes (3,480 duels, no draws or unfinished\n  games): Owed to the Dead 55.2% as the keeper's and 56.9% as a rival,\n  Where the Giants Walk 43.1% and 50.9%; next-three matrix re-run; the\n  set diagnostic gives 29 and 18 wins of 72 and all 80 cards in boosters.\n- Adding recipes changes every pairing's seed. Over the unchanged pairings\n  the keeper reads 49.9% (52.2% before), with single recipes moving by up\n  to 21 points. 180 fixed-seed duels replay identically on this branch and\n  the previous commit, so no rule changed; the docs record the two-seed\n  figure's roughly ten-point noise.\n- THE_UNWRITTEN_WORLD.md (lore boundaries, identity, recipes, balance,\n  TypeSafe gate, art), the art workflow record, world/sets, README, scope,\n  card rules counts, roadmap item and status section; binder and reader\n  screenshots.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 15,
+    "areas": [
+      "README.md",
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_SCOPE.md",
+      "docs/ROADMAP.md",
+      "docs/THE_UNWRITTEN_WORLD.md"
+    ]
+  },
+  {
+    "sha": "8482497c5ab3f538a7d9313539338eb60af9ad20",
+    "date": "2026-12-09T03:19:01-06:00",
+    "subject": "Add The Unwritten World, a fourteenth 80-card volume, with two guests to play it",
+    "body": "Release 14 goes back before RR 1, to Book chapter I, the only chapter no\nset had used. Its 80 Ember/Grave cards follow the three tellings of the\nbeginning (the Kiln, the First Bargain, the Drowned Star) and the things\nthe Book calls attested: raw standing stones, the bone terraces, the\nhooded deep-folk and fen-courts, giants far off and the dead. Cards show\npeople telling the tellings, never the world being made. The set uses\nonly existing engine effects: Doommarked guardians, Mourning companions,\nDaunt and Overrun pressure, hill-fires.\n\n- Two ordinary-card recipes, Owed to the Dead and Where the Giants Walk\n  (30 prepared recipes), and two new guests to pilot them, Rhosa Turfwright\n  and Ulla Seamfast, Hearth & Card additions in RR 2447 (forty-three guests).\n- Every card text passed the TypeSafe gate with no blocking flag; nine\n  Quiet cards were re-judged because their similar-name shortlists changed.\n- 80 individually reviewed paintings approved by exact hash; cards 39 and\n  58 were rejected (an open book and drawn family tree; a person\n  dissolving) and replaced from override prompts. Two reviewed walking\n  sprites for the guests.\n- Older saves gain an empty Unwritten World shelf; the published-save\n  fixtures name that deliberate migration.\n- Unit test of the set's line and recipes; the authored-volume browser\n  spec now covers both volumes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 367,
+    "areas": [
+      "assets/art",
+      "docs/reports",
+      "public/art",
+      "scripts/animation-art.ts",
+      "scripts/card-briefs.ts",
+      "scripts/living-cultures-balance.ts"
+    ]
+  },
+  {
+    "sha": "91f578599c24fc6ac2b96879ea34b9d9cba9d914",
+    "date": "2026-12-07T00:42:27-06:00",
+    "subject": "Stop the guestbook's tactics paragraph repeating each personality's note",
+    "body": "The counterplay text is printed straight after the note, and for six of\nthe seven personalities its first sentence restated it (\"Trades\ncompanions freely and reclaims the fallen. They trade companions freely\nand reclaim the fallen.\"). Each counterplay now adds to the note; the\nadvice itself is unchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 1,
+    "areas": ["src/sim"]
+  },
+  {
+    "sha": "3df8fad8682a291bde8d0ead5fef9c4b76ad6000",
+    "date": "2026-12-07T00:42:27-06:00",
+    "subject": "Document the five faction guests and their measured pilots",
+    "body": "Each second pilot measured from the rival's seat against every other\nrecipe, on the round robin's seeds with balance pass 6 in place, beside\nthe recipe's first pilot. Stellan Plumbline was drafted steady (29.6%) and\nseated defensive (55.6%). Roster counts become forty-one across the\nREADME, rules, release and roadmap pages; the provenance archive is built\nlocally and waits for the owner to publish it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 7,
+    "areas": [
+      "README.md",
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_READINESS.md",
+      "docs/RELEASE_SCOPE.md",
+      "docs/ROADMAP.md"
+    ]
+  },
+  {
+    "sha": "f5ec4e682693f2d8ad372dd5cc74efce93512e82",
+    "date": "2026-12-07T00:14:20-06:00",
+    "subject": "Seat five guests from the factions that still had no face at the table",
+    "body": "The Sepulchral Synod, Mire Courts, Morrow Spore, Saltwind Remnant and\nWardhall Remnant had cards in the folios but no guest. Marit Drywell (a\nliving Synod caravan carter), Ilvanne Rainholt (Mire Court season herald),\nEllet Underleaf (Morrow Spore seed-shelf keeper), Wenna Leadline (Saltwind\nsounding hand) and Stellan Plumbline (Wardhall brace-wright) are Hearth &\nCard additions in RR 2447 whose names avoid the faction bible's character\nseeds. Each is a second pilot, with a personality the recipe's first pilot\ndoes not use, for Witnesses at Dusk, The Returning Grove, Root & Cinder,\nPaper & Flame and Letters of Restraint.\n\nTwo Codex CLI image generations produced the walking sprites; each frame\nset was inspected and approved by exact hash with written findings. The\noriginal sprite page is byte-identical; the guests page gains thirty\nframes (50 animations, 284 frames). The roster grows to forty-one.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 38,
+    "areas": [
+      "assets/art",
+      "public/art",
+      "scripts/animation-art.ts",
+      "src/content",
+      "src/sim",
+      "tests/animation-art.test.ts"
+    ]
+  },
+  {
+    "sha": "f18be4c97abbd130fd8fd2e723ba97585b4778bb",
+    "date": "2026-12-07T00:35:33-06:00",
+    "subject": "Record balance pass 6 in the matrices and docs",
+    "body": "Round robin (3,024 duels): Keep the Common Works 29.6% -> 47.2% as the\nkeeper's and 32.4% -> 47.2% as a rival, keeper overall 52.1% -> 52.2%, no\ndraws or unfinished duels, no other recipe beyond three points.\nNext-three matrix: keeper 52.6%, unchanged. Hollis Lockeleven, the\nrecipe's defensive second pilot, 48.1% -> 55.6%.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 7,
+    "areas": [
+      "docs/CARD_RULES.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/RELEASE_ACCEPTANCE.md",
+      "docs/ROADMAP.md",
+      "docs/reports",
+      "src/development"
+    ]
+  },
+  {
+    "sha": "e5ff07a6dc75220613954de406e15c0aa5827f2f",
+    "date": "2026-12-07T00:06:15-06:00",
+    "subject": "Balance pass 6: give Keep the Common Works anthems, removal and Skyborne bodies",
+    "body": "Release the Night Shift, Three-notch Measure, Recorder's Index Wheel, Grey\nWeir Apprentice and Pool-court Listener become Grey Weir Oath Bell, Grey\nWeir Banner of Remembering, Grey Weir: Sever the Bond Ritual, Grey Weir\nCharter Scout and Outer Isles Envoy. The readying sorcery sat in hand in\nmost losses and the list ended its losses with the rival above starting\nhealth. Six seeds per ordered pairing: 35% -> 45% as the keeper's and\n37% -> 48% as Tamsin Lidwater's rival recipe. The plan line and Hollis\nLockeleven's manner follow the list; the recipe digest is regenerated in\nthe full Living Sets fixture on purpose.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 3,
+    "areas": ["src/content", "src/sim"]
+  },
+  {
+    "sha": "e381b05d876a2da28586fbdefcb4a77e5dad2493",
+    "date": "2026-12-06T23:58:52-06:00",
+    "subject": "Record the 3cb76ec publish, its save fixture and the change ledger from main (#89)",
+    "body": "Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 3,
+    "areas": ["docs/IMPLEMENTATION_STATUS.md", "src/development", "src/sim"]
+  },
+  {
     "sha": "3cb76ecff3b82756f6e9539ef52febaff3208d34",
     "date": "2026-12-06T23:53:35-06:00",
     "subject": "Seat six guests from cultures with no face at the table (#87)",

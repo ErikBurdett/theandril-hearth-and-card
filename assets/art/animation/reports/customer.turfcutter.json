@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "assetId": "customer.turfcutter",
+  "inputHash": "6094afd8a18762fb308586741de240aecc270d5579e795f13906a185797ab006",
+  "specificationHash": "b19a4afdc1d33469437666c8fa062bea3e42b5cf2b7418758d8ae453a8878ff9",
+  "score": 100,
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "manualChecks": [
+    "Originality, licensing and provenance review",
+    "Silhouette and role readability at native and zoomed scale",
+    "Anatomy, equipment continuity, lighting and material consistency",
+    "idle/se: review temporal flicker, direction, equipment, visual identity and loop seam",
+    "walk/se: review temporal flicker, direction, equipment, visual identity and loop seam"
+  ],
+  "metrics": [
+    {
+      "id": "customer.turfcutter/idle/se/0",
+      "hash": "d2448349e8ff87d3cd937acfa37f83a06d2378d23e2d4f17f38d0ff92185903b",
+      "colors": 30,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6676,
+      "padding": 8,
+      "bounds": {
+        "x": 25,
+        "y": 8,
+        "w": 78,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.turfcutter/idle/se/1",
+      "hash": "ae420c00378103b2131194e9131ba6a90ac2b6179645759d08059d23f18356c4",
+      "colors": 31,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6539,
+      "padding": 8,
+      "bounds": {
+        "x": 25,
+        "y": 8,
+        "w": 77,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.turfcutter/walk/se/0",
+      "hash": "0d0d7332a242929cbc4ed415fa7683244c56087d79aa9b34e8d38013393b3bc8",
+      "colors": 30,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6602,
+      "padding": 8,
+      "bounds": {
+        "x": 25,
+        "y": 8,
+        "w": 78,
+        "h": 144
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.turfcutter/walk/se/1",
+      "hash": "40954a4cc46e22425303a2e78fd693a3a80f0bbacba053d056be8edd946ff84f",
+      "colors": 33,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5779,
+      "padding": 8,
+      "bounds": {
+        "x": 27,
+        "y": 11,
+        "w": 74,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.turfcutter/walk/se/2",
+      "hash": "a59718e580c991da04218cebd932c9780406ecb212d2aa1073e3f9678af31eae",
+      "colors": 28,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 6242,
+      "padding": 8,
+      "bounds": {
+        "x": 23,
+        "y": 9,
+        "w": 81,
+        "h": 143
+      },
+      "logicalGridErrors": 0
+    },
+    {
+      "id": "customer.turfcutter/walk/se/3",
+      "hash": "96a8424761d7f1557a07b8680862abffad6a9c051a4921f2c3c337b7a1dcbac4",
+      "colors": 32,
+      "offPalettePixels": 0,
+      "partialAlphaPixels": 0,
+      "hiddenColorPixels": 0,
+      "opaquePixels": 5406,
+      "padding": 8,
+      "bounds": {
+        "x": 28,
+        "y": 11,
+        "w": 72,
+        "h": 141
+      },
+      "logicalGridErrors": 0
+    }
+  ]
+}

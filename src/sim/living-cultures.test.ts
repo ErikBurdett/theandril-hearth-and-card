@@ -86,6 +86,7 @@ it("migrates old saves with empty later-release shelves while preserving holding
   expect(laterSets.map((s) => s.id)).toEqual([
     ...livingSets.map((s) => s.id),
     "the-quiet",
+    "unwritten-world",
   ]);
   for (const set of laterSets)
     expect(migrated.products[set.id]).toEqual({ stock: 0, price: 48, sold: 0 });

@@ -94,3 +94,11 @@ The Shared Measure, Terms of Shelter, The Unclaimed Ways and The Unfinished Answ
 | 13 | QUI | The Quiet | RR 2311–2313 | Oath, Verdancy, Flame | Grove/Ember · every bargain local, beacon and rider |
 
 The Quiet fills the gap between Written Fire and The Long Ash: the two years after the stones fell silent, from Book chapter VII. It shows the attested sequence (credit vanishing, the League failing, the Throne outrun by rumor, the Covenant closing its passes) and the local improvisations that followed. It never chooses among the three named sources for the Failing's first cause, shows no stone answering, and stops before the Ashfall, whose cause stays unresolved. Its keepers, farmers, riders and five Heroes are unnamed collector additions. The League pilot is the Book's unnamed log-keeper; Ilthen's tower appears without Ilthen. See [The Quiet](THE_QUIET.md) for the strands, recipes, TypeSafe text gate and art record.
+
+## The Unwritten World · release 14
+
+| Release | Code | Expansion | Era | Traditions | Play identity |
+|---|---|---|---|---|---|
+| 14 | UNW | The Unwritten World | Before RR 1 | Flame, Spirit, Stone | Grave/Ember · old and owed, where the giants walk |
+
+The Unwritten World is drawn from Book chapter I, the only chapter no earlier set used. Its strands follow the three tellings of the beginning: the mountain peoples' Kiln, the river-plain hearth peoples' First Bargain and the coasts' Drowned Star. Ilthen ranks them by their believers, not their truth, so the cards show people telling, singing and carving them and never the world being made. Ilthen's attested oldest things appear already old, with no builders: the raw standing stones, the bone terraces, the hooded deep-folk and fen-courts, giants far off in mist, and the dead. Two claimed Ashfall causes echo the tellings (the star waking, the lease called in); no card mentions either. Its five Heroes are unnamed collector additions, and its two recipes' guests, Rhosa Turfwright and Ulla Seamfast, are Hearth & Card additions in RR 2447. See [The Unwritten World](THE_UNWRITTEN_WORLD.md) for the strands, recipes, TypeSafe text gate and art record.

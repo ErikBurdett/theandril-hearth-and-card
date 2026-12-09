@@ -1,8 +1,8 @@
 {
   "setId": "the-quiet",
-  "model": "jev-1.13.0",
+  "model": "jev-1.14.0",
   "questionsHash": "68ebe6f49d351488287b13873aa52b55b9fc6541f2508274722f184d857b6b8b",
-  "judgedAt": "2026-09-20T02:04:27.512Z",
+  "judgedAt": "2026-12-09T08:34:24.350Z",
   "note": "Typed text judgments only. They gate briefs and route framing; they do not approve or assess images.",
   "cards": {
     "the-quiet.1": {
@@ -482,11 +482,11 @@
       "flags": []
     },
     "the-quiet.7": {
-      "stateHash": "abb2caed8a779eba06d71d2be2128f63b9b3515badf64d188918e7fd4dbed0b1",
+      "stateHash": "fb78aeeab86e9b1da5b58af5585da476b1736983abbad620392cc526d4b3565f",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.03
         },
         "ashfall_cause": {
           "type": "noul",
@@ -494,7 +494,7 @@
         },
         "network_restored": {
           "type": "noul",
-          "noul": 0.03
+          "noul": 0.02
         },
         "named_person": {
           "type": "noul",
@@ -506,8 +506,8 @@
         },
         "paintable": {
           "type": "score",
-          "score": 1.99,
-          "confidence": 0.99,
+          "score": 1.95,
+          "confidence": 0.94,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
@@ -515,29 +515,29 @@
           },
           "probabilities": {
             "0": 0,
-            "1": 0.01,
-            "2": 0.99
+            "1": 0.04,
+            "2": 0.96
           }
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.9
+          "noul": 0.96
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.06
+          "noul": 0.03
         },
         "framing": {
           "type": "choice",
           "choice": "person",
-          "confidence": 1,
+          "confidence": 0.99,
           "probabilities": {
-            "place": 0,
+            "person": 0.99,
+            "animal": 0.01,
             "object": 0,
-            "event": 0,
-            "animal": 0,
-            "person": 1,
-            "structure": 0
+            "structure": 0,
+            "place": 0,
+            "event": 0
           }
         }
       },
@@ -545,12 +545,17 @@
         {
           "id": "shared-measure.41",
           "name": "Mudstep Messenger",
-          "confusable": 0.29
+          "confusable": 0.28
         },
         {
           "id": "the-quiet.55",
           "name": "Spur the Tired Horse",
-          "confusable": 0.43
+          "confusable": 0.47
+        },
+        {
+          "id": "unwritten-world.41",
+          "name": "Carved Ancestor Post",
+          "confusable": 0.28
         }
       ],
       "flags": []
@@ -943,11 +948,11 @@
       "flags": []
     },
     "the-quiet.13": {
-      "stateHash": "0b5dae1dd624c5f85e8eb470e94c8be1d29d6bcdf7e343315ee2d8a3cfe6c675",
+      "stateHash": "6150a8025adcf4c32bc216c7cef535cdcbf106b77134c212282778f2b9c8b6db",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.07
+          "noul": 0.06
         },
         "ashfall_cause": {
           "type": "noul",
@@ -959,7 +964,7 @@
         },
         "named_person": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.03
         },
         "graphic_harm": {
           "type": "noul",
@@ -967,34 +972,34 @@
         },
         "paintable": {
           "type": "score",
-          "score": 1.79,
-          "confidence": 0.68,
+          "score": 1.73,
+          "confidence": 0.6,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
             "2": "Concrete: a visible subject doing a clear action in a specific place."
           },
           "probabilities": {
-            "0": 0,
-            "1": 0.21,
-            "2": 0.79
+            "0": 0.01,
+            "1": 0.25,
+            "2": 0.74
           }
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.87
+          "noul": 0.95
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.06
+          "noul": 0.04
         },
         "framing": {
           "type": "choice",
           "choice": "person",
           "confidence": 0.99,
           "probabilities": {
-            "animal": 0,
             "person": 0.99,
+            "animal": 0,
             "object": 0.01,
             "structure": 0,
             "place": 0,
@@ -1011,12 +1016,12 @@
         {
           "id": "terms-of-shelter.45",
           "name": "Shelter the Shuttered Lamp",
-          "confusable": 0.38
+          "confusable": 0.44
         },
         {
-          "id": "the-quiet.19",
-          "name": "Lamp Kept at the Quiet Stone",
-          "confusable": 0.37
+          "id": "unwritten-world.78",
+          "name": "A Lamp at Every Barrow",
+          "confusable": 0.38
         }
       ],
       "flags": []
@@ -1555,11 +1560,11 @@
       "flags": []
     },
     "the-quiet.21": {
-      "stateHash": "aa578bdf9cebee090fc73a7119eb878b1994e35c8af9a4e98133fbf26d720066",
+      "stateHash": "514cc7bc42b6072d1f249ab4068a6fa3ac7f4db5243dfeeea69cae535c6ca2dd",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.1
+          "noul": 0.05
         },
         "ashfall_cause": {
           "type": "noul",
@@ -1567,7 +1572,7 @@
         },
         "network_restored": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.02
         },
         "named_person": {
           "type": "noul",
@@ -1575,42 +1580,42 @@
         },
         "graphic_harm": {
           "type": "noul",
-          "noul": 0
+          "noul": 0.01
         },
         "paintable": {
           "type": "score",
-          "score": 1.54,
-          "confidence": 0.32,
+          "score": 1.47,
+          "confidence": 0.22,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
             "2": "Concrete: a visible subject doing a clear action in a specific place."
           },
           "probabilities": {
-            "0": 0.03,
-            "1": 0.4,
-            "2": 0.57
+            "0": 0.04,
+            "1": 0.44,
+            "2": 0.52
           }
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.61
+          "noul": 0.67
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.1
+          "noul": 0.05
         },
         "framing": {
           "type": "choice",
           "choice": "person",
-          "confidence": 0.69,
+          "confidence": 0.7,
           "probabilities": {
-            "place": 0.07,
-            "animal": 0,
-            "object": 0.03,
             "person": 0.75,
-            "event": 0.03,
-            "structure": 0.12
+            "animal": 0,
+            "object": 0.04,
+            "structure": 0.08,
+            "place": 0.1,
+            "event": 0.03
           }
         }
       },
@@ -1623,15 +1628,17 @@
         {
           "id": "terms-of-shelter.39",
           "name": "Stand for the Departing",
-          "confusable": 0.18
+          "confusable": 0.2
         },
         {
-          "id": "rekindled.79",
-          "name": "Room for the Next Household",
+          "id": "unwritten-world.13",
+          "name": "Snowmelt for the Sleeper",
           "confusable": 0.18
         }
       ],
-      "flags": []
+      "flags": [
+        "review:not-concrete"
+      ]
     },
     "the-quiet.22": {
       "stateHash": "85f58d38d949c7b3ea7ae71d9eb4693a220e8157f8372df66a3bfdeedffbf2a8",
@@ -2108,11 +2115,11 @@
       "flags": []
     },
     "the-quiet.28": {
-      "stateHash": "519f064c256e14e6e7d8fc995f7b7e40d4be12f08aabac38fd2d4c9afdc2fe26",
+      "stateHash": "fe3627b1c4c15547dbe782c011890404001940830a3318a7eb00047c0d1a5470",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.04
         },
         "ashfall_cause": {
           "type": "noul",
@@ -2120,7 +2127,7 @@
         },
         "network_restored": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.03
         },
         "named_person": {
           "type": "noul",
@@ -2147,27 +2154,33 @@
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.91
+          "noul": 0.96
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.03
         },
         "framing": {
           "type": "choice",
           "choice": "person",
           "confidence": 1,
           "probabilities": {
-            "animal": 0,
-            "event": 0,
-            "structure": 0,
-            "object": 0,
             "person": 1,
-            "place": 0
+            "animal": 0,
+            "object": 0,
+            "structure": 0,
+            "place": 0,
+            "event": 0
           }
         }
       },
-      "similarNames": [],
+      "similarNames": [
+        {
+          "id": "unwritten-world.75",
+          "name": "Barrow-side Barley Strips",
+          "confusable": 0.41
+        }
+      ],
       "flags": []
     },
     "the-quiet.29": {
@@ -2250,11 +2263,11 @@
       "flags": []
     },
     "the-quiet.30": {
-      "stateHash": "07b261d01f1c117ad63f5b279ba58dcd2f57e6bba8179ef437eca7adc1af76d4",
+      "stateHash": "d32b4d24f8ebc6215cd24cbcad1e0a17577d5d7628783672b4a5c410dcd75728",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.06
         },
         "ashfall_cause": {
           "type": "noul",
@@ -2266,16 +2279,16 @@
         },
         "named_person": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.07
         },
         "graphic_harm": {
           "type": "noul",
-          "noul": 0
+          "noul": 0.01
         },
         "paintable": {
           "type": "score",
-          "score": 1.99,
-          "confidence": 0.99,
+          "score": 1.98,
+          "confidence": 0.97,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
@@ -2283,37 +2296,42 @@
           },
           "probabilities": {
             "0": 0,
-            "1": 0.01,
-            "2": 0.99
+            "1": 0.02,
+            "2": 0.98
           }
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.76
+          "noul": 0.86
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.02
         },
         "framing": {
           "type": "choice",
           "choice": "person",
           "confidence": 1,
           "probabilities": {
-            "event": 0,
-            "place": 0,
-            "animal": 0,
             "person": 1,
+            "animal": 0,
+            "object": 0,
             "structure": 0,
-            "object": 0
+            "place": 0,
+            "event": 0
           }
         }
       },
       "similarNames": [
         {
+          "id": "unwritten-world.24",
+          "name": "Planting-day Mourner",
+          "confusable": 0.23
+        },
+        {
           "id": "the-quiet.8",
           "name": "Weigh-clerk of the Quiet Market",
-          "confusable": 0.22
+          "confusable": 0.28
         }
       ],
       "flags": []
@@ -2773,15 +2791,15 @@
       "flags": []
     },
     "the-quiet.37": {
-      "stateHash": "4e0d4c280f8edb8d93f3a25e05e0bd6a8d06f5561241e99a05bf8fdb27a581aa",
+      "stateHash": "480c49b025c7b77d29c46843e9fedeb26446d86b5e2c2f5715f36da58f7a2d8a",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.09
+          "noul": 0.2
         },
         "ashfall_cause": {
           "type": "noul",
-          "noul": 0.02
+          "noul": 0.03
         },
         "network_restored": {
           "type": "noul",
@@ -2797,8 +2815,8 @@
         },
         "paintable": {
           "type": "score",
-          "score": 1.97,
-          "confidence": 0.96,
+          "score": 1.95,
+          "confidence": 0.94,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
@@ -2806,29 +2824,29 @@
           },
           "probabilities": {
             "0": 0,
-            "1": 0.03,
-            "2": 0.97
+            "1": 0.04,
+            "2": 0.96
           }
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.73
+          "noul": 0.8
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.04
         },
         "framing": {
           "type": "choice",
           "choice": "event",
-          "confidence": 0.91,
+          "confidence": 0.6,
           "probabilities": {
+            "person": 0.33,
+            "animal": 0,
             "object": 0,
-            "event": 0.93,
             "structure": 0,
             "place": 0,
-            "animal": 0,
-            "person": 0.07
+            "event": 0.67
           }
         }
       },
@@ -2836,12 +2854,17 @@
         {
           "id": "deepfen.77",
           "name": "The Patient Harvest",
-          "confusable": 0.43
+          "confusable": 0.35
         },
         {
           "id": "ashfall.77",
           "name": "Bring the Ember Home",
-          "confusable": 0.22
+          "confusable": 0.31
+        },
+        {
+          "id": "unwritten-world.61",
+          "name": "Bring Down the Scree",
+          "confusable": 0.23
         }
       ],
       "flags": []
@@ -3163,11 +3186,11 @@
       "flags": []
     },
     "the-quiet.42": {
-      "stateHash": "0ac8fb97d7e0847211f5cd1001ef880326e064f6876522393c24d8c9a8549e9c",
+      "stateHash": "68160580e4523f6dea6d48662dee0952be6f613c3d06392dee8ff62e7e7c9065",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.02
         },
         "ashfall_cause": {
           "type": "noul",
@@ -3175,7 +3198,7 @@
         },
         "network_restored": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.03
         },
         "named_person": {
           "type": "noul",
@@ -3183,12 +3206,12 @@
         },
         "graphic_harm": {
           "type": "noul",
-          "noul": 0
+          "noul": 0.01
         },
         "paintable": {
           "type": "score",
-          "score": 1.9,
-          "confidence": 0.86,
+          "score": 1.83,
+          "confidence": 0.76,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
@@ -3196,33 +3219,39 @@
           },
           "probabilities": {
             "0": 0.01,
-            "1": 0.09,
-            "2": 0.9
+            "1": 0.14,
+            "2": 0.85
           }
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.89
+          "noul": 0.87
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.04
         },
         "framing": {
           "type": "choice",
           "choice": "structure",
-          "confidence": 0.76,
+          "confidence": 0.82,
           "probabilities": {
-            "person": 0.07,
-            "structure": 0.8,
+            "person": 0.1,
             "animal": 0,
             "object": 0,
-            "event": 0.13,
-            "place": 0
+            "structure": 0.85,
+            "place": 0,
+            "event": 0.05
           }
         }
       },
-      "similarNames": [],
+      "similarNames": [
+        {
+          "id": "unwritten-world.20",
+          "name": "Signal Smoke-oven",
+          "confusable": 0.38
+        }
+      ],
       "flags": []
     },
     "the-quiet.43": {
@@ -4227,11 +4256,11 @@
       "flags": []
     },
     "the-quiet.56": {
-      "stateHash": "0a8a8c90449ad3c647fed5a58ad96de9aaa544f7053b77c9432bc0e98854e81a",
+      "stateHash": "ede3e4a42b8c2c788b72e7f2c46eb01f4b4a0e2ad324e9b593fcb9de37c53bf5",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.11
+          "noul": 0.2
         },
         "ashfall_cause": {
           "type": "noul",
@@ -4266,41 +4295,41 @@
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.95
+          "noul": 0.99
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.04
+          "noul": 0.03
         },
         "framing": {
           "type": "choice",
           "choice": "event",
-          "confidence": 0.95,
+          "confidence": 0.78,
           "probabilities": {
-            "person": 0.04,
-            "event": 0.96,
+            "person": 0.15,
+            "animal": 0,
             "object": 0,
-            "place": 0,
-            "structure": 0,
-            "animal": 0
+            "structure": 0.02,
+            "place": 0.01,
+            "event": 0.82
           }
         }
       },
       "similarNames": [
         {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.42
+        },
+        {
           "id": "deepfen.41",
           "name": "Deepfen: Written in Fire",
-          "confusable": 0.22
+          "confusable": 0.27
         },
         {
           "id": "first-oaths.79",
           "name": "A Place at Every Fire",
-          "confusable": 0.17
-        },
-        {
-          "id": "iron-covenant.43",
-          "name": "Anvilheights: Written in Fire",
-          "confusable": 0.19
+          "confusable": 0.26
         }
       ],
       "flags": []
@@ -4938,15 +4967,15 @@
       "flags": []
     },
     "the-quiet.65": {
-      "stateHash": "a8c0e646adb018a0e64912b415e6891561467b6a3e16a0d57e8a0334edf72434",
+      "stateHash": "deb062e7b6b7e4081abba7d14560162fb669ae0398908ce5f825d2ddf2dfc498",
       "answers": {
         "failing_cause": {
           "type": "noul",
-          "noul": 0.09
+          "noul": 0.13
         },
         "ashfall_cause": {
           "type": "noul",
-          "noul": 0.09
+          "noul": 0.08
         },
         "network_restored": {
           "type": "noul",
@@ -4954,7 +4983,7 @@
         },
         "named_person": {
           "type": "noul",
-          "noul": 0.02
+          "noul": 0.01
         },
         "graphic_harm": {
           "type": "noul",
@@ -4962,8 +4991,8 @@
         },
         "paintable": {
           "type": "score",
-          "score": 1.84,
-          "confidence": 0.76,
+          "score": 1.85,
+          "confidence": 0.78,
           "legend": {
             "0": "Abstract: ideas, feelings or history with no visible subject or setting.",
             "1": "Partly visual: a subject is named, but what it is doing or where it is stays vague.",
@@ -4977,40 +5006,40 @@
         },
         "mechanic_fit": {
           "type": "noul",
-          "noul": 0.93
+          "noul": 0.97
         },
         "disputed_resolved": {
           "type": "noul",
-          "noul": 0.05
+          "noul": 0.03
         },
         "framing": {
           "type": "choice",
           "choice": "structure",
-          "confidence": 0.96,
+          "confidence": 0.93,
           "probabilities": {
-            "place": 0.01,
-            "event": 0,
-            "animal": 0,
             "person": 0,
-            "object": 0.02,
-            "structure": 0.97
+            "animal": 0,
+            "object": 0.03,
+            "structure": 0.94,
+            "place": 0.03,
+            "event": 0
           }
         }
       },
       "similarNames": [
         {
+          "id": "unwritten-world.59",
+          "name": "Fire the Heather",
+          "confusable": 0.26
+        },
+        {
           "id": "ashfall.78",
           "name": "Watchpost Coal Basket",
-          "confusable": 0.4
+          "confusable": 0.42
         },
         {
           "id": "deepfen.41",
           "name": "Deepfen: Written in Fire",
-          "confusable": 0.21
-        },
-        {
-          "id": "first-oaths.79",
-          "name": "A Place at Every Fire",
           "confusable": 0.24
         }
       ],

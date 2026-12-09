@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "card.unwritten-world.13",
+  "type": "ui",
+  "status": "CANDIDATE",
+  "version": 1,
+  "nativeResolution": {
+    "width": 256,
+    "height": 384
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "unwritten-world.13"
+  ],
+  "prompt": "Create ONE original full-art collectible card illustration for Theandril: Hearth & Card. Card title (subject guidance only; DO NOT write it): Snowmelt for the Sleeper. Type: Instant. Scene: Snowmelt for the Sleeper. One decisive moment of magical intervention, dynamic close composition. Show a tired guardian rising to their feet as restricting cords dissolve in warm light.  Narrative: A miner tips a bucket of snowmelt over a dozing kiln watcher, who springs up sputtering with a spear already in hand. An invented collector scene of the period, not historical testimony. Setting: The Unwritten World, before RR 1: before any writing, roads or nations. Mountain valleys of the Anvilheights with clay-pit kilns, basalt halls and ore veins; river-plain villages of timber longhouses, barley strips and grassy family barrows; bare southern chalk downs with immense, ancient chalk-cut burial terraces; raw, unworked standing stones on hilltops and at fords; shingle coasts with hide coracles and driftwood; reed fens. Ordinary people in hide, fur, wool and undyed linen with bronze, copper, bone, flint and early iron tools. No lettering, runes, inscriptions or written marks anywhere. Deep-folk and fen-court figures are always hooded with their faces unseen; giants appear only far off in mist. Show the old tellings as people telling, singing or carving them, never the world being made, a star falling from the sky or a burning sea. No skulls, corpses or gore. Chalk white, peat brown, soot black, kiln orange, barley gold and grey-green moss. Gameplay inspiration: Ready target companion and remove its binding. Arrival fatigue still applies.. Interpret mechanics visually without text or numbers. Mana aspect ember; Flame tradition. Crisp deliberately clustered pixel art in the style of a detailed 16-bit medieval fantasy illustration. Strong silhouette, coherent anatomy and materials, restrained earthy colors, atmospheric depth and carefully placed luminous accents. PORTRAIT 2:3 composition, full bleed art only. Place the key subject in the middle and upper-middle; bottom quarter can be quieter for an in-game rules overlay. No frame, border, lettering, logo, watermark, card pips, interface, modern objects, generic floating icon or borrowed franchise characters. This illustration must be its own composition, not a recolor of another card.",
+  "frames": [
+    {
+      "id": "card.unwritten-world.13/idle/front/0",
+      "direction": "front",
+      "state": "idle",
+      "index": 0,
+      "durationMs": 1000,
+      "pivot": [
+        128,
+        192
+      ],
+      "sourcePath": "assets/art/candidates/cards/unwritten-world.13.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 1,
+        "fps": 1,
+        "loop": false
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "d35c9d1aa1c8944223b26e5daeec2d72dd1928ceb0a7fdf62c4695b5b492cff7",
+    "sourceRefs": [
+      "assets/art/source/cards/unwritten-world.13.png",
+      "assets/art/card-briefs/unwritten-world.json",
+      "assets/art/source/cards/unwritten-world.13.generation.json"
+    ],
+    "licenseNotes": [
+      "Original illustration commissioned for this card. Lore-inspired collector adaptation, not an authenticated historical reconstruction. Service terms apply."
+    ]
+  },
+  "createdAt": "2026-12-09T08:39:59.995Z",
+  "referenceHashes": [
+    "6b024f2182ff370471c294ddfb9a198a82e8ce62c2725f7b8470eb5a4c1e9212"
+  ],
+  "processing": [
+    {
+      "tool": "theandril-card-prepare",
+      "version": "1",
+      "profile": "portrait-nearest-palette",
+      "settingsHash": "cb22b5f13b775922650d6ece54cae89f5cb0d76b37c5d7a52c2a37e6d95c194f",
+      "inputHash": "6b024f2182ff370471c294ddfb9a198a82e8ce62c2725f7b8470eb5a4c1e9212",
+      "outputHash": "d111baf813566b61788523dc14f7846466ba7883bd5453c480da9ea701c518b8"
+    }
+  ],
+  "validation": null,
+  "review": null,
+  "constraints": {
+    "transparentPadding": 0,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 0,
+    "requireMotion": false,
+    "terrain": "none"
+  }
+}

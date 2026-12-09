@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "card.unwritten-world.37",
+  "type": "ui",
+  "status": "APPROVED",
+  "version": 1,
+  "nativeResolution": {
+    "width": 256,
+    "height": 384
+  },
+  "paletteId": "theandril-master-v1",
+  "contentIds": [
+    "unwritten-world.37"
+  ],
+  "prompt": "Create ONE original full-art collectible card illustration for Theandril: Hearth & Card. Card title (subject guidance only; DO NOT write it): Plant Beside the Barrows. Type: Sorcery. Scene: Plant Beside the Barrows. A deliberately performed ritual in a broader setting, with preparation visible. Show several distinct allies lifting tools or shields together beneath a shared banner.  Narrative: The whole village plants the field beside the barrows together, each household sowing its own row and singing as it goes. An invented collector scene of the period, not historical testimony. Setting: The Unwritten World, before RR 1: before any writing, roads or nations. Mountain valleys of the Anvilheights with clay-pit kilns, basalt halls and ore veins; river-plain villages of timber longhouses, barley strips and grassy family barrows; bare southern chalk downs with immense, ancient chalk-cut burial terraces; raw, unworked standing stones on hilltops and at fords; shingle coasts with hide coracles and driftwood; reed fens. Ordinary people in hide, fur, wool and undyed linen with bronze, copper, bone, flint and early iron tools. No lettering, runes, inscriptions or written marks anywhere. Deep-folk and fen-court figures are always hooded with their faces unseen; giants appear only far off in mist. Show the old tellings as people telling, singing or carving them, never the world being made, a star falling from the sky or a burning sea. No skulls, corpses or gore. Chalk white, peat brown, soot black, kiln orange, barley gold and grey-green moss. Gameplay inspiration: Your companions get +1/+1 until end of turn.. Interpret mechanics visually without text or numbers. Mana aspect grave; Spirit tradition. Crisp deliberately clustered pixel art in the style of a detailed 16-bit medieval fantasy illustration. Strong silhouette, coherent anatomy and materials, restrained earthy colors, atmospheric depth and carefully placed luminous accents. PORTRAIT 2:3 composition, full bleed art only. Place the key subject in the middle and upper-middle; bottom quarter can be quieter for an in-game rules overlay. No frame, border, lettering, logo, watermark, card pips, interface, modern objects, generic floating icon or borrowed franchise characters. This illustration must be its own composition, not a recolor of another card.",
+  "frames": [
+    {
+      "id": "card.unwritten-world.37/idle/front/0",
+      "direction": "front",
+      "state": "idle",
+      "index": 0,
+      "durationMs": 1000,
+      "pivot": [
+        128,
+        192
+      ],
+      "sourcePath": "assets/art/candidates/cards/unwritten-world.37.png"
+    }
+  ],
+  "animation": {
+    "states": {
+      "idle": {
+        "frames": 1,
+        "fps": 1,
+        "loop": false
+      }
+    }
+  },
+  "provenance": {
+    "provider": "codex-imagegen",
+    "model": "not-exposed-by-tool",
+    "promptHash": "6125f367eb5ff51a601b0d7c59560d1c4ecacac65aada3c35ff48801247be550",
+    "sourceRefs": [
+      "assets/art/source/cards/unwritten-world.37.png",
+      "assets/art/card-briefs/unwritten-world.json",
+      "assets/art/source/cards/unwritten-world.37.generation.json"
+    ],
+    "licenseNotes": [
+      "Original illustration commissioned for this card. Lore-inspired collector adaptation, not an authenticated historical reconstruction. Service terms apply."
+    ]
+  },
+  "createdAt": "2026-12-09T08:44:28.232Z",
+  "referenceHashes": [
+    "73ebdc646ceb83bd6c67f53504417d0f69b95fce9b2e17b4f0892568c777e4d3"
+  ],
+  "processing": [
+    {
+      "tool": "theandril-card-prepare",
+      "version": "1",
+      "profile": "portrait-nearest-palette",
+      "settingsHash": "cb22b5f13b775922650d6ece54cae89f5cb0d76b37c5d7a52c2a37e6d95c194f",
+      "inputHash": "73ebdc646ceb83bd6c67f53504417d0f69b95fce9b2e17b4f0892568c777e4d3",
+      "outputHash": "b2a3c348c327cf05a525156513ed856c525bd0ea8f2a6080f382e5b602abb31d"
+    }
+  ],
+  "validation": {
+    "score": 100,
+    "passed": true,
+    "reportPath": "assets/art/reports/cards/unwritten-world.37.json"
+  },
+  "review": {
+    "reviewer": "Claude Code visual review (Claude Opus 5.5)",
+    "reviewedAt": "2026-12-09T08:48:36.207Z",
+    "notes": "Villagers sowing barley in a ploughed strip while one swings a smoking censer and another raises a hide banner painted with a barley sheaf, its only marking a picture; barrows and hills behind.",
+    "evidencePaths": [
+      "assets/art/reviews/cards/unwritten-world.37.png"
+    ],
+    "inputHash": "9aa8fa665af655a98c8931e31ddeca9d8e17eace7f9ba400fa356144b0b0e2ae"
+  },
+  "constraints": {
+    "transparentPadding": 0,
+    "maxColors": 64,
+    "binaryAlpha": true,
+    "logicalPixelSize": 1,
+    "maxPivotDrift": 0,
+    "maxBoundingBoxDrift": 0,
+    "requireMotion": false,
+    "terrain": "none"
+  }
+}

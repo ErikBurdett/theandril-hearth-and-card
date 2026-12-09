@@ -4,6 +4,7 @@ import { cards, cardById, isResource, buyback } from "../src/content/catalog";
 import { livingRecipes, fullLivingRecipes } from "../src/content/living-cards";
 import { livingSets } from "../src/content/living-cultures";
 import { quietRecipes, quietSet } from "../src/content/the-quiet";
+import { unwrittenRecipes, unwrittenSet } from "../src/content/unwritten-world";
 import { presetDeck, battleCommand, createBattle } from "../src/sim/battle";
 import { autoplayCommand } from "../src/sim/autoplay";
 
@@ -36,15 +37,19 @@ function fixture(seed: number, recipe: string, opponent: string) {
   return game;
 }
 const fullSets = process.argv.includes("--full-sets");
-// `--the-quiet` measures release 13's recipes and boosters with the same method.
-const quiet = process.argv.includes("--the-quiet");
+// `--the-quiet` and `--unwritten-world` measure release 13's and release 14's
+// recipes and boosters with the same method.
+const quiet = process.argv.includes("--the-quiet"),
+  unwritten = process.argv.includes("--unwritten-world");
 const recipes = quiet
   ? quietRecipes
-  : fullSets
-    ? fullLivingRecipes
-    : livingRecipes.filter(
-        (r) => !fullLivingRecipes.some((f) => f.id === r.id),
-      );
+  : unwritten
+    ? unwrittenRecipes
+    : fullSets
+      ? fullLivingRecipes
+      : livingRecipes.filter(
+          (r) => !fullLivingRecipes.some((f) => f.id === r.id),
+        );
 const openings = [],
   matchups = [],
   packs = [];
@@ -120,7 +125,11 @@ for (const recipe of recipes) {
     }
   }
 }
-for (const set of quiet ? [quietSet] : livingSets) {
+for (const set of quiet
+  ? [quietSet]
+  : unwritten
+    ? [unwrittenSet]
+    : livingSets) {
   let game = createGame(8123),
     mythic = 0,
     illuminated = 0,
@@ -158,9 +167,11 @@ await mkdir("docs/reports", { recursive: true });
 await writeFile(
   quiet
     ? "docs/reports/the-quiet-balance.json"
-    : fullSets
-      ? "docs/reports/living-cultures-80-balance.json"
-      : "docs/reports/living-cultures-balance.json",
+    : unwritten
+      ? "docs/reports/unwritten-world-balance.json"
+      : fullSets
+        ? "docs/reports/living-cultures-80-balance.json"
+        : "docs/reports/living-cultures-balance.json",
   JSON.stringify(report, null, 2) + "\n",
 );
 console.log(JSON.stringify(report, null, 2));

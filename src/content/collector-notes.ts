@@ -1,7 +1,9 @@
 import { quietNotes } from "./the-quiet";
+import { unwrittenNotes } from "./unwritten-world";
 /** Original card-specific marginalia; historical uncertainty remains in setLore. */
 export const collectorNotes: Record<string, string> = {
   ...quietNotes,
+  ...unwrittenNotes,
   "first-oaths.25":
     "A field feeds the people who keep a promise. The Cold Ford bargain asked for grain and remembrance; neither could be supplied by a seal alone.",
   "first-oaths.30":

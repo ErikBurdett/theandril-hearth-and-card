@@ -2,6 +2,7 @@ import { collectorNotes } from "./collector-notes";
 import { cardFactionLenses, setContinuities, loreRevision } from "./factions";
 import { livingSetLore } from "./living-cultures";
 import { quietLore } from "./the-quiet";
+import { unwrittenLore } from "./unwritten-world";
 import { cards, type Card, setById } from "./catalog";
 export interface SetLore {
   place: string;
@@ -31,6 +32,7 @@ const notes = (
 export const setLore: Record<string, SetLore> = {
   ...livingSetLore,
   "the-quiet": quietLore,
+  "unwritten-world": unwrittenLore,
   "first-oaths": {
     place: "Cold Ford · the Sallow",
     question: "How does a hearth learn to trust a stranger?",
