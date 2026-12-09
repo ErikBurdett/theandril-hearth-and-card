@@ -423,9 +423,10 @@ export function App() {
               <button
                 className="close-game-panel"
                 aria-label="Return to tavern"
+                aria-keyshortcuts="Escape"
                 onClick={() => setTab("Tavern")}
               >
-                × <span>ESC</span>
+                × <span data-key="ESC" aria-hidden="true" />
               </button>
             </div>
 

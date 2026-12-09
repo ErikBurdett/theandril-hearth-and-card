@@ -126,7 +126,9 @@ test("the game ledger names its build, links its licenses and exposes the develo
   page,
 }) => {
   await page.goto("./");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   const about = page.getByRole("region", { name: "About this build" });
   await expect(about).toContainText(/Build [0-9a-f]{7} · \w+ \d{1,2}, \d{4}\./);
   await expect(
@@ -153,6 +155,9 @@ test("the game ledger names its build, links its licenses and exposes the develo
   ).toBeVisible();
   await page.getByRole("link", { name: "Play the demo" }).click();
   await expect(
-    page.getByRole("button", { name: "Card collection", exact: true }),
+    page.getByRole("button", {
+      name: "Grimoire, card collection",
+      exact: true,
+    }),
   ).toBeVisible();
 });

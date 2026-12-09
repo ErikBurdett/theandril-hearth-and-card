@@ -19,13 +19,17 @@ const perm = (cardId: string, uid: number): Permanent => ({
 });
 async function restore(page: Page, g: Game) {
   await page.goto("/");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "interaction.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(g)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const dismiss = page.getByRole("button", { name: "Dismiss notification" });
   if (await dismiss.isVisible()) await dismiss.click();
 }
@@ -219,7 +223,9 @@ test("compact battle keeps the hand separate from actions and persists full cont
     "Full control",
   );
   await page.reload();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(page.locator(".battle-status-strip")).toContainText(
     "Full control",
   );

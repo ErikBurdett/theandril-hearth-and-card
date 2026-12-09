@@ -1,5 +1,20 @@
 [
   {
+    "sha": "672529087bea29fba747b03a4a0be824c7dc6044",
+    "date": "2026-12-09T14:07:40-06:00",
+    "subject": "Ship license notices with the site, name the build in the Chronicle, and measure the crown sink",
+    "body": "- The published site bundled React, Three.js and Lucide with their license\n  comments stripped and no notice beside them. The build now emits\n  legal/LICENSE.txt, ASSET_LICENSE.txt, THIRD_PARTY_NOTICES.txt and\n  THIRD_PARTY_LICENSES.txt; the dev server serves the same files.\n- The Chronicle gains \"About this build\": the commit and its date, a\n  report-a-problem link, a privacy note (no accounts, purchases or\n  tracking; the page makes no third-party requests), AI-generated art\n  disclosure, and links to the three license texts.\n- The page description said \"collect 640 pixel-art cards\"; it now says\n  1,120 illustrated cards, and the catalog-count test guards it.\n- scripts/economy.ts: the shelf target adapts to storage (eight packs of\n  fourteen sets no longer fit 100 slots, which had doubled empty-shelf\n  misses to 2.0 a day); a collector keeper spends every crown above a\n  300 reserve on packs for its own binder; each day records binder\n  progress and the serialized ledger's size. Thirty days: the collector\n  spends about 286 of 308 crowns a day and owns 1,029 of 1,120 cards and\n  577 playsets; the largest ledger is 36 KiB.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "files": 11,
+    "areas": [
+      "docs/reports",
+      "index.html",
+      "scripts/economy.ts",
+      "src/development",
+      "src/ui",
+      "tests/browser"
+    ]
+  },
+  {
     "sha": "f9b8df76d5cb8890f506cd587ff511ede87b6ddb",
     "date": "2026-12-09T13:47:00-06:00",
     "subject": "Rebuild the change ledger from main after the release-14 merges (#95)",

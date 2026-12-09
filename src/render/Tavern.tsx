@@ -840,24 +840,9 @@ export function Tavern({
           >
             <span>YOU</span> Erilian Kantonine
           </div>
-          {game.room.customers.map((c) => (
-            <button
-              key={c.id}
-              data-customer-phase={c.phase}
-              className={
-                "customer-label " + (c.purchased ? "customer-bought" : "")
-              }
-              style={position(
-                actorPoint(game, c).x,
-                actorPoint(game, c).y - 155,
-              )}
-              aria-label={`Speak to ${customerTypes[c.kind].name}`}
-              onClick={() => {
-                setTalk(talk === c.id ? null : c.id);
-                onMove(c.route[0] ?? c.node);
-              }}
-            >
-              {c.purchased
+          {game.room.customers.map((c) => {
+            const who = customerTypes[c.kind].name,
+              shown = c.purchased
                 ? `+${c.saleAmount} crowns`
                 : c.purpose !== "cards"
                   ? `${c.purpose === "meal" ? "Hungry" : "Thirsty"} · ${itemName(c.itemId ?? "stew")}`
@@ -867,10 +852,34 @@ export function Tavern({
                       ? "At the counter"
                       : c.phase === "leaving"
                         ? "Heading home"
-                        : customerTypes[c.kind].name}
-              <MessageCircle size={10} />
-            </button>
-          ))}
+                        : customerTypes[c.kind].name;
+            return (
+              <button
+                key={c.id}
+                data-customer-phase={c.phase}
+                className={
+                  "customer-label " + (c.purchased ? "customer-bought" : "")
+                }
+                style={position(
+                  actorPoint(game, c).x,
+                  actorPoint(game, c).y - 155,
+                )}
+                aria-label={
+                  // The name begins with the words on the label (WCAG 2.5.3).
+                  shown === who
+                    ? `Speak to ${who}`
+                    : `${shown}, speak to ${who}`
+                }
+                onClick={() => {
+                  setTalk(talk === c.id ? null : c.id);
+                  onMove(c.route[0] ?? c.node);
+                }}
+              >
+                {shown}
+                <MessageCircle size={10} />
+              </button>
+            );
+          })}
         </div>
       )}
       {customer && !blocked && (

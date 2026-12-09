@@ -486,6 +486,29 @@
   transform: none;
   background: radial-gradient(#503f2c, #291f13);
 }
+/* A transparent button over the whole board, not just its first screenful. */
+.auto-battle-window .mini-board {
+  position: relative;
+}
+.auto-battle-window .mini-open {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  cursor: zoom-in;
+}
+.auto-battle-window .mini-open:hover {
+  transform: none;
+  background: transparent;
+}
+.auto-battle-window .mini-open:focus-visible {
+  outline: 2px solid #e6c67c;
+  outline-offset: -3px;
+}
 .auto-battle-window header button,
 .auto-battle-window footer button {
   background: linear-gradient(#4a3f32, #32281d);

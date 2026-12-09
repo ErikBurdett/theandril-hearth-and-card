@@ -33,13 +33,17 @@ const hero = cards.find((c) => c.type === "Hero")!;
 async function restore(page: Page, g: Game) {
   page.once("dialog", (dialog) => dialog.accept());
   await page.goto("/");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "combat.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(g)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const dismiss = page.getByRole("button", { name: "Dismiss notification" });
   if (await dismiss.isVisible()) await dismiss.click();
 }
@@ -132,7 +136,9 @@ test("the duel welcome names the guest's tactics and who opens the duel", async 
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const scholar = duelists.find((g) => g.id === "scholar")!;
   await page.getByLabel("Opponent strategy").selectOption("scholar");
   const plan = page.locator(".opponent-opening"),
@@ -148,13 +154,17 @@ test("the duel welcome names the guest's tactics and who opens the duel", async 
   g = applyCommand(g, { type: "leave-duel" });
   await page.getByRole("button", { name: "Return to tavern" }).click();
   page.once("dialog", (dialog) => dialog.accept());
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "won.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(g)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await page.getByLabel("Opponent strategy").selectOption("scholar");
   await expect(plan).toContainText(
     `${scholar.name} opens this duel after losing your last meeting.`,
@@ -180,7 +190,9 @@ test("a borrowed-recipe practice duel keeps crowns and the guestbook unchanged",
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const before = await saved(page);
   await page.getByLabel("Borrowed recipe").selectOption("binding");
   await page.getByLabel("Opponent strategy").selectOption("scholar");
@@ -270,7 +282,9 @@ test("a Gather trigger waits on the stack, cannot be countered, and grows its co
   await expect(ribbon).toContainText("+3/+3 until end of turn");
   await page.getByRole("button", { name: "Confirm", exact: true }).click();
   await page.reload();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(stack).toContainText(`Your ${gather.name} #401`);
   await expect(stack).toContainText("+3/+3 until end of turn");
   await docScreenshot(page, "keeper-ability-stack-390.png");

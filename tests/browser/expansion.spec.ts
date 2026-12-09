@@ -17,13 +17,17 @@ const permanent = (id: string, uid: number): Permanent => ({
   used: 0,
 });
 async function restore(page: Page, state: Game) {
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "expansion.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(state)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const dismiss = page.getByRole("button", { name: "Dismiss notification" });
   if (await dismiss.isVisible()) await dismiss.click();
 }
@@ -94,7 +98,9 @@ test("all forty-three visitors load their own reviewed portraits and collection 
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const paths = new Set<string>();
   for (const guest of customerTypes) {
     await page.getByLabel("Opponent strategy").selectOption(guest.id);

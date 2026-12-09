@@ -11,10 +11,13 @@ test("production project-path deployment loads the tavern, card art and material
   await page.goto("./");
   expect(failures).toEqual([]);
   await expect(
-    page.getByRole("button", { name: "Card collection", exact: true }),
+    page.getByRole("button", {
+      name: "Grimoire, card collection",
+      exact: true,
+    }),
   ).toBeVisible();
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   const art = page.locator(".card-grid img.full-card-art").first();
   await expect(art).toBeVisible();

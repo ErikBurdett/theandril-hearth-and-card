@@ -2,6 +2,7 @@ import { docScreenshot } from "./screenshots";
 import { chromiumOnly, requireWebGL } from "./engine";
 
 import { test, expect } from "@playwright/test";
+import { stationButtonName } from "../../src/ui/stations";
 import { createGame, applyCommand } from "../../src/sim/game";
 import { cards, cardById, sets } from "../../src/content/catalog";
 import { presetDeck, type Permanent } from "../../src/sim/battle";
@@ -36,7 +37,9 @@ test(
     });
     expect(errors).toEqual([]);
     const canvas = await page.locator("canvas").elementHandle();
-    await page.getByRole("button", { name: "Stockroom", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Counter, stockroom", exact: true })
+      .click();
     await expect(page.getByRole("dialog", { name: "Stockroom" })).toBeVisible();
     expect(await canvas!.evaluate((el) => el.isConnected)).toBe(true);
     await page.keyboard.press("Escape");
@@ -57,7 +60,9 @@ test(
   "ordering, actual customer checkout, delivery and save reload work",
   { tag: "@smoke" },
   async ({ page }) => {
-    await page.getByRole("button", { name: "Stockroom", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Counter, stockroom", exact: true })
+      .click();
     await page
       .getByRole("button", { name: "Order 5 · 160 crowns" })
       .first()
@@ -104,7 +109,7 @@ test("pack odds, 14-card reveal, foil persistence, rarity and catalog search wor
   page,
 }) => {
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await page
     .getByText("The seal promises · pack contents & rarity chances")
@@ -137,11 +142,11 @@ test("pack odds, 14-card reveal, foil persistence, rarity and catalog search wor
   });
   await page.reload();
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await expect(page.locator(".reveal-grid .playing-card")).toHaveCount(14);
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("checkbox", { name: "Owned only" }).uncheck();
   await expect(
@@ -176,7 +181,7 @@ test("100-card deck editing, paid mana, stack, Hero activation and save resume w
   page,
 }) => {
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("button", { name: "Build deck · 100/100" }).click();
   const card = page
@@ -220,14 +225,18 @@ test("100-card deck editing, paid mana, stack, Hero activation and save resume w
   ];
   b.nextId = 200;
   b.turn = 5;
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "test-ledger.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(s)),
   });
   await expect(page.getByText("Ledger restored. Welcome home.")).toBeVisible();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await page.getByRole("button", { name: "Cast spell", exact: true }).click();
   await expect(page.locator(".casting-ribbon")).toContainText("Draw");
   await expect(page.locator(".casting-ribbon")).not.toContainText("hearth");
@@ -236,7 +245,9 @@ test("100-card deck editing, paid mana, stack, Hero activation and save resume w
   await expect(page.locator(".spell-stack")).toBeVisible();
   await expect(page.locator(".resource-grid .tapped")).toHaveCount(spell.cost);
   await page.reload();
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(page.locator(".spell-stack")).toBeVisible();
   await page.getByRole("button", { name: "Resolve top of stack" }).click();
   await page
@@ -259,7 +270,9 @@ test("narrow layouts retain in-room controls and usable panels without horizonta
     "Duel table",
     "Chronicle",
   ]) {
-    await page.getByRole("button", { name, exact: true }).click();
+    await page
+      .getByRole("button", { name: stationButtonName(name), exact: true })
+      .click();
     await expect(page.getByRole("dialog", { name })).toBeVisible();
     // DH-017: the phone close control keeps its own row above the heading.
     expect(
@@ -320,7 +333,7 @@ test("set histories, card inspection, focus and inventory tools belong to the ta
   page,
 }) => {
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: "Set histories", exact: true })
@@ -368,7 +381,9 @@ test("set histories, card inspection, focus and inventory tools belong to the ta
     fullPage: true,
     animations: "disabled",
   });
-  await page.getByRole("button", { name: "Stockroom", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Counter, stockroom", exact: true })
+    .click();
   await expect(page.getByText("SEALED ON THE SHELVES")).toBeVisible();
   await page
     .getByRole("checkbox", { name: "Shelves running low (3 or fewer)" })
@@ -395,7 +410,7 @@ test("set histories, card inspection, focus and inventory tools belong to the ta
   });
   await page.setViewportSize({ width: 390, height: 844 });
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("button", { name: /The Long Ash.*ASH/ }).click();
   await page
@@ -424,7 +439,9 @@ test("resource art, hidden opponent hand, drag-to-play and pausable decision win
   browserName,
 }) => {
   chromiumOnly(browserName, "HTML5 card drag");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(
     page.locator('select[aria-label="Opponent strategy"] option'),
   ).toHaveCount(43);
@@ -438,13 +455,17 @@ test("resource art, hidden opponent hand, drag-to-play and pausable decision win
   const basic = cards.find((c) => c.type === "Basic Resource")!;
   s.battle!.player.hand = [basic.id, basic.id];
   s.battle!.secondsLeft = 35;
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "arena.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(s)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(page.locator(".opponent-hand .table-card-back")).toHaveCount(7);
   await expect(page.locator(".opponent-hand")).not.toContainText(
     cardById[s.battle!.enemy.hand[0]].name,
@@ -513,7 +534,7 @@ test("named deck books, first-chapter rewards and full-art Hero inspection survi
   page,
 }) => {
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("button", { name: "Build deck · 100/100" }).click();
   await page
@@ -532,7 +553,9 @@ test("named deck books, first-chapter rewards and full-art Hero inspection survi
     animations: "disabled",
   });
   await page.reload();
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page
     .getByRole("button", { name: "Claim 15 crowns", exact: true })
     .click();
@@ -543,7 +566,7 @@ test("named deck books, first-chapter rewards and full-art Hero inspection survi
     animations: "disabled",
   });
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page.getByRole("button", { name: "Build deck · 100/100" }).click();
   await page
@@ -593,7 +616,7 @@ test(
   { tag: "@smoke" },
   async ({ page }) => {
     await page
-      .getByRole("button", { name: "Card collection", exact: true })
+      .getByRole("button", { name: "Grimoire, card collection", exact: true })
       .click();
     await page.getByRole("checkbox", { name: "Owned only" }).uncheck();
     for (const set of sets) {
@@ -673,13 +696,17 @@ test("laptop table fits crowded rows, shows whole art and previews cards", async
       ...Array.from({ length: 14 }, () => perm(resource.id)),
     ];
   b.nextId = uid + 1;
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "crowded.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(state)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   for (const side of ["player", "enemy"]) {
     const board = page.locator(`.${side} .battle-board`),
       resources = page.locator(`.${side} .resource-row`);
@@ -721,7 +748,9 @@ test("prepared recipes unlock only when every copy is owned", async ({
   page,
 }) => {
   await expect(page).toHaveTitle("Theandril: Hearth & Card");
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   const recipes = page.getByLabel("Prepared recipe");
   await expect(recipes.locator("option[value=relics]")).toHaveJSProperty(
     "disabled",
@@ -734,13 +763,17 @@ test("prepared recipes unlock only when every copy is owned", async ({
   await recipes.selectOption("fellowship");
   const state = createGame(83);
   for (const id of presetDeck("relics")) state.collection[id] = 100;
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "owned.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(state)),
   });
-  await page.getByRole("button", { name: "Duel table", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Card table, duel table", exact: true })
+    .click();
   await expect(recipes.locator("option[value=relics]")).toHaveJSProperty(
     "disabled",
     false,
@@ -791,13 +824,17 @@ test("direct spell targets, click attackers and blockers, and floating actions w
   b.enemy.board = [];
   b.nextId = 400;
   async function restore() {
-    await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Ledger, chronicle", exact: true })
+      .click();
     await page.locator("input[type=file]").setInputFiles({
       name: "direct.json",
       mimeType: "application/json",
       buffer: Buffer.from(JSON.stringify(state)),
     });
-    await page.getByRole("button", { name: "Duel table", exact: true }).click();
+    await page
+      .getByRole("button", { name: "Card table, duel table", exact: true })
+      .click();
   }
   await restore();
   const tray = page.getByLabel("Battle actions");
@@ -860,14 +897,16 @@ test("illuminated pack edition persists and reduced motion disables ornamental a
     state.products.rekindled.stock > 0
   );
   expect(state.lastPackIlluminated[11]).toBe(true);
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "edition.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(state)),
   });
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await expect(page.locator(".revealed-card .illuminated")).toHaveCount(1);
   await expect(page.locator(".revealed-card .foil")).toHaveCount(1);
@@ -880,7 +919,7 @@ test("illuminated pack edition persists and reduced motion disables ornamental a
   ).toBe("none");
   await page.reload();
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await expect(page.locator(".revealed-card .illuminated")).toHaveCount(1);
   await page.locator(".pack-odds summary").click();
@@ -908,14 +947,16 @@ test("open-all haul supports selling, illumination, deck edits and persistent de
     type: "open-all-packs",
     setId: "rekindled",
   });
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "haul.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(state)),
   });
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await expect(
     page.getByRole("button", { name: /^Open all packs of / }),
@@ -1003,7 +1044,7 @@ test("open-all haul supports selling, illumination, deck edits and persistent de
   await page.reload();
   await page.setViewportSize({ width: 390, height: 844 });
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await page.getByRole("button", { name: /^Review last haul/ }).click();
   await expect(dialog).toContainText("84 cards collected");

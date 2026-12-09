@@ -32,7 +32,7 @@ test("reviewed sprite clips play in the room and ornate menu sprites respect red
     .click();
   await docScreenshot(page, "hearth-animated-tavern.png");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .hover();
   await expect
     .poll(() =>
@@ -43,7 +43,7 @@ test("reviewed sprite clips play in the room and ornate menu sprites respect red
     )
     .toBe("100%");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await expect(page.locator(".tome-ornaments")).toBeAttached();
   await docScreenshot(page, "hearth-ornate-binder.png", {
@@ -68,14 +68,16 @@ test("foil inspection keeps most painting pixels unchanged and uses a narrow ref
     c = cards[0];
   g.collection[c.id] = 2;
   g.foils[c.id] = 1;
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "foil.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(g)),
   });
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: `Inspect ${c.name}`, exact: true })
@@ -138,7 +140,9 @@ test("expanded kitchen and brewing sprites fit the tavern with visiting characte
   }));
   await page.goto("/");
   await requireWebGL(page);
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "tavern-art.json",
     mimeType: "application/json",
@@ -156,7 +160,7 @@ test("expanded kitchen and brewing sprites fit the tavern with visiting characte
     animations: "disabled",
   });
   await page
-    .getByRole("button", { name: "Booster packs", exact: true })
+    .getByRole("button", { name: "Boosters, booster packs", exact: true })
     .click();
   await docScreenshot(page, "hearth-ornate-boosters.png", {
     animations: "disabled",
@@ -168,7 +172,7 @@ test("tome cards use one fitted painting and dark readable ink", async ({
 }) => {
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   const card = page.locator(".card-grid .full-art-card").first();
   await expect(card).toBeVisible();

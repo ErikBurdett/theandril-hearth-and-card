@@ -5,6 +5,7 @@ import { assetUrl } from "../content/artwork";
 import { SpriteOrnament } from "./SpriteOrnament";
 import { keeperLevel } from "../sim/progression";
 import { CYCLE_BELLS, clockPhase } from "../sim/hospitality";
+import { dockStations, stationButtonName } from "./stations";
 import {
   BookOpen,
   Package,
@@ -23,14 +24,17 @@ import {
   Bell,
 } from "lucide-react";
 import type { Game } from "../sim/game";
-const actions = [
-  ["Stockroom", "Counter", Package, "1"],
-  ["Card collection", "Grimoire", BookOpen, "2"],
-  ["Booster packs", "Boosters", Layers, "3"],
-  ["Duel table", "Card table", Swords, "4"],
-  ["Hospitality", "Tavern", Soup, "5"],
-  ["Chronicle", "Ledger", ScrollText, ""],
-] as const;
+const icons = {
+  Stockroom: Package,
+  "Card collection": BookOpen,
+  "Booster packs": Layers,
+  "Duel table": Swords,
+  Hospitality: Soup,
+  Chronicle: ScrollText,
+} as const;
+const actions = dockStations.map(
+  ({ name, label, key }) => [name, label, icons[name], key] as const,
+);
 export function GameHud({
   game,
   tab,
@@ -74,7 +78,7 @@ export function GameHud({
         <button
           className="save-chip"
           onClick={() => onVisit("Chronicle")}
-          aria-label="Open local save controls"
+          aria-label={`${saved ? "Saved" : "Save status"}, open local save controls`}
         >
           {saved ? "✓ Saved" : "Save status"}
         </button>
@@ -115,7 +119,7 @@ export function GameHud({
           <button
             className="keeper-level-chip"
             onClick={() => onVisit("Chronicle")}
-            aria-label="Open XP and missions"
+            aria-label={`Lv ${keeperLevel(game.progression.xp)} · XP, open XP and missions`}
           >
             Lv {keeperLevel(game.progression.xp)} · XP
           </button>
@@ -220,7 +224,8 @@ export function GameHud({
         <nav className="game-dock" aria-label="Tavern interactions">
           {actions.map(([name, label, Icon, key]) => (
             <button
-              aria-label={name}
+              aria-label={stationButtonName(name)}
+              aria-keyshortcuts={key || undefined}
               className={tab === name ? "active" : ""}
               key={name}
               onClick={() => onVisit(name)}
@@ -237,7 +242,7 @@ export function GameHud({
                 />
               )}
               <span>{label}</span>
-              {key && <kbd>{key}</kbd>}
+              {key && <kbd data-key={key} aria-hidden="true" />}
             </button>
           ))}
         </nav>

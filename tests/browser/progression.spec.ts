@@ -9,7 +9,9 @@ const saved = (page: Page) =>
   page.evaluate(() => JSON.parse(localStorage.getItem("hearth-hollow-v1")!));
 async function restore(page: Page, g: Game) {
   await page.goto("/");
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "progression.json",
     mimeType: "application/json",
@@ -83,7 +85,9 @@ test("start at the tavern table, loop to a different opponent, pause, and claim 
     await page.evaluate(() => document.documentElement.scrollWidth),
   ).toBeLessThanOrEqual(390);
   await page.reload();
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   expect((await saved(page)).progression.missions.battle.tier).toBe(2);
 });
 test("foil lighting responds to the pointer and inspection mounts the shader without graphics errors", async ({
@@ -101,7 +105,7 @@ test("foil lighting responds to the pointer and inspection mounts the shader wit
   await restore(page, g);
   await requireWebGL(page);
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: `Inspect ${card.name}`, exact: true })

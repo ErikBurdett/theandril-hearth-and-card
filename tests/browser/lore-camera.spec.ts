@@ -8,7 +8,7 @@ test("faction folios retain chronology and open their connected full-art cards",
 }) => {
   await page.goto("/");
   await page
-    .getByRole("button", { name: "Card collection", exact: true })
+    .getByRole("button", { name: "Grimoire, card collection", exact: true })
     .click();
   await page
     .getByRole("button", { name: "Set histories", exact: true })
@@ -68,7 +68,9 @@ test("tavern camera pans and zooms without moving the keeper; reset and transfor
   let g = createGame();
   for (const id of ["hall", "kitchen", "bar"])
     g = applyCommand(g, { type: "upgrade-tavern", id });
-  await page.getByRole("button", { name: "Chronicle", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ledger, chronicle", exact: true })
+    .click();
   await page.locator("input[type=file]").setInputFiles({
     name: "camera-ledger.json",
     mimeType: "application/json",
